@@ -8,8 +8,8 @@
 
 Çevirmenlerin Türkçe metinde bulduğu hatalar 22 Aralık 2026'da üç dilde birlikte düzeltildi; liste depodaki `README.md` içinde. Kitabın sahibinin bilgisini bekleyen üç konu kaldı:
 
-1. **Mini Bubble'ın ölçüsü ile ağırlığı birbirini tutmuyor** (`b03-141`, `b03-142`). Kenarı 3,5 cm olan bir küp en çok 35–39 g mum alır; kitapta ve ürün sayfasında 47 g yazıyor. Kalıbı su yöntemiyle ölçmek gerekir. 47 g ayrıca `b04-076`, `b04-158`, `b04-160`, `b04-202`, `b06-068`, `b06-106`, `b09-046`, `b10-165` ve `b10-170`'te geçiyor.
-2. **"5 cm kalınca bırakın" kuralı küçük kalıplara uymuyor** (`b08-008`, `b08-101`, `b08-181`). Büyük Bubble 6 cm, Mini Bubble 3,5 cm boyunda. Küçük kalıp mumları için ayrı bir sınır yazılabilir.
+1. **Mini Bubble'ın ölçüsü ile ağırlığı birbirini tutmuyor** (`b03-141`, `b03-142`). Ürün sayfasında 3,5 × 3,5 cm ve 47 g yazıyor; kenarı 3,5 cm olan dolu bir küp bile en çok 35–39 g mum alır. Ölçü 22 Aralık 2026'da kitaptan çıkarıldı, hücrede "—" var. Büyük Bubble'a (6 cm, 135 g) oranla 47 g'lık bir mumun kenarı yaklaşık 4,2 cm, 3,5 cm'lik bir mumun ağırlığı yaklaşık 27 g olur. Bitmiş bir mum ölçülüp tartılınca doğru ölçü üç dilde `b03-141`'e yazılır. Ağırlık da değişirse 47 g ayrıca `b04-076`, `b04-158`, `b04-160`, `b04-202`, `b06-068`, `b06-106`, `b09-046`, `b10-165` ve `b10-170`'te geçiyor.
+2. **"5 cm kalınca bırakın" kuralı küçük kalıplara uymuyor** (`b08-008`, `b08-101`, `b08-181`). Büyük Bubble 6 cm boyunda, Mini Bubble ondan da küçük. Küçük kalıp mumları için ayrı bir sınır yazılabilir.
 3. **"Bir boy kalın / ince fitil" önerisi** (`b01-117`, `b01-140`, `b01-203`, `b01-204`, `b01-206`, `b05-144`, `b06-126`, `b07-113`, `b07-119`, `b07-124`, `b07-129`, `b07-135`, `b08-140`). Mağazadaki fitiller numarayla satılmıyor (`b01-191`), okur bir sonraki boyun hangisi olduğunu bilemiyor. Fitillerin kalınlık sırası belli olunca Tablo 1.5'in altına bir cümle eklenebilir.
 
 ## 2 · Önemli çeviri tercihleri
