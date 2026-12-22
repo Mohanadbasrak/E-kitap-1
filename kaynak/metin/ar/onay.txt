@@ -1,0 +1,8 @@
+# Bilinçli tercihler: id · kısa sebep
+on-042 · künyede özgün baskı bilgisi (CEVIRI.md bölüm 5)
+b01-028 · blok biçimi; döküm kalıbı değil
+b01-085 · resmî ürün adı; çizime sığıyor
+b01-146 · fitil, kartın başlığında; cümle "ondan" söz ediyor
+b01-208 · "بركة ذوبان" belirsiz tamlama, terim aynı
+b02-139 · "بركة ذوبانها" iyelikli biçim, terim aynı
+b02-140 · "بركة ذوبان" belirsiz tamlama, terim aynı
