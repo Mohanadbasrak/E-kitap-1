@@ -257,7 +257,7 @@ Natural Soy Wax
 Jars
 
 === b01-087 · şema yazısı · Şekil 1.3 · en çok ~19 karakter
-Paraffin Wax Pellets
+Paraffin Pellets
 
 === b01-088 · şema yazısı · Şekil 1.3 · en çok ~16 karakter
 Molds · pillars
@@ -596,7 +596,7 @@ one wick + test
 10 cm and up
 
 === b01-200 · şema yazısı · Şekil 1.5 · en çok ~45 karakter
-two wicks, same distance from center
+two wicks, evenly spaced
 
 === b01-201 · şekil yazısı
 <b>Figure 1.5</b> Containers seen from above: the candle's diameter determines how many wicks you need and how strong. In wide containers, two wicks sit at equal distances from the center.

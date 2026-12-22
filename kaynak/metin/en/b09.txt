@@ -371,7 +371,7 @@ The front label and the warning label on the base are in place, with the batch n
 A care card is in the package (Section 8.8).
 
 === b09-125 · kontrol listesi maddesi
-Glass is wrapped piece by piece and doesn't move in the box.
+Each glass is wrapped separately and doesn't shift in the box.
 
 === b09-126 · kontrol listesi maddesi
 Flammable decorations are on the outside of the package, with a note to remove them before burning.
@@ -587,7 +587,7 @@ Photograph every product with the same light and background, and your shop will 
 A video of the candle burning
 
 === b09-197 · paragraf
-A short burning video, sharp photos, and a clearly stated price build trust. Put a familiar object next to the candle to show its size.
+A short video of the flame, sharp photos, and a clearly stated price build trust. Put a familiar object next to the candle to show its size.
 
 === b09-198 · fotoğraf açıklaması
 A woman in a workshop photographing her handmade candles with a phone
