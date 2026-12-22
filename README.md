@@ -25,7 +25,7 @@
 | Dil değiştirme | Üst çubuktaki dil düğmesi (TR / EN / AR). Okuduğunuz yer, hesaplayıcılara yazdığınız sayılar ve işaretlediğiniz listeler korunur. Seçiminiz hatırlanır. Dil bağlantıları kapakta ve İçindekiler menüsünde de vardır. |
 | Telefon / tablet | Bağlantıyı açın. Üstteki **İçindekiler** düğmesi tüm bölümlere götürür. **Aa** yazı boyutunu değiştirir. Kitap, kaldığınız bölümü hatırlar. |
 | Bilgisayar | Aynı bağlantı. Hesaplayıcılar sayfanın içinde çalışır. |
-| A4 baskı / PDF | İçindekiler menüsündeki **A4 yazdır / PDF** düğmesi ya da tarayıcının Yazdır komutu. Açık olan dilde basılır. Chrome ile Türkçe 111, İngilizce 114, Arapça 113 sayfa çıkar. İçindekiler sayfa numaralıdır; her sayfada üst bilgi ve sayfa numarası bulunur. Hesaplayıcılar baskıda formül kutusuna dönüşür. |
+| A4 baskı / PDF | İçindekiler menüsündeki **A4 yazdır / PDF** düğmesi ya da tarayıcının Yazdır komutu. Açık olan dilde basılır. Chrome ile Türkçe 112, İngilizce 115, Arapça 112 sayfa çıkar. İçindekiler sayfa numaralıdır; her sayfada üst bilgi ve sayfa numarası bulunur. Hesaplayıcılar baskıda formül kutusuna dönüşür. |
 
 ---
 
@@ -62,7 +62,7 @@ Kitabın tamamı İngilizceye ve Arapçaya çevrildi. Çeviri sırasında Türk�
 - **Arapça sağdan sola.** Sayfa düzeni, menü ve şemaların okuma yönü Arapçaya göre çevrildi.
 - **Yazı tipleri cagearts.com ile aynı:** Türkçe ve İngilizcede Manrope ve Inter Tight; Arapçada sitenin Arapça sayfalarındaki El Messiri ve IBM Plex Sans Arabic.
 - **Türkiye'ye özgü bilgiler** (etiket mevzuatı, vergi, TL fiyatları, özel günler) çeviride Türkiye'ye ait olduğu belirtilerek verildi.
-- **Baskı:** Her dil A4 olarak basılabilir; içindekiler numaraları her dil için ayrı ölçüldü.
+- **Baskı:** Her dil A4 olarak basılabilir; içindekiler numaraları her dil için ayrı ölçüldü. PDF'in sayfa düzeni üç dilde de elden geçirildi: kısım başlığı ile üstündeki çizgi, liste ile onu tanıtan cümle artık ayrılmıyor; kısa tablolar bölünmüyor, uzun tablolar en az üç satırla bölünüyor; sayfa başında tek satır, sayfa sonunda boş çerçeve kalmıyor; reçeteler sayfa başına iki tane ve fotoğrafları aynı boyda.
 - **Kaynak dosyalar:** Kitap artık `kaynak/` klasöründeki metin dosyalarından kuruluyor.
 - **Küçük düzeltmeler (üç dilde):** Sayfa kenarında beliren ince gri çizgi giderildi. Bölüm bağlantıları doğru başlığa iniyor. Dik fotoğraflar yüklenirken sayfa kaymıyor. Önsözdeki alt başlığın sözcük aralığı ve etiket şemasındaki boş çubuk düzeltildi. Proje A ve B kartlarında başlık kartın ortasından değil başından başlıyor. İki ve üç sütunlu tablolar artık telefon ekranına sığıyor; daha geniş olanların altında "yana kaydırın" ipucu var. Sayı ile birimi ("0,1 g", "55–65 °C") ve aralıklar ("%6–8", "M1–M11") satır sonunda ayrılmıyor. Sorun aramada kesme işaretinin biçimi fark etmiyor. "Kaldığınız yerden devam edin" kutusu telefonda dağılmıyor, arama kutusundaki ipucu ekrana sığıyor. Bölüm 10'un açılışında reçete numaraları yazıyor (1–7 kap, 8–16 kalıp).
 

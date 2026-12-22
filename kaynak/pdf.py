@@ -108,6 +108,7 @@ def doluluk(ham, sayfa_sayisi):
 
 
 AZ = .28            # bir sayfa bundan az doluysa boş kalmış sayılır
+YALNIZ = {'b10': .45}   # son sayfasında tek reçete kalan bölüm de sıkı dizilir
 
 
 def sikistir(kitap, dil, klasor, sik):
@@ -117,7 +118,7 @@ def sikistir(kitap, dil, klasor, sik):
         bolum = bolum_sayfalari(basliklar)
         d, ilk = doluluk(ham, len(r.pages)), sorted((s, k) for k, s in bolum.items())
         ilk.append((len(r.pages), ''))
-        kalan = {k: d[ilk[i + 1][0] - 2] for i, (s, k) in enumerate(ilk[:-1]) if ilk[i + 1][0] - 1 > s and d[ilk[i + 1][0] - 2] < AZ}
+        kalan = {k: d[ilk[i + 1][0] - 2] for i, (s, k) in enumerate(ilk[:-1]) if ilk[i + 1][0] - 1 > s and d[ilk[i + 1][0] - 2] < YALNIZ.get(k, AZ)}
         yeni = dict(sik)
         for k in kalan:
             if k.startswith(('b', 'ekler')) and sik.get(k) != 'tighter':
