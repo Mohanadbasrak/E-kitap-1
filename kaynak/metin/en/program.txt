@@ -1,0 +1,65 @@
+=== program-baslik · tarayıcı sekmesindeki başlık
+Candle Making — From Scratch to Art · Cage Art Studio
+
+=== program-aciklama · arama motorlarında görünen açıklama · en çok ~170 karakter
+Cage Art Studio's guide to candles from scratch: wax, wicks, scent, silicone molds, measuring charts, troubleshooting, recipes, and your first sale. Version 2.0.0.
+
+=== program-paylasim · bağlantı paylaşıldığında görünen açıklama
+A from-scratch guide to making and selling candles: from materials to molds, from measuring to your first sale, in one book.
+
+=== program-kosu · baskıda ve PDF'te her sayfanın üstünde yazan kitap adı
+Candle Making — From Scratch to Art
+
+=== program-sema · telefonda geniş şemaların altındaki ipucu
+Scroll the diagram sideways →
+
+=== program-son · üst çubuk başlığı (kitabın son sayfasında)
+<b>The end</b> · Closing
+
+=== program-kaldiginiz · kitaba geri dönen okura bildirim; {bolum} yerine alt başlık gelir
+You left off at: {bolum}
+
+=== program-sifirla · kontrol listelerinin altındaki düğme
+Reset the list
+
+=== program-adet · hesaplayıcı sonucu, mum sayısı; çoğul biçimler | ile ayrılır
+one: {n} candle | other: {n} candles
+
+=== program-cok-az · hesaplayıcı sonucu, jel mumda boya miktarı
+a tiny bit
+
+=== program-gram · hesaplayıcı sonucu
+{n} g
+
+=== program-lira · hesaplayıcı sonucu
+{n} TL
+
+=== program-dok-kalip · hesaplayıcı sonucu, döküm sıcaklığı
+55–65 °C
+
+=== program-dok-kap · hesaplayıcı sonucu, döküm sıcaklığı
+55–60 °C
+
+=== program-dok-parafin · hesaplayıcı sonucu, döküm sıcaklığı
+~70 °C
+
+=== program-dok-jel · hesaplayıcı sonucu, döküm sıcaklığı
+85–95 °C
+
+=== program-not-kalip · hesaplayıcı notu: silikon kalıp mumu
+Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. For molded candles, 6–8% fragrance oil is enough. Demolding usually takes 3–5 hours (depending on the mold's size); wait at least 24 hours before burning.
+
+=== program-not-kap · hesaplayıcı notu: kap içi mum
+Golden Soya Wax is heated to 80–85 °C and poured into jars at 55–60 °C. Its maximum fragrance load is 8% on average. Wait at least 24 hours before burning; for the strongest scent, 1–2 weeks.
+
+=== program-not-parafin · hesaplayıcı notu: parafin; {par} ve {st} yerine hesaplanan gram gelir
+Paraffin {par} g + stearic acid {st} g (10% of the paraffin). Heat to 85–88 °C and don't go above 93 °C. Paraffin wax pellets are poured at ~70 °C, pillar candles at 77–82 °C. For pillars, 4–6% fragrance oil.
+
+=== program-not-melt · hesaplayıcı notu: wax melt
+For wax melts, use Pillar Soy Wax and 9–10% fragrance oil. Cure for at least 24 hours before use, or 1–2 weeks for the strongest scent.
+
+=== program-not-jel · hesaplayıcı notu: jel mum
+Gel candle wax melts at 90–95 °C. Use only a gel-compatible fragrance oil with a flash point of at least 77 °C (3–5%) and thick, heat-resistant glass. Very little dye, preferably liquid.
+
+=== program-dil · dil düğmesinin ekran okuyucu etiketi
+Choose a language

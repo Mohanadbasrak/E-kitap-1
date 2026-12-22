@@ -1,0 +1,677 @@
+=== b05-001 · üst çubukta kısa bölüm adı
+Scent & Color
+
+=== b05-002 · üst etiket
+Scent & Color Workshop
+
+=== b05-003 · BÖLÜM BAŞLIĞI
+Taking charge of <em>scent</em> and color
+
+=== b05-004 · bölüm girişi
+Customers choose a candle first by its color, then remember it by its scent. This chapter covers how to add fragrance oil properly, build a signature scent of your own, solve "my candle has no scent," and bring a color to the exact shade you want.
+
+=== b05-005 · madde
+Dye first, then fragrance oil off the heat: stir for a full 2 minutes.
+
+=== b05-006 · madde
+Cold throw gets stronger with curing; hot throw, with a wider melt pool.
+
+=== b05-007 · madde
+In blends too, the fragrance oils together stay within 6–10%.
+
+=== b05-008 · madde
+Adjust color by the white plate test. Yellowing from vanillin can't be undone.
+
+=== b05-009 · ALT BAŞLIK
+Adding fragrance oil the <em>right</em> way
+
+=== b05-010 · paragraf
+Two candles made with the same fragrance oil at the same load can smell very different. More often than not, the difference is in how the oil was added.
+
+=== b05-011 · adım/madde başlığı
+Dye first
+
+=== b05-012 · paragraf
+Add the dye granules while the wax is at 80–85 °C and melt them until not one is left. Fragrance oil always comes after the dye.
+
+=== b05-013 · adım/madde başlığı
+Take the pot off the heat
+
+=== b05-014 · paragraf
+Add the fragrance oil to wax that's off the heat and still at 80–85 °C. In wax that has already cooled, it can't bind: it stays at the bottom as oil or sweats out at the surface.
+
+=== b05-015 · adım/madde başlığı
+Weigh it in a separate cup
+
+=== b05-016 · paragraf
+Weigh the fragrance oil in grams, in a separate cup on a zeroed scale, then pour it into the wax. Dripping it straight from the bottle into the pot is how measurements go wrong.
+
+=== b05-017 · adım/madde başlığı
+Stir for a full 2 minutes
+
+=== b05-018 · paragraf
+Stir slowly, without foam, scraping the bottom and sides of the pot. It takes time for fragrance oil to spread evenly through the wax.
+
+=== b05-019 · adım/madde başlığı
+Melt it once
+
+=== b05-020 · paragraf
+Don't cool and reheat scented wax over and over; every cycle wears the scent out. Prepare only as much as you need.
+
+=== b05-021 · ALT BAŞLIK
+Cold throw, <em>hot</em> throw
+
+=== b05-022 · kart üst etiketi
+Cold throw
+
+=== b05-023 · kart başlığı
+The scent of an unlit candle
+
+=== b05-024 · paragraf
+What you smell when you open the lid or bring the candle to your nose. The fragrance load and cure time determine it. <strong>Cold throw makes the first sale.</strong>
+
+=== b05-025 · kart üst etiketi
+Hot throw
+
+=== b05-026 · kart başlığı
+The scent a burning candle gives the room
+
+=== b05-027 · paragraf
+The scent that rises from the melt pool. It's determined by how wide the pool is, which means by the wick. <strong>Hot throw brings customers back.</strong>
+
+=== b05-028 · fotoğraf açıklaması
+A burning candle with a wooden wick and a bottle of fragrance oil beside it
+
+=== b05-029 · şekil yazısı
+<b>Figure 5.1</b> Hot throw rises from the melt pool; the wider the pool, the better the scent spreads.
+
+=== b05-030 · paragraf
+To strengthen cold throw, let the candle cure fully: in soy candles, the scent reaches its strongest in 1–2 weeks. To strengthen hot throw, make sure the melt pool reaches the edge. If it doesn't, move to a stronger wick, or to two wicks in a wide container. When you test hot throw, burn the candle for 2–4 hours and judge it in different rooms and with a few people.
+
+=== b05-031 · ALT BAŞLIK
+The scent map and <em>blending</em>
+
+=== b05-032 · paragraf
+You can use ready-made fragrance oils on their own. But blend two or three of them, and you create a signature scent nobody else has. To do that, it helps to know which "note" each scent belongs to.
+
+=== b05-033 · ekran okuyucu etiketi
+Scent pyramid: top, middle, and base notes
+
+=== b05-034 · şema yazısı · Şekil 5.2 · en çok ~76 karakter
+TOP NOTES
+
+=== b05-035 · şema yazısı · Şekil 5.2 · en çok ~139 karakter
+the first impression
+
+=== b05-036 · şema yazısı · Şekil 5.2 · en çok ~123 karakter
+Bergamot · Mandarin · Lemongrass
+
+=== b05-037 · şema yazısı · Şekil 5.2 · en çok ~92 karakter
+MIDDLE NOTES · the heart of the scent
+
+=== b05-038 · şema yazısı · Şekil 5.2 · en çok ~125 karakter
+Lavender · Rose · Jasmine · Lilac · Cherry Blossom
+
+=== b05-039 · şema yazısı · Şekil 5.2 · en çok ~128 karakter
+Ginger · Apple Cinnamon · Pumpkin Cinnamon
+
+=== b05-040 · şema yazısı · Şekil 5.2 · en çok ~102 karakter
+BASE NOTES · the longest-lasting
+
+=== b05-041 · şema yazısı · Şekil 5.2 · en çok ~119 karakter
+Vanilla · Coffee · Amber · Sandalwood · Patchouli
+
+=== b05-042 · şema yazısı · Şekil 5.2 · en çok ~130 karakter
++ Citronella · Green Tea · Ocean
+
+=== b05-043 · şema yazısı · Şekil 5.2 · en çok ~128 karakter
+Green Apple · Strawberry · Mango
+
+=== b05-044 · şekil yazısı
+<b>Figure 5.2</b> The note pyramid of Cage Art Studio fragrance oils. A good blend pairs the staying power of a base note with the brightness of a top or middle note.
+
+=== b05-045 · paragraf
+A good blend usually pairs the staying power of a base note with the brightness of a top or middle note. Blending has three rules:
+
+=== b05-046 · madde
+<strong>The total load doesn't change.</strong> Even in a blend, the fragrance oils together stay within 6–10% of the wax. Example: 8% for 500 g wax = 40 g → 24 g Lavender + 16 g Bergamot (60/40).
+
+=== b05-047 · madde
+<strong>Try it in a small batch.</strong> Before you pour a big run, make a test of a few candles and judge it after curing.
+
+=== b05-048 · madde
+<strong>Write it down in grams.</strong> You can only repeat a blend you love if you wrote down its grams.
+
+=== b05-049 · sütun başlığı
+Blend
+
+=== b05-050 · sütun başlığı
+Ratio
+
+=== b05-051 · sütun başlığı
+Character
+
+=== b05-052 · sütun başlığı
+Season
+
+=== b05-053 · hücre · sütun: Harman
+Vanilla · Coffee
+
+=== b05-054 · hücre · sütun: Karakter
+Sweet, gourmand
+
+=== b05-055 · hücre · sütun: Sezon · 2 yerde
+All year
+
+=== b05-056 · hücre · sütun: Harman
+Lavender · Bergamot
+
+=== b05-057 · hücre · sütun: Karakter
+Fresh, calm
+
+=== b05-058 · hücre · sütun: Sezon
+Spring, summer
+
+=== b05-059 · hücre · sütun: Harman
+Rose · Jasmine
+
+=== b05-060 · hücre · sütun: Karakter
+Elegant, floral
+
+=== b05-061 · hücre · sütun: Sezon
+Engagements, weddings, Mother's Day
+
+=== b05-062 · hücre · sütun: Harman
+Lilac · Lavender
+
+=== b05-063 · hücre · sütun: Karakter
+Soft and springlike
+
+=== b05-064 · hücre · sütun: Sezon
+Mother's Day
+
+=== b05-065 · hücre · sütun: Harman
+Strawberry · Vanilla
+
+=== b05-066 · hücre · sütun: Karakter
+Sweet and fruity
+
+=== b05-067 · hücre · sütun: Sezon
+Valentine's Day
+
+=== b05-068 · hücre · sütun: Harman
+Mango · Green Apple
+
+=== b05-069 · hücre · sütun: Karakter
+Tropical, lively
+
+=== b05-070 · hücre · sütun: Sezon
+Summer
+
+=== b05-071 · hücre · sütun: Harman
+Green Tea · Lemongrass
+
+=== b05-072 · hücre · sütun: Karakter
+Clean, spa-like
+
+=== b05-073 · hücre · sütun: Harman
+Ocean · Lemongrass
+
+=== b05-074 · hücre · sütun: Karakter
+Sea breeze
+
+=== b05-075 · hücre · sütun: Sezon
+Summer weddings
+
+=== b05-076 · hücre · sütun: Harman
+Sandalwood · Bergamot
+
+=== b05-077 · hücre · sütun: Karakter
+Woody, fresh
+
+=== b05-078 · hücre · sütun: Sezon · 2 yerde
+Fall
+
+=== b05-079 · hücre · sütun: Harman
+Patchouli · Sandalwood
+
+=== b05-080 · hücre · sütun: Karakter
+Deep, woody
+
+=== b05-081 · hücre · sütun: Sezon
+Winter
+
+=== b05-082 · hücre · sütun: Harman
+Amber · Mandarin
+
+=== b05-083 · hücre · sütun: Karakter
+Warm, glowing
+
+=== b05-084 · hücre · sütun: Sezon
+Fall, winter
+
+=== b05-085 · hücre · sütun: Harman
+Apple Cinnamon · Ginger
+
+=== b05-086 · hücre · sütun: Karakter
+Spicy, warm
+
+=== b05-087 · hücre · sütun: Sezon · 2 yerde
+New Year's
+
+=== b05-088 · hücre · sütun: Harman
+Mandarin · Ginger
+
+=== b05-089 · hücre · sütun: Karakter
+Citrus and spice
+
+=== b05-090 · hücre · sütun: Harman
+Pumpkin Cinnamon · Mandarin
+
+=== b05-091 · hücre · sütun: Karakter
+A fall dessert
+
+=== b05-092 · tablo yazısı
+<b>Table 5.1</b> Starter blends with Cage Art Studio fragrance oils. Ratios are percentages of the total fragrance oil: 145 g of wax at 8% takes 12 g of fragrance oil = 7 g Mandarin + 5 g Ginger.
+
+=== b05-093 · ALT BAŞLIK
+Why doesn't my candle <em>smell?</em>
+
+=== b05-094 · paragraf
+The answer to "my candle has no scent" isn't more fragrance oil. Find the cause first:
+
+=== b05-095 · sütun başlığı
+Symptom
+
+=== b05-096 · sütun başlığı
+Likely cause
+
+=== b05-097 · sütun başlığı
+Fix
+
+=== b05-098 · hücre · sütun: Belirti
+No scent at all
+
+=== b05-099 · hücre · sütun: Muhtemel sebep
+Too little fragrance oil, or measured by the spoon or in milliliters
+
+=== b05-100 · hücre · sütun: Çözüm
+Weigh in grams; start at 8%.
+
+=== b05-101 · hücre · sütun: Belirti
+Freshly poured candle smells weak
+
+=== b05-102 · hücre · sütun: Muhtemel sebep
+Not cured long enough
+
+=== b05-103 · hücre · sütun: Çözüm
+Let soy candles sit for 1–2 weeks, lidded, somewhere cool.
+
+=== b05-104 · hücre · sütun: Belirti
+Oil at the bottom or on the surface
+
+=== b05-105 · hücre · sütun: Muhtemel sebep
+Fragrance oil added to cool wax, or not stirred enough
+
+=== b05-106 · hücre · sütun: Çözüm
+Add it at 80–85 °C, off the heat; stir for 2 minutes.
+
+=== b05-107 · hücre · sütun: Belirti
+Smells when cold, not when burning
+
+=== b05-108 · hücre · sütun: Muhtemel sebep
+Melt pool isn't reaching the edge
+
+=== b05-109 · hücre · sütun: Çözüm
+Stronger wick; two wicks in a wide container.
+
+=== b05-110 · hücre · sütun: Belirti
+Works in a small room, not in the living room
+
+=== b05-111 · hücre · sütun: Muhtemel sebep
+Narrow container, small pool
+
+=== b05-112 · hücre · sütun: Çözüm
+Choose a wide-mouthed container and two wicks.
+
+=== b05-113 · hücre · sütun: Belirti
+Oil droplets on the surface
+
+=== b05-114 · hücre · sütun: Muhtemel sebep
+Too much fragrance oil, or cooling too fast
+
+=== b05-115 · hücre · sütun: Çözüm
+Keep the load under 10%; cool slowly.
+
+=== b05-116 · hücre · sütun: Belirti
+Wax has been melted several times
+
+=== b05-117 · hücre · sütun: Muhtemel sebep
+Reheating has worn the scent out
+
+=== b05-118 · hücre · sütun: Çözüm
+Melt wax once; prepare only what you need.
+
+=== b05-119 · hücre · sütun: Belirti
+Has faded over time
+
+=== b05-120 · hücre · sütun: Muhtemel sebep
+Stored without a lid, in light or heat
+
+=== b05-121 · hücre · sütun: Çözüm
+Store with the lid on, somewhere cool and dark.
+
+=== b05-122 · hücre · sütun: Belirti
+Coffee beans or dried lavender added
+
+=== b05-123 · hücre · sütun: Muhtemel sebep
+Decorations don't give scent
+
+=== b05-124 · hücre · sütun: Çözüm
+Let the fragrance oil do the scenting. Keep flammable decorations out of the candle; use them on the outside of the packaging (Section 6.4).
+
+=== b05-125 · tablo yazısı
+<b>Table 5.2</b> Diagnosing scent problems. Change only one variable per test, and keep one sample candle as a reference.
+
+=== b05-126 · ALT BAŞLIK
+Adding <em>color</em>
+
+=== b05-127 · paragraf
+Coloring with dye granules is easy, but hitting the same shade again and again takes discipline. "The same color only comes from the same measurements."
+
+=== b05-128 · adım/madde başlığı
+Weigh
+
+=== b05-129 · paragraf
+Weigh the wax and the dye: 0.7–1 g for 1 kg of wax. For small amounts, use a scale that reads to 0.1 g, or start with "a few granules."
+
+=== b05-130 · adım/madde başlığı
+Melt at 80–85 °C
+
+=== b05-131 · paragraf
+Stir until no granules are left at the bottom of the pot. Unmelted granules leave specks in the candle and clog the wick.
+
+=== b05-132 · adım/madde başlığı
+White plate test
+
+=== b05-133 · paragraf
+Drip a little wax onto a white plate or paper towel and wait for it to set. Melted wax looks dark, so judge by the drop once it has set.
+
+=== b05-134 · adım/madde başlığı
+Adjust
+
+=== b05-135 · paragraf
+To go darker, add a tiny bit of dye; to go lighter, add undyed wax. Write down every addition in grams.
+
+=== b05-136 · adım/madde başlığı
+Fragrance oil and pouring
+
+=== b05-137 · paragraf
+Add the fragrance oil, stir for 2 minutes, and pour at the pouring temperature. With dark colors, always do a test burn.
+
+=== b05-138 · kart başlığı
+Soy wax
+
+=== b05-139 · paragraf
+Its creamy white base gives soft, pastel shades.
+
+=== b05-140 · kart başlığı
+Paraffin
+
+=== b05-141 · paragraf
+Gives cleaner, more vivid color; shades look saturated on its glossy surface.
+
+=== b05-142 · kart başlığı
+Gel
+
+=== b05-143 · paragraf
+A tiny amount of dye is enough. Try a single granule in a spoonful of gel first. If it turns cloudy, let the container or the decorations bring the color.
+
+=== b05-144 · paragraf
+Dark, intense colors strain the wick. Don't go over 1 g of dye per 1 kg; if you want a deep shade, test a wick one size stronger.
+
+=== b05-145 · ALT BAŞLIK
+Color mixing <em>chart</em>
+
+=== b05-146 · paragraf
+Eleven colors can give you hundreds of shades. When you mix, always start with the lighter color and add the darker one little by little.
+
+=== b05-147 · ekran okuyucu etiketi
+Color mixing diagram
+
+=== b05-148 · şema yazısı · Şekil 5.3 · en çok ~31 karakter
+Orange, coral
+
+=== b05-149 · şema yazısı · Şekil 5.3 · en çok ~34 karakter
+Purple · less blue = burgundy
+
+=== b05-150 · şema yazısı · Şekil 5.3 · en çok ~39 karakter
+Green
+
+=== b05-151 · şema yazısı · Şekil 5.3 · en çok ~32 karakter
+Pink, pastel
+
+=== b05-152 · şema yazısı · Şekil 5.3 · en çok ~15 karakter
+Burgundy
+
+=== b05-153 · şema yazısı · Şekil 5.3 · en çok ~18 karakter
+Dark forest green
+
+=== b05-154 · şema yazısı · Şekil 5.3 · en çok ~20 karakter
+Mustard, golden
+
+=== b05-155 · şema yazısı · Şekil 5.3 · en çok ~17 karakter
+Earth, caramel
+
+=== b05-156 · şekil yazısı
+<b>Figure 5.3</b> Mixing dye granules. Start with the lighter color, add the darker one little by little, and decide by the white plate test.
+
+=== b05-157 · sütun başlığı
+Mix
+
+=== b05-158 · sütun başlığı
+Result
+
+=== b05-159 · sütun başlığı
+Tip
+
+=== b05-160 · hücre · sütun: Karışım
+Red + Yellow
+
+=== b05-161 · hücre · sütun: Sonuç
+Orange, coral
+
+=== b05-162 · hücre · sütun: İpucu
+Start with mostly yellow.
+
+=== b05-163 · hücre · sütun: Karışım
+Red + a little Blue
+
+=== b05-164 · hücre · sütun: Sonuç
+Purple, burgundy
+
+=== b05-165 · hücre · sütun: İpucu
+The less blue, the closer to burgundy.
+
+=== b05-166 · hücre · sütun: Karışım
+Yellow + Blue
+
+=== b05-167 · hücre · sütun: Sonuç
+Green
+
+=== b05-168 · hücre · sütun: İpucu
+Turquoise + Yellow gives a livelier green.
+
+=== b05-169 · hücre · sütun: Karışım
+Any color + White
+
+=== b05-170 · hücre · sütun: Sonuç
+Pastel, opaque
+
+=== b05-171 · hücre · sütun: İpucu
+Gives a milky, matte surface.
+
+=== b05-172 · hücre · sütun: Karışım
+Red + some White
+
+=== b05-173 · hücre · sütun: Sonuç
+Pink
+
+=== b05-174 · hücre · sütun: İpucu
+For powder pink, use very little red.
+
+=== b05-175 · hücre · sütun: Karışım
+Color + a tiny bit of Black
+
+=== b05-176 · hücre · sütun: Sonuç
+A darker shade
+
+=== b05-177 · hücre · sütun: İpucu
+Add black one granule at a time.
+
+=== b05-178 · hücre · sütun: Karışım
+Brown + Orange
+
+=== b05-179 · hücre · sütun: Sonuç
+Earth, caramel
+
+=== b05-180 · hücre · sütun: İpucu
+For fall collections.
+
+=== b05-181 · hücre · sütun: Karışım
+Red + a tiny bit of Brown
+
+=== b05-182 · hücre · sütun: Sonuç
+Burgundy
+
+=== b05-183 · hücre · sütun: İpucu
+A New Year's classic.
+
+=== b05-184 · hücre · sütun: Karışım
+Green + a little Brown or Black
+
+=== b05-185 · hücre · sütun: Sonuç
+Dark forest green
+
+=== b05-186 · hücre · sütun: İpucu
+For pine cones and evergreens.
+
+=== b05-187 · hücre · sütun: Karışım
+Yellow + a little Brown
+
+=== b05-188 · hücre · sütun: Sonuç
+Mustard, golden
+
+=== b05-189 · hücre · sütun: İpucu
+Dye can't give a metallic shine.
+
+=== b05-190 · hücre · sütun: Karışım
+Undyed soy
+
+=== b05-191 · hücre · sütun: Sonuç
+Off-white, "snow"
+
+=== b05-192 · hücre · sütun: İpucu
+For winter and minimal designs.
+
+=== b05-193 · tablo yazısı
+<b>Table 5.3</b> Color mixes. Granule colors: White, Yellow, Orange, Red, Pink, Purple, Blue, Turquoise, Green, Brown, Black.
+
+=== b05-194 · ALT BAŞLIK
+Yellowing and <em>fading</em>
+
+=== b05-195 · paragraf
+When a white or light-colored candle yellows over time, it's usually chemistry, not a mistake in the making. Yellowing is a visual change and doesn't affect how the candle burns.
+
+=== b05-196 · madde
+<strong>Vanillin:</strong> The vanillin in Vanilla and some sweet scents darkens with air and light. It shows more in soy wax and can't be reversed.
+
+=== b05-197 · madde
+<strong>Some citrus notes</strong> can also oxidize over time and change the color.
+
+=== b05-198 · madde
+<strong>Overheating:</strong> Keeping wax above 85 °C for a long time yellows it.
+
+=== b05-199 · madde
+<strong>Sun and light:</strong> Light shades fade fastest. Amber glass cuts the light but doesn't guarantee anything.
+
+=== b05-200 · fotoğraf açıklaması
+A white jar candle and a dried rose on a brown background
+
+=== b05-201 · şekil yazısı
+<b>Figure 5.4</b> In light-colored candles, scents that contain vanillin can cause yellowing over time; warm shades make the change look natural.
+
+=== b05-202 · kutu etiketi
+What should you do?
+
+=== b05-203 · paragraf
+For vanilla candles, choose cream, caramel, or coffee shades; a tiny amount of white dye granules hides yellowing for a while. Store candles out of the sun. With white figure candles, try a new fragrance oil in a single candle first and wait a few days. To find out whether a fragrance oil causes yellowing, compare two samples from the same batch, one scented and one unscented, side by side in the same light.
+
+=== b05-204 · ALT BAŞLIK
+Shine, pearl, and the <em>final coat</em>
+
+=== b05-205 · ara başlık
+Candle <em>polish</em>
+
+=== b05-206 · paragraf
+<strong>Candle Polish</strong> gives the outside of a demolded candle a glossy, smooth coat. It brings colors to life and protects the candle from dust, scratches, and fingerprints. The difference shows most on figure candles and patterned molded candles. It works best on paraffin; on soy wax, test it on one candle first. Jar and gel candles don't need it.
+
+=== b05-207 · adım/madde başlığı
+The candle should be fully hard
+
+=== b05-208 · paragraf
+If a touch leaves no fingerprint, it's ready. Smooth out any pour lines or rough edges first, and take off dust with a dry cloth.
+
+=== b05-209 · adım/madde başlığı
+Prepare the space
+
+=== b05-210 · paragraf
+Work in a ventilated space away from flames, with gloves and a mask on. The polish is flammable.
+
+=== b05-211 · adım/madde başlığı
+Apply it thin and even
+
+=== b05-212 · paragraf
+Apply a single thin coat. Don't get polish on the wick.
+
+=== b05-213 · adım/madde başlığı
+Leave it to dry
+
+=== b05-214 · paragraf
+Leave it on a level surface, untouched, for 5–6 hours.
+
+=== b05-215 · adım/madde başlığı
+Optional second coat
+
+=== b05-216 · paragraf
+For a deeper shine, apply a second coat and wait 5–6 hours again.
+
+=== b05-217 · adım/madde başlığı
+Full drying
+
+=== b05-218 · paragraf
+Wait <strong>24 hours</strong> before packing, selling, or burning.
+
+=== b05-219 · küçük not
+Varnish, nail polish, hair spray, and furniture polish aren't suitable for candles.
+
+=== b05-220 · ara başlık
+Pearl powder candles, pearl pigment, and <em>mica</em>
+
+=== b05-221 · kart başlığı
+Pearl Powder Candle
+
+=== b05-222 · paragraf
+Despite the name, it isn't a pigment but a vanilla-scented <strong>candle in granule form</strong>. You pour it into a container, set one of the 20 mini wicks in it (with about 0.5 cm of wick above the surface), and light it. There's nothing to melt and nothing to add; don't mix it into other wax.
+
+=== b05-223 · kart başlığı
+Mica and pearl pigment
+
+=== b05-224 · paragraf
+These don't dissolve in wax. <strong>Never mix them into</strong> a candle with a wick: in the pool they clog the wick, cause tunneling, or put the candle out. Use them only on the outside of decorative candles, in a thin layer over a small area, with a soft brush.
+
+=== b05-225 · kutu etiketi
+Caution · Painted and decorated figures
+
+=== b05-226 · paragraf
+Candles painted on the outside with pigment, glitter, or pearl powder count as <strong>decorative</strong>. If pigment gets into the melt pool, it clogs the wick. These candles aren't for burning. When you sell them, tell your customer clearly: "Decorative item, do not burn."

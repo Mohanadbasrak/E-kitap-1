@@ -1,2 +1,8 @@
 # Bilinçli tercihler: denetleyicinin uyarısı doğru görüldü, metin böyle kalacak
 on-042 · kılavuz bölüm 5: "Önceki sürüm: 1.0.0" yerine "Original edition: Turkish, November 2026"
+b01-028 · blok wax: "kalıp" burada döküm kalıbı değil, blok biçimi
+b04-063 · ürün adı İngilizcede de "Wax melt"
+b04-224 · ürün adları İngilizcede de aynı
+ekler-146 · terim İngilizcede de "Wax melt"
+b09-164 · tarih sözlükteki gibi yazıldı: December 10, 2020
+b09-284 · sözlükteki karşılık: "second Sunday in May"

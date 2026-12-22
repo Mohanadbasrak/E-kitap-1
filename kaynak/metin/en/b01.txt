@@ -617,7 +617,7 @@ Four things that change the wick you need
 <strong>Light scent or no scent:</strong> A wick one size thinner is usually enough.
 
 === b01-207 · kutu etiketi
-What a healthy burn measures
+A healthy burn, in numbers
 
 === b01-208 · paragraf
 The flame should be calm and <strong>1–2.5 cm</strong> tall. The melt pool should reach the edge within <strong>3–4 hours</strong> and stay <strong>6–13 mm</strong> deep. There should be no soot and no constant smoke. You'll check these numbers with the burn test in Section 8.7.
@@ -887,7 +887,7 @@ A decorative glass or vase may not be suitable as a candle container. Glass that
 Equipment: <em>set up</em> your workshop
 
 === b01-297 · paragraf
-Good news: candle making doesn't call for expensive equipment. The essentials below are more than enough for your first candles, and you can add the rest as you need it.
+Good news: candle making doesn't call for expensive equipment. The seven essentials below are more than enough for your first candles, and you can add the rest as you need it.
 
 === b01-298 · fotoğraf açıklaması
 Wax in a steel container on a precision scale

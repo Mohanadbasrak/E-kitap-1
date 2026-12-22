@@ -1,0 +1,1019 @@
+=== b09-001 · üst çubukta kısa bölüm adı
+Selling
+
+=== b09-002 · üst etiket
+From Hobby to Business
+
+=== b09-003 · BÖLÜM BAŞLIĞI
+Your candles are ready to <em>sell</em>
+
+=== b09-004 · bölüm girişi
+You can make beautiful candles. So what happens when people start paying for them? This chapter takes a realistic look at turning your hobby into a small, solid business: costs, pricing, quality, labels, packaging, sales channels, and a calendar of special occasions.
+
+=== b09-005 · madde
+<strong>Price = cost ÷ (1 − margin)</strong>; adding a percentage on top of cost eats away at your margin.
+
+=== b09-006 · madde
+Build the marketplace commission into your price from the start.
+
+=== b09-007 · madde
+Give every batch a number, and tie the label to that record.
+
+=== b09-008 · madde
+The ingredients in the fragrance oil decide the allergen label. The IFRA limit is a ceiling, not a recommended load.
+
+=== b09-009 · kutu etiketi
+A word of warning first
+
+=== b09-010 · paragraf
+Making a good product and building a good business are different skills. Most handmade businesses struggle not because the product is bad but because nobody knows the numbers. If you set a price without knowing your costs, you can lose money without noticing. So we're starting with the math, not the romance.
+
+=== b09-011 · ALT BAŞLIK
+Know your <em>costs</em> first
+
+=== b09-012 · paragraf
+You can't set a price until you know what a candle really costs you. The example below is the material cost of a candle in a 150 g frosted amber candle glass, made with Golden Soya Wax and 8% Lavender fragrance oil: 139 g wax + 11 g fragrance oil + one 8 cm pre-tabbed wick.
+
+=== b09-013 · sütun başlığı
+Item
+
+=== b09-014 · sütun başlığı
+Small pack
+
+=== b09-015 · sütun başlığı · 2 yerde
+Per candle
+
+=== b09-016 · sütun başlığı
+Large pack
+
+=== b09-017 · hücre · sütun: Kalem
+Golden Soya Wax · 139 g
+
+=== b09-018 · hücre · sütun: Küçük paketle
+1 kg · 399 TL
+
+=== b09-019 · hücre · sütun: Mum başına
+55.46 TL
+
+=== b09-020 · hücre · sütun: Büyük paketle
+25 kg · 9,499 TL
+
+=== b09-021 · hücre · sütun: Mum başına
+52.81 TL
+
+=== b09-022 · hücre · sütun: Kalem
+Fragrance oil · 11 g
+
+=== b09-023 · hücre · sütun: Küçük paketle
+100 ml · 409 TL
+
+=== b09-024 · hücre · sütun: Mum başına
+44.99 TL
+
+=== b09-025 · hücre · sütun: Büyük paketle
+1,000 ml · 3,279 TL
+
+=== b09-026 · hücre · sütun: Mum başına
+36.07 TL
+
+=== b09-027 · hücre · sütun: Kalem
+Candle glass
+
+=== b09-028 · hücre · sütun: Küçük paketle
+10 pcs. · 929 TL
+
+=== b09-029 · hücre · sütun: Mum başına
+92.90 TL
+
+=== b09-030 · hücre · sütun: Büyük paketle
+100 pcs. · 7,899 TL
+
+=== b09-031 · hücre · sütun: Mum başına
+78.99 TL
+
+=== b09-032 · hücre · sütun: Kalem
+Wick 8 cm
+
+=== b09-033 · hücre · sütun: Küçük paketle
+25 pcs. · 69 TL
+
+=== b09-034 · hücre · sütun: Mum başına
+2.76 TL
+
+=== b09-035 · hücre · sütun: Büyük paketle
+1,000 pcs. · 2,199 TL
+
+=== b09-036 · hücre · sütun: Mum başına
+2.20 TL
+
+=== b09-037 · hücre · sütun: Kalem
+Materials total
+
+=== b09-038 · hücre · sütun: Mum başına
+196.11 TL
+
+=== b09-039 · hücre · sütun: Mum başına
+170.07 TL
+
+=== b09-040 · tablo yazısı
+<b>Table 9.1</b> Sample material costs (at October 2026 prices in Türkiye; check cagearts.com for current ones). For fragrance oil we've assumed 1 g ≈ 1 ml; weigh your own bottle to correct this.
+
+=== b09-041 · kart başlığı
+47%
+
+=== b09-042 · paragraf
+In this example, almost half the cost is the glass. No decision affects your costs more than your choice of container.
+
+=== b09-043 · kart başlığı
+13%
+
+=== b09-044 · paragraf
+Buying in large packs makes the same candle about 13% cheaper.
+
+=== b09-045 · kart başlığı
+~34 TL
+
+=== b09-046 · paragraf
+A molded candle has no container: one Mini Bubble (43.5 g wax + 3.5 g fragrance oil + wick) costs about 34 TL.
+
+=== b09-047 · ara başlık
+Costs that aren't in the table but are still costs
+
+=== b09-048 · madde
+Labels, boxes, and packaging; shipping boxes and filler.
+
+=== b09-049 · madde
+Trial and test candles; waste.
+
+=== b09-050 · madde
+A share of electricity and equipment (thermometer, scale, melting pot, molds). <strong>Divide the price of a mold by the number of candles you'll pour in it, and add that to the cost.</strong>
+
+=== b09-051 · madde
+Wick stickers, and the shipping you pay on materials.
+
+=== b09-052 · madde
+<strong>Your labor:</strong> Your hourly rate ÷ the number of candles you make in an hour. Your time isn't free; skip this line and you're giving your work away.
+
+=== b09-053 · ALT BAŞLIK
+Pricing: from cost to <em>value</em>
+
+=== b09-054 · paragraf
+Once you have your unit cost, setting a price is a matter of using a formula. The right one starts from the <strong>profit margin</strong> you want:
+
+=== b09-055 · formül
+Price = Cost ÷ (1 − <em>margin</em>)
+
+=== b09-056 · formül açıklaması
+250 TL cost, 50% margin → 250 ÷ 0.50 = 500 TL. Shortcut: a 50% margin is 2 times the cost.
+
+=== b09-057 · kutu etiketi
+A common mistake
+
+=== b09-058 · paragraf
+Adding 40% to your cost (250 → 350 TL) doesn't give you a 40% margin, only about <strong>29%</strong>. For a true 40% margin, the price has to be 250 ÷ 0.60 = <strong>416.67 TL</strong>.
+
+=== b09-059 · sütun başlığı
+Cost
+
+=== b09-060 · sütun başlığı
+40% margin
+
+=== b09-061 · sütun başlığı
+50% margin
+
+=== b09-062 · sütun başlığı
+60% margin
+
+=== b09-063 · hücre · sütun: Maliyet
+200 TL
+
+=== b09-064 · hücre · sütun: %40 marj
+333.33 TL
+
+=== b09-065 · hücre · sütun: %50 marj
+400 TL
+
+=== b09-066 · hücre · sütun: %60 marj / %50 marj / %40 marj · 3 yerde
+500 TL
+
+=== b09-067 · hücre · sütun: Maliyet
+250 TL
+
+=== b09-068 · hücre · sütun: %40 marj
+416.67 TL
+
+=== b09-069 · hücre · sütun: %60 marj
+625 TL
+
+=== b09-070 · hücre · sütun: Maliyet
+300 TL
+
+=== b09-071 · hücre · sütun: %50 marj
+600 TL
+
+=== b09-072 · hücre · sütun: %60 marj
+750 TL
+
+=== b09-073 · tablo yazısı
+<b>Table 9.2</b> Selling price by margin.
+
+=== b09-074 · ekran okuyucu etiketi
+What a price is made of: cost, profit, and commission
+
+=== b09-075 · şema yazısı · Şekil 9.1 · en çok ~94 karakter
+Cost 250 TL · target margin 50%
+
+=== b09-076 · şema yazısı · Şekil 9.1 · en çok ~42 karakter
+Cost 250 TL
+
+=== b09-077 · şema yazısı · Şekil 9.1 · en çok ~41 karakter
+Profit 250 TL
+
+=== b09-078 · şema yazısı · Şekil 9.1 · en çok ~115 karakter
+Price = 250 ÷ (1 − 0.50) = 500 TL
+
+=== b09-079 · şema yazısı · Şekil 9.1 · en çok ~92 karakter
+On a marketplace with 15% commission
+
+=== b09-080 · şema yazısı · Şekil 9.1 · en çok ~33 karakter
+Cost 250
+
+=== b09-081 · şema yazısı · Şekil 9.1 · en çok ~27 karakter
+Profit ~222
+
+=== b09-082 · şema yazısı · Şekil 9.1 · en çok ~11 karakter
+15% · 83
+
+=== b09-083 · şema yazısı · Şekil 9.1 · en çok ~20 karakter
+= 555.56 TL
+
+=== b09-084 · şema yazısı · Şekil 9.1 · en çok ~118 karakter
+Price = 250 ÷ (1 − 0.40 − 0.15) · margin 40%
+
+=== b09-085 · şekil yazısı
+<b>Figure 9.1</b> What a price is made of: margin and commission are calculated as part of the price, not as a percentage on top of cost.
+
+=== b09-086 · ara başlık
+On channels that charge commission
+
+=== b09-087 · paragraf
+Marketplaces take a commission on every sale. If you don't build it into your price from the start, your margin melts away:
+
+=== b09-088 · formül
+Price = Cost ÷ (1 − margin − <em>commission</em>)
+
+=== b09-089 · formül açıklaması
+250 TL cost, 40% margin: 416.67 TL on your own site · 555.56 TL with 15% commission · 714.29 TL with 25% commission.
+
+=== b09-090 · paragraf
+When you plan, allow 15–25% for commission, and check the current rate for the category you'll sell in.
+
+=== b09-091 · ara başlık
+Corporate and larger orders
+
+=== b09-092 · paragraf
+When you sell many candles to shops, cafés, and boutiques, or to companies, your pricing has two layers. The common practice is to set your selling price at <strong>2 times</strong> your cost (250 TL → 500 TL), or 2.5–3 times if you want to leave the shop room for promotions. Shops usually sell a product for at least 2 times what they paid for it (≈1,000 TL). If you plan to work with shops, set your own retail price close to their shelf price rather than by Table 9.2. Otherwise you'll be competing with the very shops that buy from you.
+
+=== b09-093 · kutu etiketi
+Look at the market, then decide
+
+=== b09-094 · paragraf
+If the formula gives you a price well above the market, bring down the cost instead of the price: buy in large packs, choose a more economical container, or focus on molded candles, which need no container. Selling cheap is a trap. You lose money, and the product looks worthless.
+
+=== b09-095 · ara başlık
+Cost and <em>price</em>
+
+=== b09-096 · form etiketi
+Wax (g)
+
+=== b09-097 · form etiketi
+Wax price (TL/kg)
+
+=== b09-098 · form etiketi
+Fragrance oil (g)
+
+=== b09-099 · form etiketi
+Fragrance oil price (TL/100 ml)
+
+=== b09-100 · form etiketi
+Container / mold share (TL)
+
+=== b09-101 · form etiketi
+Wick, label, packaging (TL)
+
+=== b09-102 · form etiketi
+Labor (TL / candle)
+
+=== b09-103 · form etiketi
+Target margin (%)
+
+=== b09-104 · form etiketi
+Commission (%)
+
+=== b09-105 · etiket
+Materials
+
+=== b09-106 · etiket
+Unit cost
+
+=== b09-107 · öne çıkan bilgi
+Selling price
+
+=== b09-108 · etiket
+Profit per candle
+
+=== b09-109 · küçük not
+Labor = your hourly rate ÷ candles you make in an hour. Margin and commission together must be under 100%.
+
+=== b09-110 · yalnız baskıda görünen formül notu
+Formula: Unit cost = Wax + Fragrance oil + Container + Other + Labor · Price = Unit cost ÷ (1 − margin − commission)
+
+=== b09-111 · ALT BAŞLIK
+Quality control and <em>batch</em> records
+
+=== b09-112 · paragraf
+For a maker who sells, the most valuable tool is the notebook. Keeping records is the only way to repeat the same candle exactly months later, or to find the cause when a customer complains.
+
+=== b09-113 · fotoğraf açıklaması
+Wax in a steel pot and glass containers with wicks
+
+=== b09-114 · şekil yazısı
+<b>Figure 9.2</b> Record every batch along with its recipe; the same result only comes from the same measurements.
+
+=== b09-115 · madde
+<strong>Test every formula.</strong> Put each combination of wax, fragrance oil and load, dye, wick, and container through a full burn test (Section 8.7). If one of the components changes, test again.
+
+=== b09-116 · madde
+<strong>Give every batch a number.</strong> Record the recipe, the date, and the grams under the batch number, so the number on the label leads back to that record.
+
+=== b09-117 · madde
+<strong>Weigh in grams.</strong> The same color and scent only come from the same measurements.
+
+=== b09-118 · madde
+<strong>Keep a sample.</strong> Set aside one candle from every batch as a reference.
+
+=== b09-119 · madde
+<strong>Keep your range small.</strong> Start with a few containers and a few scents; buying in large packs and tracking stock get easier.
+
+=== b09-120 · ara başlık
+Before-you-ship checklist
+
+=== b09-121 · kontrol listesi maddesi
+The candle has cured for at least 24 hours; for candles you sell, preferably 1–2 weeks.
+
+=== b09-122 · kontrol listesi maddesi
+The surface is clean; the wick is centered and trimmed to 0.5 cm.
+
+=== b09-123 · kontrol listesi maddesi
+The front label and the warning label on the base are in place, with the batch number written in.
+
+=== b09-124 · kontrol listesi maddesi
+A care card is in the package (Section 8.8).
+
+=== b09-125 · kontrol listesi maddesi
+Glass is wrapped piece by piece and doesn't move in the box.
+
+=== b09-126 · kontrol listesi maddesi
+Flammable decorations are outside the package, or a note says to remove them.
+
+=== b09-127 · ALT BAŞLIK
+Labels and your <em>legal</em> responsibilities
+
+=== b09-128 · paragraf
+A candle's label isn't only there for your brand; it's also about safety and legal responsibility. A good label has two parts.
+
+=== b09-129 · fotoğraf açıklaması
+Candle in a green glass jar with a blank label
+
+=== b09-130 · şekil yazısı
+<b>Figure 9.3</b> A simple front label: leave enough room for the product name, net weight, and batch number.
+
+=== b09-131 · kart üst etiketi
+Front label
+
+=== b09-132 · kart başlığı
+Introduces the product
+
+=== b09-133 · madde
+Product name and scent name
+
+=== b09-134 · madde
+<strong>Net weight:</strong> wax + fragrance oil + dye only; not the container or wick
+
+=== b09-135 · madde
+Maker's name and address
+
+=== b09-136 · madde
+Batch number
+
+=== b09-137 · madde
+Optional: type of wax, scent notes, approximate burn time
+
+=== b09-138 · kart üst etiketi
+Base label
+
+=== b09-139 · kart başlığı
+Carries the warnings
+
+=== b09-140 · madde
+The word "WARNING"
+
+=== b09-141 · madde
+"Never leave a burning candle unattended." (always in words)
+
+=== b09-142 · madde
+"Keep away from anything that can catch fire." · "Keep away from children." (in words or as a symbol)
+
+=== b09-143 · madde
+"Trim the wick to 0.5 cm; burn for 4 hours at most."
+
+=== b09-144 · ekran okuyucu etiketi
+Sample front and base labels
+
+=== b09-145 · şema yazısı · Şekil 9.4 · en çok ~33 karakter
+FRONT LABEL
+
+=== b09-146 · şema yazısı · Şekil 9.4 · en çok ~24 karakter
+Lavender
+
+=== b09-147 · şema yazısı · Şekil 9.4 · en çok ~44 karakter
+Soy candle · with a note of bergamot
+
+=== b09-148 · şema yazısı · Şekil 9.4 · en çok ~52 karakter
+Net weight: 150 g
+
+=== b09-149 · şema yazısı · Şekil 9.4 · en çok ~45 karakter
+Burn time: ~30 hours
+
+=== b09-150 · şema yazısı · Şekil 9.4 · en çok ~51 karakter
+Made by: Workshop name, address
+
+=== b09-151 · şema yazısı · Şekil 9.4 · en çok ~49 karakter
+Batch no.: 2611-07
+
+=== b09-152 · şema yazısı · Şekil 9.4 · en çok ~35 karakter
+BASE LABEL
+
+=== b09-153 · şema yazısı · Şekil 9.4 · en çok ~29 karakter
+WARNING
+
+=== b09-154 · şema yazısı · Şekil 9.4 · en çok ~43 karakter
+Never leave a burning candle unattended.
+
+=== b09-155 · şema yazısı · Şekil 9.4 · en çok ~48 karakter
+Keep away from anything that can catch fire.
+
+=== b09-156 · şema yazısı · Şekil 9.4 · en çok ~47 karakter
+Keep away from children.
+
+=== b09-157 · şema yazısı · Şekil 9.4 · en çok ~56 karakter
+Trim the wick to 0.5 cm; burn for 4 hours at most.
+
+=== b09-158 · şema yazısı · Şekil 9.4 · en çok ~56 karakter
+Allergen warning, if needed:
+
+=== b09-159 · şema yazısı · Şekil 9.4 · en çok ~58 karakter
+"Contains … May produce an
+
+=== b09-160 · şema yazısı · Şekil 9.4 · en çok ~54 karakter
+allergic reaction." (EUH208)
+
+=== b09-161 · şekil yazısı
+<b>Figure 9.4</b> Sample label layout. Net weight covers only wax, fragrance oil, and dye; the warnings go on the base of the container.
+
+=== b09-162 · paragraf
+Stick the warning label firmly to the base of the glass; for wax melts, put it inside the box lid.
+
+=== b09-163 · ara başlık
+Allergen labels: it's the fragrance oil that counts
+
+=== b09-164 · paragraf
+Wax isn't classified as hazardous. What creates the labeling obligation is the skin sensitizers in the fragrance oil. In Türkiye this is governed by <strong>Türkiye's SEA Regulation</strong> (Official Gazette, December 10, 2020, No. 31330), which is aligned with the EU's CLP. The thresholds are calculated on <strong>the whole candle</strong>:
+
+=== b09-165 · sütun başlığı
+Situation (in the whole candle)
+
+=== b09-166 · sütun başlığı
+What goes on the label?
+
+=== b09-167 · hücre · sütun: Durum (mumun tamamında)
+A single sensitizing ingredient at 0.1% or more (0.01% for some strong ones)
+
+=== b09-168 · hücre · sütun: Etikette ne olmalı?
+Name of the ingredient + allergy warning (EUH208: "Contains … May produce an allergic reaction.")
+
+=== b09-169 · hücre · sütun: Durum (mumun tamamında)
+A single sensitizing ingredient at 1% or more (0.1% for some strong ones)
+
+=== b09-170 · hücre · sütun: Etikette ne olmalı?
+Exclamation mark pictogram, the signal word "Warning," H317 ("May cause an allergic skin reaction"), and the ingredients concerned
+
+=== b09-171 · tablo yazısı
+<b>Table 9.3</b> Allergen label thresholds. Example: an ingredient that makes up 1% of a fragrance oil drops to about 0.09% in a candle with 10% fragrance oil added to the wax (1 × 10 ÷ 110). You'll find ingredient percentages in the fragrance oil's safety data sheet (SDS).
+
+=== b09-172 · kart başlığı
+IFRA certificate
+
+=== b09-173 · paragraf
+Shows the safe usage limit for each fragrance oil. Candles and wax melts are in <strong>Category 12</strong>. The limit on the certificate is a <strong>ceiling, not a recommended load</strong>: don't go above the 6–10% that wax can carry. IFRA certificates for Cage Art Studio fragrance oils are published on cagearts.com.
+
+=== b09-174 · kart başlığı
+MSDS / SDS
+
+=== b09-175 · paragraf
+The document that gives a raw material's composition and safety information. MSDS pages for Pillar Soy Wax, Golden Soya Wax, and American Soy Wax are on cagearts.com. An IFRA certificate is for fragrance oil; it doesn't prove that a wax is pure.
+
+=== b09-176 · ara başlık
+Taxes and online sales in Türkiye
+
+=== b09-177 · adım/madde başlığı
+Read the current requirements
+
+=== b09-178 · paragraf
+The tradesperson (small-producer) income tax exemption in Article 9 of Türkiye's Income Tax Law may cover some home producers; the conditions and limits change. Check the official pages of the Turkish Revenue Administration.
+
+=== b09-179 · adım/madde başlığı
+Talk to an accountant
+
+=== b09-180 · paragraf
+Your sales channel, the income you expect, and any plans for corporate orders determine the right setup. If you'll be selling online, look into the registration requirements for e-commerce at the same time.
+
+=== b09-181 · adım/madde başlığı
+Keep records
+
+=== b09-182 · paragraf
+Save your purchase invoices and sales records.
+
+=== b09-183 · adım/madde başlığı
+Reflect tax in your price
+
+=== b09-184 · paragraf
+Build VAT and other obligations into your price from the start. When you sell online, follow Türkiye's rules on distance selling and personal data protection.
+
+=== b09-185 · paragraf
+Children can mistake candles that look like fruit, candy, or dessert for food. Bring out an apple theme with the scent, not the shape. If you sell abroad, the rules of the buyer's country apply. This section is general information; it doesn't replace legal or financial advice.
+
+=== b09-186 · ALT BAŞLIK
+Product <em>photos</em>
+
+=== b09-187 · paragraf
+Online, customers can't pick up your product; all they see is the photo. That makes the photo as important as the product itself. You don't need expensive equipment: a good phone and natural light will do.
+
+=== b09-188 · fotoğraf açıklaması
+A labeled glass jar candle photographed on a plain background in soft daylight
+
+=== b09-189 · şekil yazısı
+<b>Figure 9.5</b> A plain background, natural light from the side, plenty of empty space.
+
+=== b09-190 · kart başlığı
+Natural light
+
+=== b09-191 · paragraf
+A spot by the window and soft daylight work best. Avoid yellow ceiling light.
+
+=== b09-192 · kart başlığı
+Plain background
+
+=== b09-193 · paragraf
+Wood, linen, or a solid color. A busy background smothers the product.
+
+=== b09-194 · kart başlığı
+Consistency
+
+=== b09-195 · paragraf
+Photograph every product with the same light and background, and your shop will hold together like an album.
+
+=== b09-196 · kart başlığı
+A video of the burn
+
+=== b09-197 · paragraf
+A short burning video, sharp photos, and a clearly stated price build trust. Put a familiar object next to the candle to show its size.
+
+=== b09-198 · fotoğraf açıklaması
+A woman in a workshop photographing her handmade candles with a phone
+
+=== b09-199 · şekil yazısı
+<b>Figure 9.6</b> A good phone and natural light are enough for product photos.
+
+=== b09-200 · ALT BAŞLIK
+Packaging and <em>shipping</em>
+
+=== b09-201 · paragraf
+Packaging is the first time a customer physically touches your brand, and it's the only way to get a candle there safely. Think of the two together: protection and experience.
+
+=== b09-202 · fotoğraf açıklaması
+Three amber jar candles in a kraft gift box with paper filler, a thank-you card, and twine
+
+=== b09-203 · şekil yazısı
+<b>Figure 9.7</b> A package that protects and delights: filler, a card, a simple ribbon.
+
+=== b09-204 · kart başlığı
+Against breakage
+
+=== b09-205 · paragraf
+Wrap glasses one by one so they can't move in the box. Figure candles scratch easily: wrap each one separately and support the box with paper filler.
+
+=== b09-206 · kart başlığı
+Against heat
+
+=== b09-207 · paragraf
+Fine details on figures soften in the heat. Until you pack them, store candles at 18–25 °C, away from sun and radiators. In summer, ship in the morning.
+
+=== b09-208 · kart başlığı
+Pack at the right time
+
+=== b09-209 · paragraf
+Never pack a candle or wax melt before it has fully set and cured. Packaging leaves marks on a warm candle, and temperature swings cause sweating.
+
+=== b09-210 · kart başlığı
+The unboxing
+
+=== b09-211 · paragraf
+A sheet of tissue paper, a thank-you card, a care card, and a simple ribbon. Keep flammable decorations (dried flowers, cinnamon, ribbon) on the outside of the package, with a note to remove them before burning.
+
+=== b09-212 · paragraf
+Send your first parcel to yourself or a friend. See for yourself how the package survives the trip and what it feels like to open.
+
+=== b09-213 · ALT BAŞLIK
+Where to <em>sell?</em>
+
+=== b09-214 · paragraf
+Every channel has its own advantage. Using a few of them together is usually the healthiest approach.
+
+=== b09-215 · kart başlığı
+Social media
+
+=== b09-216 · paragraf
+The easiest way in. Build a community with process videos and product photos, and sell through messages. There's no commission; payment, shipping, and finding customers are up to you.
+
+=== b09-217 · kart başlığı
+Your own website
+
+=== b09-218 · paragraf
+Your brand's home base. You sell without commission, and the trust and the customer relationship stay with you.
+
+=== b09-219 · kart başlığı
+Online marketplaces
+
+=== b09-220 · paragraf
+They bring ready-made traffic, but they take a commission and competition is heavy. Use the formula that includes commission, and read the category rules.
+
+=== b09-221 · kart başlığı
+Shops, boutiques, and cafés
+
+=== b09-222 · paragraf
+Steady sales in larger quantities, and a physical storefront. The unit price is 2–3 times the cost.
+
+=== b09-223 · kart başlığı
+Markets and fairs
+
+=== b09-224 · paragraf
+Face-to-face sales, direct feedback, and cash flow. A wonderful school for beginners.
+
+=== b09-225 · kart başlığı
+Special occasions and corporate orders
+
+=== b09-226 · paragraf
+Gifts for weddings, engagements, mevlits (gatherings to welcome a new baby), teachers, and companies bring in serious numbers in one go (Section 9.9).
+
+=== b09-227 · ALT BAŞLIK
+Becoming a <em>brand</em>
+
+=== b09-228 · paragraf
+A brand is much more than a logo: it's what people feel when they see your product. Four things turn a small candle workshop into a brand people remember:
+
+=== b09-229 · fotoğraf açıklaması
+A maker in an apron at a table of handmade candles
+
+=== b09-230 · şekil yazısı
+<b>Figure 9.8</b> A brand is the product plus the story, the consistency, and the experience around it.
+
+=== b09-231 · madde
+<strong>Name and identity:</strong> A memorable name that's easy to say; consistent colors and type.
+
+=== b09-232 · madde
+<strong>Story:</strong> Why do you make candles? People buy the story behind a product, not the product itself.
+
+=== b09-233 · madde
+<strong>Consistency:</strong> Photos, packaging, and wording should all speak in the same "voice."
+
+=== b09-234 · madde
+<strong>Experience:</strong> Opening the package, the scent, the texture, the care card. A brand is the sum of these moments.
+
+=== b09-235 · kutu etiketi
+A shape of your own
+
+=== b09-236 · paragraf
+If you'd like to turn your logo, a signature object, or a company figure into a candle, send a photo, the dimensions, and how you plan to use it (plus a 3D file, if you have one) to Cage Art Studio's Custom Silicone Mold Service. We'll review the project and let you know the price and timing.
+
+=== b09-237 · paragraf
+You don't need a perfect identity on day one. A simple but consistent look always beats a flashy but scattered one.
+
+=== b09-238 · ALT BAŞLIK
+Gift and season <em>calendar</em>
+
+=== b09-239 · paragraf
+Special occasions are the strongest sales periods for handmade candles. If you plan early, the scent has time to settle and packing isn't a rush.
+
+=== b09-240 · fotoğraf açıklaması
+Gift packages being placed next to burning candles
+
+=== b09-241 · şekil yazısı
+<b>Figure 9.9</b> Special occasions are the strongest sales periods for handmade candles.
+
+=== b09-242 · sayı kartı: etiket
+Favors
+
+=== b09-243 · sayı kartı: değer
+20–60 <small>g</small>
+
+=== b09-244 · sayı kartı: açıklama
+For weddings, engagements, and mevlits.
+
+=== b09-245 · sayı kartı: etiket
+Gifts
+
+=== b09-246 · sayı kartı: değer
+100–200 <small>g</small>
+
+=== b09-247 · sayı kartı: açıklama
+A single candle, made with care.
+
+=== b09-248 · sayı kartı: etiket
+Preparation
+
+=== b09-249 · sayı kartı: değer
+4 <small>weeks</small>
+
+=== b09-250 · sayı kartı: açıklama
+Materials 4 weeks ahead; pour at least 2–3 weeks ahead.
+
+=== b09-251 · sütun başlığı
+Occasion
+
+=== b09-252 · sütun başlığı
+Mold / container
+
+=== b09-253 · sütun başlığı
+Scent
+
+=== b09-254 · sütun başlığı
+Color
+
+=== b09-255 · sütun başlığı
+Pour by
+
+=== b09-256 · hücre · sütun: Gün
+Engagement
+
+=== b09-257 · hücre · sütun: Kalıp / kap
+Mini Bubble (ribbon + name card), Heart, Lover
+
+=== b09-258 · hücre · sütun: Koku
+Rose, Jasmine, Lilac
+
+=== b09-259 · hücre · sütun: Renk
+White, powder pink, champagne
+
+=== b09-260 · hücre · sütun: Son döküm · 4 yerde
+3 weeks before
+
+=== b09-261 · hücre · sütun: Gün
+Henna night
+
+=== b09-262 · hücre · sütun: Kalıp / kap
+Rose mold
+
+=== b09-263 · hücre · sütun: Koku
+Rose, Patchouli
+
+=== b09-264 · hücre · sütun: Renk
+Red, burgundy
+
+=== b09-265 · hücre · sütun: Gün
+Mevlit (new-baby gathering), baby shower
+
+=== b09-266 · hücre · sütun: Kalıp / kap
+Mini Teddy Bear, Cloud, Moon and Sun
+
+=== b09-267 · hücre · sütun: Koku
+Lavender, Green Tea, or unscented
+
+=== b09-268 · hücre · sütun: Renk
+Pink, blue, cream
+
+=== b09-269 · hücre · sütun: Gün
+Teachers' Day in Türkiye · November 24
+
+=== b09-270 · hücre · sütun: Kalıp / kap
+100 cc jar, Heart, Bubble, Gift Box
+
+=== b09-271 · hücre · sütun: Koku
+Coffee, Sandalwood
+
+=== b09-272 · hücre · sütun: Renk
+Coffee brown, cream
+
+=== b09-273 · hücre · sütun: Son döküm
+November 10
+
+=== b09-274 · hücre · sütun: Gün
+New Year's
+
+=== b09-275 · hücre · sütun: Kalıp / kap
+Small Christmas Tree, Pine Cone, Sleigh
+
+=== b09-276 · hücre · sütun: Koku
+Apple Cinnamon, Pumpkin Cinnamon, Mandarin, Ginger
+
+=== b09-277 · hücre · sütun: Renk
+Red, green, white
+
+=== b09-278 · hücre · sütun: Son döküm
+2nd week of December
+
+=== b09-279 · hücre · sütun: Gün
+Valentine's Day · February 14
+
+=== b09-280 · hücre · sütun: Kalıp / kap
+Heart, Lover (two candles in one box)
+
+=== b09-281 · hücre · sütun: Koku
+Rose, Strawberry, Jasmine
+
+=== b09-282 · hücre · sütun: Renk
+Red, pink
+
+=== b09-283 · hücre · sütun: Son döküm
+January 31
+
+=== b09-284 · hücre · sütun: Gün
+Mother's Day · second Sunday in May
+
+=== b09-285 · hücre · sütun: Kalıp / kap
+150 g glass, or a Rose + Woman set
+
+=== b09-286 · hücre · sütun: Koku
+Lilac, Lavender, Rose
+
+=== b09-287 · hücre · sütun: Renk
+Purple, lilac, white
+
+=== b09-288 · hücre · sütun: Son döküm
+2 weeks before
+
+=== b09-289 · hücre · sütun: Gün
+Summer wedding
+
+=== b09-290 · hücre · sütun: Kalıp / kap
+Mini Bubble, jar
+
+=== b09-291 · hücre · sütun: Koku
+Ocean, Mango, Lemongrass
+
+=== b09-292 · hücre · sütun: Renk
+Turquoise, yellow
+
+=== b09-293 · tablo yazısı
+<b>Table 9.4</b> Mold, scent, color, and last pouring date by occasion. For candles for guests and teachers, 6% fragrance oil or no scent at all is a good choice too.
+
+=== b09-294 · ara başlık
+Planning backward
+
+=== b09-295 · ekran okuyucu etiketi
+New Year's production calendar
+
+=== b09-296 · şema yazısı · Şekil 9.10 · en çok ~103 karakter
+Planning backward from New Year's
+
+=== b09-297 · şema yazısı · Şekil 9.10 · en çok ~17 karakter
+Dec 1–7
+
+=== b09-298 · şema yazısı · Şekil 9.10 · en çok ~34 karakter
+samples + wick test
+
+=== b09-299 · şema yazısı · Şekil 9.10 · en çok ~16 karakter
+Dec 8–14
+
+=== b09-300 · şema yazısı · Şekil 9.10 · en çok ~22 karakter
+main pour
+
+=== b09-301 · şema yazısı · Şekil 9.10 · en çok ~31 karakter
+Dec 15–28
+
+=== b09-302 · şema yazısı · Şekil 9.10 · en çok ~50 karakter
+curing · scent check
+
+=== b09-303 · şema yazısı · Şekil 9.10 · en çok ~14 karakter
+pack
+
+=== b09-304 · şema yazısı · Şekil 9.10 · en çok ~15 karakter
+gift
+
+=== b09-305 · şema yazısı · Şekil 9.10 · en çok ~113 karakter
+Teachers' Day in Türkiye (November 24): pour by November 10, pack on November 20–23.
+
+=== b09-306 · şekil yazısı
+<b>Figure 9.10</b> A season plan: the scent of a soy candle settles in 1–2 weeks, so move your pour forward to match.
+
+=== b09-307 · ara başlık
+Ready-to-use card messages
+
+=== b09-308 · kart üst etiketi
+Teacher
+
+=== b09-309 · paragraf
+"Your dedication lights our way. We're so lucky to have you."
+
+=== b09-310 · küçük not
+From the class: "Thank you for taking us a little further every day."
+
+=== b09-311 · kart üst etiketi
+Engagement
+
+=== b09-312 · paragraf
+"Thank you for sharing in our happiness."
+
+=== b09-313 · kart üst etiketi
+Henna night
+
+=== b09-314 · paragraf
+"Thank you for being with us tonight."
+
+=== b09-315 · kart üst etiketi
+Mevlit
+
+=== b09-316 · paragraf
+"Thank you for your prayers for our baby."
+
+=== b09-317 · kart üst etiketi
+New Year's
+
+=== b09-318 · paragraf
+"May your new year be filled with light."
+
+=== b09-319 · kart üst etiketi
+Back of the card
+
+=== b09-320 · küçük not
+Scent · net weight · "Never leave a burning candle unattended. Burn on a heat-resistant surface, away from children and pets. Trim the wick to 0.5 cm before every burn."
+
+=== b09-321 · kutu etiketi
+Together with children
+
+=== b09-322 · paragraf
+At school or family events, share out the jobs: children choose molds and colors and take care of labels and wrapping; melting, fragrance oil, and pouring belong to an adult. Candle making kits aren't toys.
+
+=== b09-323 · ALT BAŞLIK
+A plan for your first <em>10 sales</em>
+
+=== b09-324 · paragraf
+The hardest sale is the first one. Once you're past it, the rest will follow. Here's a realistic plan to start with:
+
+=== b09-325 · adım/madde başlığı
+Make a small run
+
+=== b09-326 · paragraf
+5–10 candles in a few scents and colors. Keep the stock risk low.
+
+=== b09-327 · adım/madde başlığı
+Test
+
+=== b09-328 · paragraf
+Finish the burn test for every recipe, and keep samples.
+
+=== b09-329 · adım/madde başlığı
+Take good photos
+
+=== b09-330 · paragraf
+Photograph every product simply and consistently, and put together a small catalog.
+
+=== b09-331 · adım/madde başlığı
+Start with people you know
+
+=== b09-332 · paragraf
+Your first customers will be friends and acquaintances. Ask them for honest feedback.
+
+=== b09-333 · adım/madde başlığı
+Post regularly
+
+=== b09-334 · paragraf
+Share process videos and finished products regularly, and let people order by message.
+
+=== b09-335 · adım/madde başlığı
+Take pre-orders
+
+=== b09-336 · paragraf
+To see the demand, collect orders first, then make the candles. Zero stock risk.
+
+=== b09-337 · adım/madde başlığı
+Listen to the feedback
+
+=== b09-338 · paragraf
+What your first 10 customers tell you is the roadmap for your next run.
+
+=== b09-339 · kutu etiketi
+One last word
+
+=== b09-340 · paragraf
+Don't wait for perfect. Make your first run, take your first photo, make your first sale. Mastery is learned along the way, and that way begins with the step you take today.
