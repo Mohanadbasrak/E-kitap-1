@@ -277,6 +277,7 @@ figcaption{font-size:.84rem;color:var(--muted);margin:12px 6px 4px;line-height:1
 /* ---------- SAYI KARTLARI ---------- */
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
 @media (min-width:640px){.stats{grid-template-columns:repeat(3,1fr)}}
+.stats.iki{grid-template-columns:1fr 1fr}   /* dört kart: her ekranda ve baskıda ikişer */
 .stat{background:var(--panel);border-radius:14px;padding:18px 18px 16px;break-inside:avoid}
 .stat .k{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;line-height:1.35}
 .stat .v{font-family:var(--head);font-weight:700;font-size:clamp(22px,5vw,26px);line-height:1.1;letter-spacing:-.01em;margin:8px 0 6px;color:var(--ink)}

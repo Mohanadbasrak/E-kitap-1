@@ -77,6 +77,7 @@ Kitabın tamamı İngilizceye ve Arapçaya çevrildi. Çeviri sırasında Türk�
 **Güvenlik**
 
 - Yanan iki mumun arası her yerde "en az 8 cm"; bazı yerlerde "yaklaşık" deniyordu.
+- Küçük kalıp mumlarına ayrı bir söndürme sınırı kondu (Bölüm 06 ve 08): yeniyken 10 cm'den kısa olanlar kenarlı, ısıya dayanıklı bir tabakta yakılıyor ve 1,3 cm kalınca söndürülüyor. Daha uzunlarda sınır yine 5 cm. Eskiden tek sınır buydu; 6 cm'lik Büyük Bubble yalnızca 1 cm yanabiliyordu.
 - Gönderim kontrolünde yanıcı süsler hem paketin dışında olmalı hem de yakmadan önce çıkarılacağı yazmalı. Eskiden biri yetiyordu.
 - Mika, sedef ve simin yalnızca dekoratif mumun dışında kullanılacağı açıkça yazıldı.
 - Benmaride de termometreyle izleme, dökerken eldiven ve hediye paketlerini yanan mumdan uzak tutma uyarıları eklendi (Bölüm 00, Şekil 0.2 ve 9.9).
@@ -303,6 +304,7 @@ Kitapta değişiklik yaparken şu kurallara uyun:
 - Pillar Soy Wax: "genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz."
 - Kalıptan çıkarma: "genellikle 3–5 saat (kalıbın boyutuna göre)".
 - Yakmadan önce: "en az 24 saat".
+- Söndürme sınırı: kap mumu ve yeniyken 10 cm'den kısa kalıp mumu 1,3 cm, daha uzun kalıp mumu 5 cm. Kalıp mumu kenarlı, ısıya dayanıklı bir tabakta yakılır.
 
 **Kalıplar**
 - Yalnızca Şamdan M1–M11 ve Hayalet Şamdan kesik gelir; diğer kalıplar kesiksizdir.

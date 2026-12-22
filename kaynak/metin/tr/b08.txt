@@ -20,7 +20,7 @@ Fitili her yakıştan önce 0,5 cm'ye kesin; tek yakış en fazla 4 saat sürer.
 Yanan muma su dökülmez; söndürücü ya da fitil daldırma kullanılır.
 
 === b08-008 · madde
-Kap mumu dipte 1,3 cm, kalıp mumu tabanda 5 cm kalınca bırakılır.
+Kap mumu ile 10 cm'den kısa kalıp mumu 1,3 cm, daha uzun kalıp mumu 5 cm kalınca söndürülür.
 
 === b08-009 · ALT BAŞLIK
 İlk <em>yakış</em>
@@ -292,6 +292,15 @@ Kap mumu
 === b08-098 · sayı kartı: açıklama
 Dipte bu kadar wax kalınca yakmayı bırakın; cam aşırı ısınır.
 
+=== b08-182 · sayı kartı: etiket
+Küçük kalıp mumu
+
+=== b08-183 · sayı kartı: değer
+1,3 <small>cm</small>
+
+=== b08-184 · sayı kartı: açıklama
+Yeniyken boyu 10 cm'den kısaysa kenarlı, ısıya dayanıklı bir tabakta yakın ve bu kadar kalınca söndürün.
+
 === b08-099 · sayı kartı: etiket
 Kalıp / sütun mumu
 
@@ -299,7 +308,7 @@ Kalıp / sütun mumu
 5 <small>cm</small>
 
 === b08-101 · sayı kartı: açıklama
-Tabanda 5 cm kalınca bırakın. Bu sınırı uygulayamadığınız küçük figürleri dekoratif sunun.
+Yeniyken boyu 10 cm ya da daha uzunsa tabanda bu kadar wax kalınca yakmayı bırakın.
 
 === b08-102 · sayı kartı: etiket
 Boyalı figür
@@ -539,4 +548,4 @@ Mumunuzun keyfini uzun süre çıkarmak için
 <strong>Güvenlik:</strong> Yanan mumu gözünüzün önünden ayırmayın. Isıya dayanıklı, düz bir zeminde; çocuklardan, evcil hayvanlardan ve yanıcı eşyalardan uzakta yakın. Cereyandan koruyun. Suyla söndürmeyin.
 
 === b08-181 · paragraf
-<strong>Son:</strong> Kap mumunda dipte 1,3 cm, kalıp mumunda tabanda 5 cm wax kalınca yakmayı bırakın. Kalıp mumlarını ısıya dayanıklı bir tabakta yakın. Süsler varsa yakmadan önce çıkarın.
+<strong>Son:</strong> Kap mumunda dipte 1,3 cm wax kalınca yakmayı bırakın. Kalıp mumlarını kenarlı, ısıya dayanıklı bir tabakta yakın; yeniyken 10 cm'den kısa olanları 1,3 cm, daha uzun olanları 5 cm kalınca söndürün. Süsler varsa yakmadan önce çıkarın.
