@@ -6,3 +6,8 @@ b01-146 · fitil, kartın başlığında; cümle "ondan" söz ediyor
 b01-208 · "بركة ذوبان" belirsiz tamlama, terim aynı
 b02-139 · "بركة ذوبانها" iyelikli biçim, terim aynı
 b02-140 · "بركة ذوبان" belirsiz tamlama, terim aynı
+b04-054 · "تفطّر الفتيل" sözlük karşılığı; şeddeli yazım aranan kalıba uymuyor
+b04-066 · "نقطة وميضه" iyelikli biçim, terim aynı
+b06-037 · "2 katı" Arapçada "ضعف" sözcüğüyle söylenir
+b06-121 · "شمع إذابة معطر" belirsiz biçim, terim aynı
+b06-145 · "قاعدته المعدنية" iyelikli biçim, terim aynı
