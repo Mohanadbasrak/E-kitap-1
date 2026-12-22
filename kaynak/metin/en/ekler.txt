@@ -1,0 +1,452 @@
+=== ekler-001 · üst çubukta kısa bölüm adı
+Appendices
+
+=== ekler-002 · üst etiket
+A
+
+=== ekler-003 · üst etiket
+Appendices
+
+=== ekler-004 · BÖLÜM BAŞLIĞI
+Workshop <em>notebook</em>
+
+=== ekler-005 · bölüm girişi
+Workshop forms you can print and copy, and a glossary of the terms used throughout the book.
+
+=== ekler-006 · madde
+Four printable workshop forms.
+
+=== ekler-007 · madde
+A glossary of 37 candle-making terms.
+
+=== ekler-008 · numara
+Appendix 1
+
+=== ekler-009 · numara
+Appendix 2
+
+=== ekler-010 · numara
+Appendix 1
+
+=== ekler-011 · ALT BAŞLIK
+Workshop <em>forms</em>
+
+=== ekler-012 · paragraf
+You won't remember today's winning recipe six months from now unless you write it down. Print these forms on A4 (choose "Print A4 / PDF" in the Contents menu at the top) and fill them in with every pour.
+
+=== ekler-013 · form başlığı
+Form 1 · My own recipe
+
+=== ekler-014 · kısa metin
+Recipe name
+
+=== ekler-015 · kısa metin
+Date
+
+=== ekler-016 · kısa metin
+Wax type and amount (g)
+
+=== ekler-017 · kısa metin
+Container / mold and capacity (g)
+
+=== ekler-018 · kısa metin
+Fragrance oil(s) and load (g / %)
+
+=== ekler-019 · kısa metin
+Dye (color / g)
+
+=== ekler-020 · kısa metin
+Wick type / length
+
+=== ekler-021 · kısa metin
+Heating / pouring temperature (°C)
+
+=== ekler-022 · kısa metin
+Room temperature (°C)
+
+=== ekler-023 · kısa metin
+Demolding time
+
+=== ekler-024 · kısa metin
+Observations and notes
+
+=== ekler-025 · form başlığı
+Form 2 · Batch record
+
+=== ekler-026 · sütun başlığı
+Batch no.
+
+=== ekler-027 · sütun başlığı
+Date
+
+=== ekler-028 · sütun başlığı
+Recipe
+
+=== ekler-029 · sütun başlığı
+Quantity
+
+=== ekler-030 · sütun başlığı
+Wax g
+
+=== ekler-031 · sütun başlığı
+Fragrance oil g
+
+=== ekler-032 · sütun başlığı
+Dye g
+
+=== ekler-033 · sütun başlığı
+Pour °C
+
+=== ekler-034 · sütun başlığı · 2 yerde
+Notes
+
+=== ekler-035 · form başlığı
+Form 3 · Burn test log
+
+=== ekler-036 · kısa metin
+Date / date poured
+
+=== ekler-037 · kısa metin
+Wax · fragrance oil · load
+
+=== ekler-038 · kısa metin
+Container inner diameter
+
+=== ekler-039 · kısa metin
+Wick (A / B / C)
+
+=== ekler-040 · sütun başlığı
+Cycle / hour
+
+=== ekler-041 · sütun başlığı
+Flame (cm)
+
+=== ekler-042 · sütun başlığı
+Pool diameter
+
+=== ekler-043 · sütun başlığı
+Pool depth
+
+=== ekler-044 · sütun başlığı
+Soot / mushrooming
+
+=== ekler-045 · hücre · sütun: Döngü / saat
+1 · hour 1
+
+=== ekler-046 · hücre · sütun: Döngü / saat
+1 · hour 2
+
+=== ekler-047 · hücre · sütun: Döngü / saat
+1 · hour 3
+
+=== ekler-048 · hücre · sütun: Döngü / saat
+1 · hour 4
+
+=== ekler-049 · hücre · sütun: Döngü / saat
+Cycle 2
+
+=== ekler-050 · hücre · sütun: Döngü / saat
+Cycle 3
+
+=== ekler-051 · hücre · sütun: Döngü / saat
+Cycle 4
+
+=== ekler-052 · kısa metin
+Result: Is the wick right? What will change in the next test?
+
+=== ekler-053 · form başlığı
+Form 4 · Unit cost
+
+=== ekler-054 · sütun başlığı
+Item
+
+=== ekler-055 · sütun başlığı
+What does it cover?
+
+=== ekler-056 · sütun başlığı
+Per candle
+
+=== ekler-057 · hücre · sütun: Kalem
+Wax
+
+=== ekler-058 · hücre · sütun: Neyi kapsar?
+Grams used ÷ 1,000 × price per kg
+
+=== ekler-059 · hücre · sütun: Kalem
+Fragrance oil
+
+=== ekler-060 · hücre · sütun: Neyi kapsar?
+Grams used × unit price
+
+=== ekler-061 · hücre · sütun: Kalem
+Wick
+
+=== ekler-062 · hücre · sütun: Neyi kapsar?
+Wick + sticker
+
+=== ekler-063 · hücre · sütun: Kalem
+Container / mold share
+
+=== ekler-064 · hücre · sütun: Neyi kapsar?
+Price of the jar, or price of the mold ÷ number of pours
+
+=== ekler-065 · hücre · sütun: Kalem
+Dye, labels
+
+=== ekler-066 · hücre · sütun: Neyi kapsar?
+Share of dye, front and base labels
+
+=== ekler-067 · hücre · sütun: Kalem
+Packaging
+
+=== ekler-068 · hücre · sütun: Neyi kapsar?
+Box, filler, card
+
+=== ekler-069 · hücre · sütun: Kalem
+Energy and equipment
+
+=== ekler-070 · hücre · sütun: Neyi kapsar?
+Electricity, share of thermometer and Wax Melting Pot
+
+=== ekler-071 · hücre · sütun: Kalem
+Labor
+
+=== ekler-072 · hücre · sütun: Neyi kapsar?
+Hourly rate ÷ candles made per hour
+
+=== ekler-073 · hücre · sütun: Kalem
+Unit cost
+
+=== ekler-074 · numara
+Appendix 2
+
+=== ekler-075 · ALT BAŞLIK
+<em>Glossary</em>
+
+=== ekler-076 · terim
+Double boiler
+
+=== ekler-077 · terim açıklaması
+A safe way to melt wax: over hot water, using indirect heat instead of direct heat.
+
+=== ekler-078 · terim
+Wax warmer
+
+=== ekler-079 · terim açıklaması
+A dish for wax melts: heated by a tealight or an electric heater, it melts the wax and spreads the scent.
+
+=== ekler-080 · terim
+Wick tab
+
+=== ekler-081 · terim açıklaması
+The metal base under a wick; holds it in place at the bottom of the container.
+
+=== ekler-082 · terim
+CLP / SEA Regulation
+
+=== ekler-083 · terim açıklaması
+The EU rules on classifying and labeling chemicals, and Türkiye's regulation aligned with them. Together they determine the allergen labels on scented candles.
+
+=== ekler-084 · terim
+Curing (cure time)
+
+=== ekler-085 · terim açıklaması
+The time a poured candle needs for its structure and scent to settle. At least 24 hours; in soy, 1–2 weeks for the strongest scent.
+
+=== ekler-086 · terim
+Pouring temperature
+
+=== ekler-087 · terim açıklaması
+The temperature at which wax is poured into a container or mold; not the same as the heating temperature.
+
+=== ekler-088 · terim
+Melt pool
+
+=== ekler-089 · terim açıklaması
+The layer of liquid wax on top of a burning candle. In a healthy candle, it reaches the edge.
+
+=== ekler-090 · terim
+Maximum fragrance load
+
+=== ekler-091 · terim açıklaması
+The highest share of fragrance oil a wax can carry without sweating; for Golden Soya Wax, about 8%.
+
+=== ekler-092 · terim
+EUH208 · H317
+
+=== ekler-093 · terim açıklaması
+Standard warning statements used on allergen labels.
+
+=== ekler-094 · terim
+Wick holder
+
+=== ekler-095 · terim açıklaması
+A wooden tool that centers the wick at the mouth of a container or mold and keeps it upright.
+
+=== ekler-096 · terim
+Frosting
+
+=== ekler-097 · terim açıklaması
+Natural white crystals that form on the surface of soy wax. They don't affect the burn.
+
+=== ekler-098 · terim
+Dye granules
+
+=== ekler-099 · terim açıklaması
+Oil-based candle dye that dissolves in wax. 10 g colors 10–15 kg of wax.
+
+=== ekler-100 · terim
+Relief hole
+
+=== ekler-101 · terim açıklaması
+A hole poked near the wick of a thick candle to open up a trapped hollow.
+
+=== ekler-102 · terim
+IFRA
+
+=== ekler-103 · terim açıklaması
+The international standard that sets safe usage limits for fragrance oils. Candles are in Category 12.
+
+=== ekler-104 · terim
+Wet spot
+
+=== ekler-105 · terim açıklaması
+An area in a glass container that looks wet because the wax has pulled away from the glass. Cosmetic.
+
+=== ekler-106 · terim
+Second pour
+
+=== ekler-107 · terim açıklaması
+A top-up pour to fill the sinkhole, with wax ~3 °C hotter than the first pour, up to the first level only.
+
+=== ekler-108 · terim
+Gel candle wax
+
+=== ekler-109 · terim açıklaması
+A clear candle material made from mineral oil and a polymer; used in thick glass.
+
+=== ekler-110 · terim
+Slit mold
+
+=== ekler-111 · terim açıklaması
+A silicone mold cut at the side or back so the candle comes out easily. Wrap it with bands or tape before pouring.
+
+=== ekler-112 · terim
+Core
+
+=== ekler-113 · terim açıklaması
+A plastic support part that comes with some molds; not heat-resistant.
+
+=== ekler-114 · terim
+Mushrooming
+
+=== ekler-115 · terim açıklaması
+A ball of carbon that builds up on the wick tip; a sign of too much fuel.
+
+=== ekler-116 · terim
+Mica, pearl pigment
+
+=== ekler-117 · terim açıklaması
+A shimmering powder that doesn't dissolve in wax; used only on the outside of decorative candles.
+
+=== ekler-118 · terim
+MSDS / SDS
+
+=== ekler-119 · terim açıklaması
+The document that gives a raw material's composition and safety information.
+
+=== ekler-120 · terim
+Net weight
+
+=== ekler-121 · terim açıklaması
+The amount of candle stated on the label: wax + fragrance oil + dye only, without the container or wick.
+
+=== ekler-122 · terim
+Ombré
+
+=== ekler-123 · terim açıklaması
+Shades of one color, or neighboring colors, poured layer by layer with a soft transition.
+
+=== ekler-124 · terim
+Paraffin
+
+=== ekler-125 · terim açıklaması
+A petroleum-based wax. Gives a glossy surface and vivid color; in molds, used with 10% stearic acid.
+
+=== ekler-126 · terim
+Flash point
+
+=== ekler-127 · terim açıklaması
+The temperature at which fragrance oil vapor can catch fire from an open flame. For gel candles it must be at least 77 °C.
+
+=== ekler-128 · terim
+Batch number
+
+=== ekler-129 · terim açıklaması
+A number that ties candles poured in the same session to their recipe record; it goes on the label.
+
+=== ekler-130 · terim
+Pillar
+
+=== ekler-131 · terim açıklaması
+A molded candle of hard wax that stands on its own, with no container.
+
+=== ekler-132 · terim
+Hot throw
+
+=== ekler-133 · terim açıklaması
+The scent that spreads into the room from the melt pool of a burning candle.
+
+=== ekler-134 · terim
+Cold throw
+
+=== ekler-135 · terim açıklaması
+The scent of an unlit candle, noticed up close.
+
+=== ekler-136 · terim
+Stearic acid (stearin)
+
+=== ekler-137 · terim açıklaması
+An additive that hardens paraffin, makes it more opaque, and helps it release from the mold.
+
+=== ekler-138 · terim
+Sweating
+
+=== ekler-139 · terim açıklaması
+Fragrance oil coming to the surface as oily droplets.
+
+=== ekler-140 · terim
+Upside-down pour
+
+=== ekler-141 · terim açıklaması
+In a silicone mold, the mouth of the mold becomes the candle's base, and the wick hole at the bottom becomes its top.
+
+=== ekler-142 · terim
+Tunneling
+
+=== ekler-143 · terim açıklaması
+Burning straight down the middle without melting the edges of the candle.
+
+=== ekler-144 · terim
+Wax
+
+=== ekler-145 · terim açıklaması
+The material that is both the candle's body and its fuel: soy, paraffin, gel, and others.
+
+=== ekler-146 · terim
+Wax melt
+
+=== ekler-147 · terim açıklaması
+A small, wickless piece of scented wax that melts in a wax warmer and gives off scent.
+
+=== ekler-148 · terim
+Burn test
+
+=== ekler-149 · terim açıklaması
+A controlled burn in 4-hour cycles that shows whether the wick is right.
+
+=== ekler-150 · etiket
+The end
+
+=== ekler-151 · başlık
+Closing

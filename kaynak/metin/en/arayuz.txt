@@ -1,0 +1,32 @@
+=== arayuz-001 · ekran okuyucu etiketi · 3 yerde
+Cage Art Studio
+
+=== arayuz-002 · ekran okuyucu etiketi · 2 yerde
+Close
+
+=== arayuz-003 · kutu etiketi · 3 yerde
+Tip
+
+=== arayuz-004 · kutu etiketi · 6 yerde
+Caution
+
+=== arayuz-005 · kutu etiketi · 2 yerde
+Cage Art Studio note
+
+=== arayuz-006 · kutu etiketi · 12 yerde
+In short
+
+=== arayuz-007 · ekran okuyucu etiketi · 24 yerde
+In this chapter
+
+=== arayuz-008 · etiket · 11 yerde
+Next chapter
+
+=== arayuz-009 · kutu etiketi · 2 yerde
+Golden rule
+
+=== arayuz-010 · kaydırma ipucu · 7 yerde
+Scroll the table sideways →
+
+=== arayuz-011 · kutu etiketi · 4 yerde
+Calculator

@@ -1,0 +1,359 @@
+=== on-001 · bağlantı
+Skip to content
+
+=== on-002 · ekran okuyucu etiketi
+Cage Art Studio — back to top
+
+=== on-003 · üst çubuk başlığı (kapakta)
+<b>Candle Making</b> · From Scratch to Art
+
+=== on-004 · ekran okuyucu etiketi
+Change text size
+
+=== on-005 · ipucu balonu
+Text size
+
+=== on-006 · düğme
+Aa
+
+=== on-007 · düğme
+Contents
+
+=== on-008 · ekran okuyucu etiketi · 2 yerde
+Contents
+
+=== on-009 · BAŞLIK
+Contents
+
+=== on-010 · numara · 2 yerde
+P
+
+=== on-011 · bağlantı
+Preface and how to use this book
+
+=== on-012 · numara · 2 yerde
+PC
+
+=== on-013 · bağlantı
+Pocket Card: key numbers at a glance
+
+=== on-014 · numara · 2 yerde
+A
+
+=== on-015 · menü satırı
+Appendix 1 · Workshop forms
+
+=== on-016 · menü satırı
+Appendix 2 · Glossary
+
+=== on-017 · düğme
+Print A4 / PDF
+
+=== on-018 · sürüm
+Version 2.0.0
+
+=== on-019 · ekran okuyucu etiketi
+Cover
+
+=== on-020 · sürüm
+Version 2.0
+
+=== on-021 · üst etiket
+Workshop handbook · Make and sell candles from scratch
+
+=== on-022 · KİTABIN ADI
+Candle Making <em>From Scratch to Art</em>
+
+=== on-023 · kapak alt yazısı
+Choosing materials, using silicone molds, measuring, troubleshooting, and every step from your first candle to your first sale: everything you need, in one book.
+
+=== on-024 · madde
+<b>11</b> chapters
+
+=== on-025 · madde
+<b>16</b> recipes
+
+=== on-026 · madde
+<b>81</b> tables and figures
+
+=== on-027 · madde
+<b>4</b> calculators
+
+=== on-028 · düğme
+Start reading
+
+=== on-029 · düğme
+Contents
+
+=== on-030 · fotoğraf açıklaması
+Molded candles: a cream sphere, a terracotta geometric shape, a layered green candle, and a marbled one
+
+=== on-031 · kapak altı
+cagearts.com
+
+=== on-032 · kapak altı
+© 2026 Cage Art Studio
+
+=== on-033 · ekran okuyucu etiketi
+About This Edition
+
+=== on-034 · üst etiket
+About This Edition
+
+=== on-035 · BAŞLIK
+Candle Making <em>From Scratch to Art</em>
+
+=== on-036 · giriş paragrafı
+A From-Scratch Guide to Making and Selling Candles: a practical handbook built on Cage Art Studio's workshop experience.
+
+=== on-037 · terim
+Publisher
+
+=== on-038 · terim açıklaması
+Cage Art Studio · cagearts.com
+
+=== on-039 · terim
+Version
+
+=== on-040 · terim açıklaması
+2.0.0 · December 2026
+
+=== on-041 · terim
+Original edition
+
+=== on-042 · terim açıklaması
+Turkish, November 2026
+
+=== on-043 · terim
+Workshop
+
+=== on-044 · terim açıklaması
+In Istanbul since 2019. We design and make our silicone molds in our own workshop.
+
+=== on-045 · terim
+Contact
+
+=== on-046 · terim açıklaması
+hello@cagearts.com · WhatsApp +90 850 309 45 24
+
+=== on-047 · paragraf
+© 2026 Cage Art Studio. All rights reserved. No part of this book may be reproduced or distributed without the publisher's written permission.
+
+=== on-048 · paragraf
+<strong>Disclaimer.</strong> This book is for information and education. Taking the necessary safety precautions when working with hot wax and open flame is the reader's responsibility. The temperatures, ratios, and times given here come from our work with Cage Art Studio products; for other brands, go by the manufacturer's specifications. On legal matters such as selling, labeling, and tax, rely on current regulations and consult a professional when needed.
+
+=== on-049 · üst etiket
+Your roadmap
+
+=== on-050 · BAŞLIK
+Contents
+
+=== on-051 · küçük not
+Tap a title to go straight to that chapter. The <b>Contents</b> button at the top stays with you as you read.
+
+=== on-052 · içindekiler satırı
+Preface · How to use this book
+
+=== on-053 · içindekiler satırı
+Pocket Card: <em>key numbers at a glance</em>
+
+=== on-054 · menü satırı
+Appendix 1 Workshop forms
+
+=== on-055 · menü satırı
+Appendix 2 Glossary
+
+=== on-056 · ekran okuyucu etiketi
+Preface
+
+=== on-057 · üst etiket
+Preface
+
+=== on-058 · BAŞLIK
+A candle is <em>a moment</em>
+
+=== on-059 · giriş paragrafı
+Candles are among humanity's oldest sources of light, but we no longer burn them to see by. Today we light a candle to slow down for a moment and give a room some soul.
+
+=== on-060 · paragraf
+At Cage Art Studio, we make molds in our own workshop from premium, soft, clear silicone. Every day we melt wax, pour it, demold candles, and burn them, and along the way we've answered questions from thousands of customers. This book gathers those questions and their answers. We wrote it so you can skip the mistakes we've already seen and get a good result on your first try.
+
+=== on-061 · paragraf
+We don't just want to answer "How do you make a candle?" We also want to share the thinking behind hot wax, the right wick, and a balanced scent. A rule you memorize fades; a craft you understand stays with you for life. That's why every number here comes with a reason, and every step with a why.
+
+=== on-062 · paragraf
+Maybe you opened this book looking for a hobby, or maybe you dream of building your own brand. Either way, everything you need is in these pages. You can pour your first candle, fix what goes wrong, and make your first sale without turning to another source.
+
+=== on-063 · kutu etiketi
+A word before you begin
+
+=== on-064 · paragraf
+Your first candle may not be perfect, and it doesn't have to be. What matters is that you start, watch closely, and take notes. Every pour makes the next one better. Welcome.
+
+=== on-065 · imza
+— The Cage Art Studio Workshop
+
+=== on-066 · üst etiket
+How to use this book
+
+=== on-067 · ALT BAŞLIK
+Read it through once, then <em>keep it by your side</em>
+
+=== on-068 · madde
+<strong>Go in order.</strong> The chapters build on each other: get to know your materials (01), pour your first candle (02), master the mold (03), then move on to measuring, scent, techniques, and selling.
+
+=== on-069 · madde
+<strong>Save the Pocket Card.</strong> The numbers you'll reach for most often in the workshop are together on the next page. Take a screenshot, or print it and hang it by your workbench.
+
+=== on-070 · madde
+<strong>If something goes wrong, turn to Chapter 07.</strong> Look up the symptom in the Troubleshooting Atlas and you'll find the cause and the fix.
+
+=== on-071 · madde
+<strong>Use the calculators.</strong> When you're reading on a screen, the built-in calculators work out mold, fragrance, dye, and cost figures in seconds.
+
+=== on-072 · madde
+<strong>Copy the forms.</strong> Print the recipe, batch, and burn test forms in the appendices and fill them in with every pour.
+
+=== on-073 · ara başlık
+Symbols in this book
+
+=== on-074 · paragraf
+Workshop tricks that make the job easier.
+
+=== on-075 · paragraf
+Safety risks, or mistakes that can ruin a candle. Don't skip these.
+
+=== on-076 · kutu etiketi
+Good to know
+
+=== on-077 · paragraf
+Background on a topic: the answer to "why?"
+
+=== on-078 · paragraf
+Notes specific to our products and molds.
+
+=== on-079 · ekran okuyucu etiketi
+Pocket Card
+
+=== on-080 · üst etiket
+Pocket Card
+
+=== on-081 · BAŞLIK
+Key numbers <em>at a glance</em>
+
+=== on-082 · giriş paragrafı
+These are the numbers you'll need most often in the workshop. The details, and the reasons behind them, are in the chapters.
+
+=== on-083 · sayı kartı: etiket
+Heating (soy)
+
+=== on-084 · sayı kartı: değer
+80–85 <small>°C</small>
+
+=== on-085 · sayı kartı: açıklama
+Dye and fragrance oil go in at this temperature too.
+
+=== on-086 · sayı kartı: etiket
+Pouring into a mold
+
+=== on-087 · sayı kartı: değer
+55–65 <small>°C</small>
+
+=== on-088 · sayı kartı: açıklama
+Pillar Soy Wax. If the room is cold, you can go up to 70 °C.
+
+=== on-089 · sayı kartı: etiket
+Pouring into a jar
+
+=== on-090 · sayı kartı: değer
+55–60 <small>°C</small>
+
+=== on-091 · sayı kartı: açıklama
+Golden Soya Wax. For Natural Soy Wax, follow the product instructions.
+
+=== on-092 · sayı kartı: etiket
+Paraffin
+
+=== on-093 · sayı kartı: değer
+~70 <small>°C</small>
+
+=== on-094 · sayı kartı: açıklama
+Pouring temperature for paraffin wax pellets; 77–82 °C for pillar candles. Never take paraffin above 93 °C.
+
+=== on-095 · sayı kartı: etiket
+Fragrance oil
+
+=== on-096 · sayı kartı: değer
+6–10%
+
+=== on-097 · sayı kartı: açıklama
+By weight of wax: 60–100 g for 1 kg. For molded candles, 6–8% is enough.
+
+=== on-098 · sayı kartı: etiket
+Dye
+
+=== on-099 · sayı kartı: değer
+0.7–1 <small>g/kg</small>
+
+=== on-100 · sayı kartı: açıklama
+Dye granules. 10 g will color 10–15 kg of wax.
+
+=== on-101 · sayı kartı: etiket
+Mold capacity
+
+=== on-102 · sayı kartı: değer
+water × 0.82
+
+=== on-103 · sayı kartı: açıklama
+Grams of water that fill the mold × 0.82 ≈ candle weight. Add 10% for the second pour.
+
+=== on-104 · sayı kartı: etiket
+Stearic acid
+
+=== on-105 · sayı kartı: değer
+10%
+
+=== on-106 · sayı kartı: açıklama
+For paraffin only: 100 g per 1 kg. Never add it to soy wax.
+
+=== on-107 · sayı kartı: etiket
+Demolding
+
+=== on-108 · sayı kartı: değer
+3–5 <small>hours</small>
+
+=== on-109 · sayı kartı: açıklama
+With Pillar Soy Wax, usually 3–5 hours, depending on the size of the mold.
+
+=== on-110 · sayı kartı: etiket
+Before burning
+
+=== on-111 · sayı kartı: değer
+24 <small>hours</small>
+
+=== on-112 · sayı kartı: açıklama
+Wait at least 24 hours. For the strongest scent in soy, 1–2 weeks.
+
+=== on-113 · sayı kartı: etiket
+Wick length
+
+=== on-114 · sayı kartı: değer
+0.5 <small>cm</small>
+
+=== on-115 · sayı kartı: açıklama
+Trim cotton wicks to this length before every burn; trim wooden wicks to 3–5 mm.
+
+=== on-116 · sayı kartı: etiket
+One burn
+
+=== on-117 · sayı kartı: değer
+≤ 4 <small>hours</small>
+
+=== on-118 · sayı kartı: açıklama
+Then let it cool for at least 2 hours. On the first burn, let the melt pool reach the edge.
+
+=== on-119 · kutu etiketi
+Three golden rules
+
+=== on-120 · paragraf
+<strong>1.</strong> Never melt wax over direct heat. <strong>2.</strong> Don't guess the temperature; measure it with a thermometer. <strong>3.</strong> Never pour water on burning wax. Turn off the heat and cover the pot with a lid.

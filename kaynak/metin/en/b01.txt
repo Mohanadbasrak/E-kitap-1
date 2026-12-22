@@ -1,0 +1,1001 @@
+=== b01-001 · üst çubukta kısa bölüm adı
+Materials
+
+=== b01-002 · üst etiket
+Materials & Equipment
+
+=== b01-003 · BÖLÜM BAŞLIĞI
+Good candles start with good <em>materials</em>
+
+=== b01-004 · bölüm girişi
+How a candle will burn is largely settled the moment you choose your materials, long before it sees a flame. This chapter is here to help you make those choices with your eyes open.
+
+=== b01-005 · madde
+Soft wax for containers, hard wax for molds: <strong>Golden Soya Wax</strong> in jars, <strong>Pillar Soy Wax</strong> in silicone molds.
+
+=== b01-006 · madde
+If you use paraffin in a mold, add 10% stearic acid. Don't add stearic acid to soy wax.
+
+=== b01-007 · madde
+The candle's diameter determines how strong a wick you need; the burn test has the final word.
+
+=== b01-008 · madde
+Fragrance oil is <strong>6–10%</strong> of the wax weight, weighed in grams, not measured in milliliters.
+
+=== b01-009 · madde
+10 g of dye granules will color 10–15 kg of wax.
+
+=== b01-010 · ALT BAŞLIK
+Wax: the candle's <em>body</em>
+
+=== b01-011 · paragraf
+Wax is both the body of the candle and its fuel. It melts, reaches the wick, burns as vapor, and releases the scent it carries into the air. The waxes used most often in candle making are plant-based <strong>soy wax</strong>, petroleum-based <strong>paraffin</strong>, and <strong>gel candle wax</strong>, made from mineral oil and a polymer.
+
+=== b01-012 · fotoğraf açıklaması
+Candle waxes in different forms in four bowls
+
+=== b01-013 · şekil yazısı
+<b>Figure 1.1</b> Wax comes in different forms: flakes, pellets, and blocks. The form determines how easily it melts; the formula determines what it's used for.
+
+=== b01-014 · ara başlık
+The soy wax <em>family</em>
+
+=== b01-015 · paragraf
+Soy wax is made by hydrogenating soybean oil. It has a creamy, matte look and softens colors to pastels. But not every soy wax is the same: some are soft enough to cling to a container, while others are hard enough to come out of a mold perfectly smooth.
+
+=== b01-016 · fotoğraf açıklaması
+Soy wax flakes in the palm of a hand
+
+=== b01-017 · şekil yazısı
+<b>Figure 1.2</b> Soy wax has a creamy, matte look. Flakes and pellets are easy to weigh and melt quickly.
+
+=== b01-018 · rozet
+P
+
+=== b01-019 · kart başlığı
+Pillar Soy Wax
+
+=== b01-020 · küçük not
+Pillar Soy Wax for Silicone Molds · pellets
+
+=== b01-021 · paragraf
+A hard wax made for pouring into molds. It comes out smooth, resists cracking and warping, and holds scent well. The first choice for <strong>silicone molds, pillar candles, and wax melts</strong>. No additives needed.
+
+=== b01-022 · rozet
+G
+
+=== b01-023 · kart başlığı
+Golden Soya Wax
+
+=== b01-024 · küçük not
+Flakes · off-white, opaque
+
+=== b01-025 · paragraf
+A soft wax that clings to its container. For <strong>candles in glasses and jars, and aromatherapy candles</strong>. Melting point about 51–55 °C; maximum fragrance load about 8%. It stays too soft in a mold, so we don't recommend it there.
+
+=== b01-026 · rozet
+N
+
+=== b01-027 · kart başlığı
+Natural Soy Wax
+
+=== b01-028 · küçük not
+Blocks
+
+=== b01-029 · paragraf
+100% hydrogenated soybean oil, with a faint soy smell of its own. For <strong>container candles</strong>. Melting point 65–70 °C.
+
+=== b01-030 · rozet
+A
+
+=== b01-031 · kart başlığı
+American Soy Wax
+
+=== b01-032 · küçük not
+100% natural · plant-based
+
+=== b01-033 · paragraf
+Gives a creamy, smooth surface and carries scent well. Works for both <strong>container</strong> and <strong>pillar</strong> candles. In containers, start by pouring at 55–60 °C and confirm with a test pour.
+
+=== b01-034 · paragraf
+<strong>Soft wax for containers, hard wax for molds.</strong> Container wax (Golden, Natural) sticks to a silicone mold, squashes easily, and stays greasy on the surface. Mold wax (Pillar) can pull away from the glass in a jar. Always choose the wax to suit the project.
+
+=== b01-035 · ara başlık
+Paraffin and <em>gel</em>
+
+=== b01-036 · kart başlığı
+Paraffin Wax Pellets
+
+=== b01-037 · paragraf
+The pellets need no breaking or cutting, melt quickly and evenly, and give off no noticeable smell. Melting range 54–70 °C. For silicone molds and pillar candles; in molds, use them with <strong>10% stearic acid</strong>.
+
+=== b01-038 · kart başlığı
+Domestic Paraffin Wax Grade A
+
+=== b01-039 · paragraf
+Comes in blocks; cut or break it up to weigh it. Drop melting point 56–58 °C, congealing point 55–57 °C. Makes hard, glossy molded candles in vivid colors.
+
+=== b01-040 · kart başlığı
+Gel Candle Wax
+
+=== b01-041 · paragraf
+Clear, unscented, and ready to use. Melts at 90–95 °C and gels at 50–60 °C. Use it only in <strong>thick, heat-resistant glass</strong>; it's too soft to hold a molded shape.
+
+=== b01-042 · sütun başlığı · 2 yerde
+Wax
+
+=== b01-043 · sütun başlığı
+Form
+
+=== b01-044 · sütun başlığı
+Use
+
+=== b01-045 · sütun başlığı
+Melting
+
+=== b01-046 · sütun başlığı
+Pouring
+
+=== b01-047 · sütun başlığı
+Cure time
+
+=== b01-048 · hücre · sütun: Wax · 3 yerde
+Pillar Soy Wax
+
+=== b01-049 · hücre · sütun: Form
+Pellets
+
+=== b01-050 · hücre · sütun: Kullanım
+Silicone molds, pillars, wax melts
+
+=== b01-051 · hücre · sütun: Döküm
+55–65 °C (up to 70 °C in a cold room)
+
+=== b01-052 · hücre · sütun: Dinlendirme
+At least 24 hours
+
+=== b01-053 · hücre · sütun: Wax
+Golden Soya Wax
+
+=== b01-054 · hücre · sütun: Form
+Flakes
+
+=== b01-055 · hücre · sütun: Kullanım
+Jars, glasses, aromatherapy
+
+=== b01-056 · hücre · sütun: Erime
+~51–55 °C
+
+=== b01-057 · hücre · sütun: Döküm
+55–60 °C
+
+=== b01-058 · hücre · sütun: Dinlendirme · 3 yerde
+24 hours · 1–2 weeks for scent
+
+=== b01-059 · hücre · sütun: Wax
+Natural Soy Wax
+
+=== b01-060 · hücre · sütun: Form
+Blocks
+
+=== b01-061 · hücre · sütun: Kullanım
+Containers
+
+=== b01-062 · hücre · sütun: Erime
+65–70 °C
+
+=== b01-063 · hücre · sütun: Döküm
+Product instructions + test pour
+
+=== b01-064 · hücre · sütun: Wax · 2 yerde
+American Soy Wax
+
+=== b01-065 · hücre · sütun: Kullanım
+Containers and pillars
+
+=== b01-066 · hücre · sütun: Döküm
+In containers, start at 55–60 °C
+
+=== b01-067 · hücre · sütun: Wax
+Paraffin Wax Pellets
+
+=== b01-068 · hücre · sütun: Form
+Pellets
+
+=== b01-069 · hücre · sütun: Kullanım
+Molds, pillars
+
+=== b01-070 · hücre · sütun: Erime
+54–70 °C
+
+=== b01-071 · hücre · sütun: Döküm
+~70 °C · pillars 77–82 °C
+
+=== b01-072 · hücre · sütun: Dinlendirme
+3–5 days is ideal
+
+=== b01-073 · hücre · sütun: Wax · 2 yerde
+Gel Candle Wax
+
+=== b01-074 · hücre · sütun: Form
+Ready-made gel
+
+=== b01-075 · hücre · sütun: Kullanım
+Thick glass
+
+=== b01-076 · hücre · sütun: Erime
+90–95 °C
+
+=== b01-077 · hücre · sütun: Döküm
+85–95 °C
+
+=== b01-078 · hücre · sütun: Dinlendirme
+Once fully cool · at least 24 hours
+
+=== b01-079 · tablo yazısı
+<b>Table 1.1</b> Cage Art Studio waxes at a glance. For heating temperatures, see the temperature chart in Section 4.4.
+
+=== b01-080 · ekran okuyucu etiketi
+Wax forms: Pillar Soy Wax pellets, Golden Soya Wax flakes, a Natural Soy Wax block, paraffin wax pellets, and gel candle wax
+
+=== b01-081 · şema yazısı · Şekil 1.3 · en çok ~18 karakter
+Pillar Soy Wax
+
+=== b01-082 · şema yazısı · Şekil 1.3 · en çok ~17 karakter
+Silicone molds
+
+=== b01-083 · şema yazısı · Şekil 1.3 · en çok ~17 karakter
+Golden Soya Wax
+
+=== b01-084 · şema yazısı · Şekil 1.3 · en çok ~7 karakter
+Jars
+
+=== b01-085 · şema yazısı · Şekil 1.3 · en çok ~16 karakter
+Natural Soy Wax
+
+=== b01-086 · şema yazısı · Şekil 1.3 · en çok ~8 karakter
+Jars
+
+=== b01-087 · şema yazısı · Şekil 1.3 · en çok ~19 karakter
+Paraffin Pellets
+
+=== b01-088 · şema yazısı · Şekil 1.3 · en çok ~16 karakter
+Molds · pillars
+
+=== b01-089 · şema yazısı · Şekil 1.3 · en çok ~18 karakter
+Gel Candle Wax
+
+=== b01-090 · şema yazısı · Şekil 1.3 · en çok ~9 karakter
+Thick glass
+
+=== b01-091 · şekil yazısı
+<b>Figure 1.3</b> Wax forms and what they're for. Pellets and flakes are easy to weigh and melt quickly; blocks have to be broken or cut before weighing.
+
+=== b01-092 · kutu etiketi
+Good to know · Other waxes
+
+=== b01-093 · paragraf
+<strong>Beeswax</strong> comes from honeycomb. It has a natural yellowish color and a light honey scent, and it holds less fragrance oil. <strong>Coconut</strong> and <strong>palm</strong> waxes are mostly used in blends. Mixing two different bags of wax at home, though, isn't the same as a manufacturer's formula: fragrance capacity, pouring temperature, and wick all have to be tested again. Every measurement in this book is for the Cage Art Studio waxes introduced in this chapter.
+
+=== b01-094 · kutu etiketi
+How can you tell if soy wax is pure?
+
+=== b01-095 · paragraf
+Color, smell, and white crystals on the surface (frosting) don't prove purity. Look at the product description, the stated composition, and the safety data sheet (MSDS) together. Watch the wording, too: beeswax comes from bees, so "soy beeswax" is the wrong name for soy wax. A candle made with soy wax is simply a soy candle.
+
+=== b01-096 · ALT BAŞLIK
+Which wax for <em>your project?</em>
+
+=== b01-097 · paragraf
+There's no single "best" wax, only the one that best suits your project. The table below will help you decide in seconds.
+
+=== b01-098 · sütun başlığı
+What are you making?
+
+=== b01-099 · sütun başlığı · 2 yerde
+Wick
+
+=== b01-100 · sütun başlığı
+Fragrance oil
+
+=== b01-101 · hücre · sütun: Ne yapacaksınız?
+Molded candle (bubble, figure, taper)
+
+=== b01-102 · hücre · sütun: Fitil · 2 yerde
+Pre-waxed thin wick
+
+=== b01-103 · hücre · sütun: Esans
+6–8%
+
+=== b01-104 · hücre · sütun: Ne yapacaksınız?
+Glossy molded candle in vivid colors
+
+=== b01-105 · hücre · sütun: Wax
+Paraffin + 10% stearic acid
+
+=== b01-106 · hücre · sütun: Esans
+4–6% (pillars)
+
+=== b01-107 · hücre · sütun: Ne yapacaksınız?
+Candle in a jar or glass
+
+=== b01-108 · hücre · sütun: Wax
+Golden Soya Wax · Natural Soy Wax
+
+=== b01-109 · hücre · sütun: Fitil
+Pre-tabbed cotton or wooden wick
+
+=== b01-110 · hücre · sütun: Esans
+6–10% (~8% for Golden)
+
+=== b01-111 · hücre · sütun: Ne yapacaksınız?
+Both container and pillar candles
+
+=== b01-112 · hücre · sütun: Fitil
+Depends on use
+
+=== b01-113 · hücre · sütun: Esans
+6–10%
+
+=== b01-114 · hücre · sütun: Ne yapacaksınız?
+Wax melt (small scented piece, no wick)
+
+=== b01-115 · hücre · sütun: Esans
+9–10%
+
+=== b01-116 · hücre · sütun: Ne yapacaksınız?
+Clear candle with decorations inside
+
+=== b01-117 · hücre · sütun: Fitil
+Pre-tabbed, one size thicker
+
+=== b01-118 · hücre · sütun: Esans
+3–5% (gel-compatible)
+
+=== b01-119 · tablo yazısı
+<b>Table 1.2</b> Choosing wax, wick, and fragrance load by project.
+
+=== b01-120 · ALT BAŞLIK
+Stearic acid: paraffin's <em>secret</em>
+
+=== b01-121 · paragraf
+<strong>Stearic Acid (Stearin)</strong> is an additive that hardens paraffin, makes it more opaque, and helps it release from the mold. We recommend <strong>10% of the paraffin weight</strong>: add 100 g of stearic acid to 1 kg of paraffin, for a total mix of 1,100 g.
+
+=== b01-122 · sütun başlığı
+Paraffin
+
+=== b01-123 · sütun başlığı
+Stearic acid (10%)
+
+=== b01-124 · sütun başlığı
+Total
+
+=== b01-125 · hücre · sütun: Parafin / Stearik asit (%10) · 2 yerde
+100 g
+
+=== b01-126 · hücre · sütun: Stearik asit (%10)
+10 g
+
+=== b01-127 · hücre · sütun: Toplam
+110 g
+
+=== b01-128 · hücre · sütun: Parafin
+250 g
+
+=== b01-129 · hücre · sütun: Stearik asit (%10)
+25 g
+
+=== b01-130 · hücre · sütun: Toplam
+275 g
+
+=== b01-131 · hücre · sütun: Parafin
+500 g
+
+=== b01-132 · hücre · sütun: Stearik asit (%10)
+50 g
+
+=== b01-133 · hücre · sütun: Toplam
+550 g
+
+=== b01-134 · hücre · sütun: Parafin
+1,000 g
+
+=== b01-135 · hücre · sütun: Toplam
+1,100 g
+
+=== b01-136 · tablo yazısı
+<b>Table 1.3</b> For exactly 1,000 g of mix, weigh 909 g of paraffin + 91 g of stearic acid.
+
+=== b01-137 · madde
+Weigh the paraffin and stearic acid separately, then melt them together until fully blended.
+
+=== b01-138 · madde
+<strong>Pillar Soy Wax doesn't need stearic acid,</strong> and the 10% rule doesn't apply to Golden Soya Wax either.
+
+=== b01-139 · madde
+Too much makes a candle brittle, can clog the wick, and dulls the color. Stearic acid doesn't increase how much fragrance oil the wax can hold, and on its own it won't fix sinking or air pockets.
+
+=== b01-140 · madde
+Test your wick again after adding stearic acid. The mix is harder to burn, so you may need a wick one size thicker.
+
+=== b01-141 · ALT BAŞLIK
+The wick: the candle's <em>engine</em>
+
+=== b01-142 · paragraf
+The wick draws melted wax up to the flame by capillary action, and it decides how much wax burns and how fast. No choice in candle making matters more, and none is overlooked more often. Buy your wicks ready-made: this book teaches you to choose and use the right wick, not to make one.
+
+=== b01-143 · fotoğraf açıklaması
+Pre-tabbed cotton wicks in different thicknesses, wooden wicks, and a coil of pre-waxed wick
+
+=== b01-144 · şekil yazısı
+<b>Figure 1.4</b> From left to right: pre-tabbed cotton wicks, wooden wicks, and a coil of pre-waxed thin wick.
+
+=== b01-145 · kart başlığı
+Pre-Tabbed Candle Wick (8 cm / 12 cm)
+
+=== b01-146 · paragraf
+100% raw cotton, pre-waxed, with a metal tab (base) at the bottom. For <strong>candles in jars and glasses</strong>. The wick has to be long enough to reach the mouth of the container and pass through the holder: 8 cm for a 100 cc jar or a 150 g glass, 12 cm for taller containers such as the 250 cc jar.
+
+=== b01-147 · kart başlığı
+Pre-Waxed Thin Candle Wick (10 m)
+
+=== b01-148 · paragraf
+Cut it from the spool to any length you like. This is the wick for <strong>molded candles</strong>: it's threaded through the hole in the mold. Pre-tabbed wicks aren't used in molds.
+
+=== b01-149 · kart başlığı
+Wooden Candle Wick
+
+=== b01-150 · paragraf
+Gives a wide, low flame and a gentle crackle. Used <strong>only in container candles</strong>. Trim the tip to 3–5 mm before burning.
+
+=== b01-151 · kart başlığı
+Ready-Made White Candle Wick 4 cm
+
+=== b01-152 · paragraf
+Short, ready-made wicks for small containers and regular production. They save time when you're pouring lots of small candles.
+
+=== b01-153 · ara başlık
+Helpers that hold the wick in place
+
+=== b01-154 · sütun başlığı
+Product
+
+=== b01-155 · sütun başlığı
+What does it do?
+
+=== b01-156 · sütun başlığı
+Tip
+
+=== b01-157 · hücre · sütun: Ürün
+Wick Stickers Roll
+
+=== b01-158 · hücre · sütun: Ne işe yarar?
+Sticks the wick tab to the bottom of the container.
+
+=== b01-159 · hücre · sütun: İpucu
+Works best on clean, dry glass, and there's nothing to heat up. Ideal for your first tries.
+
+=== b01-160 · hücre · sütun: Ürün
+Yuma 60W Hot Glue Gun
+
+=== b01-161 · hücre · sütun: Ne işe yarar?
+Secures the wick tab with hot glue.
+
+=== b01-162 · hücre · sütun: İpucu
+Takes thick (11.2 mm) glue sticks. Grips firmly even on rough surfaces; good for workshop production.
+
+=== b01-163 · hücre · sütun: Ürün
+Wooden Cord Wick Holder
+
+=== b01-164 · hücre · sütun: Ne işe yarar?
+Centers the wick at the mouth of the container or mold and keeps it upright.
+
+=== b01-165 · hücre · sütun: İpucu
+Don't remove it until the wax has fully set.
+
+=== b01-166 · hücre · sütun: Ürün
+Silicone Mold Piercer and Wick Threading Needle
+
+=== b01-167 · hücre · sütun: Ne işe yarar?
+Opens the wick hole in the mold and threads the wick through.
+
+=== b01-168 · hücre · sütun: İpucu
+Open the hole slowly, without forcing it.
+
+=== b01-169 · hücre · sütun: Ürün
+Wick Centering Bar (Snap Type)
+
+=== b01-170 · hücre · sütun: Ne işe yarar?
+Serves as a metal base for wick cut from the spool.
+
+=== b01-171 · hücre · sütun: İpucu
+For container candles, a ready-made pre-tabbed wick is more practical and safer.
+
+=== b01-172 · tablo yazısı
+<b>Table 1.4</b> Products for holding the wick.
+
+=== b01-173 · paragraf
+Don't seal the wick hole of a silicone mold with hot glue. In a mold, the wick passes through the hole, and the outside end is held with a small piece of tape (Section 3.4).
+
+=== b01-174 · ALT BAŞLIK
+Choosing the <em>right</em> wick
+
+=== b01-175 · paragraf
+The golden rule of wicks: <strong>the candle's diameter determines the wick's strength.</strong> For molded candles, that means the widest point of the candle. If the wick is too thin, the flame can't melt all the wax and a tunnel opens down the middle. If it's too thick, the flame grows, soots, and burns the candle away fast.
+
+=== b01-176 · sütun başlığı
+Candle diameter / container inner diameter
+
+=== b01-177 · sütun başlığı
+Start with
+
+=== b01-178 · sütun başlığı
+After testing
+
+=== b01-179 · hücre · sütun: Mumun / kabın iç çapı
+Up to 5.5 cm
+
+=== b01-180 · hücre · sütun: Başlangıç önerisi
+One pre-tabbed cotton wick · in a mold, one thin wick
+
+=== b01-181 · hücre · sütun: Test sonrası
+It's right if the pool reaches the edge in 2 hours.
+
+=== b01-182 · hücre · sütun: Mumun / kabın iç çapı
+5.5–7 cm
+
+=== b01-183 · hücre · sütun: Başlangıç önerisi
+One pre-tabbed cotton wick or one wooden wick
+
+=== b01-184 · hücre · sütun: Test sonrası
+150 g glasses (6.4 cm) fall in this range.
+
+=== b01-185 · hücre · sütun: Mumun / kabın iç çapı
+7–10 cm
+
+=== b01-186 · hücre · sütun: Başlangıç önerisi
+One wick + a burn test, always
+
+=== b01-187 · hücre · sütun: Test sonrası
+If the pool hasn't reached the edge in 4 hours, switch to two wicks.
+
+=== b01-188 · hücre · sütun: Mumun / kabın iç çapı
+10 cm and up
+
+=== b01-189 · hücre · sütun: Başlangıç önerisi
+Two wicks (at equal distances from the center)
+
+=== b01-190 · hücre · sütun: Test sonrası
+Very wide candles may need three wicks.
+
+=== b01-191 · tablo yazısı
+<b>Table 1.5</b> Where to start with wicks, by diameter. The wicks in our shop are sold by length and use rather than by size number; the burn test has the final word (Section 8.7).
+
+=== b01-192 · ekran okuyucu etiketi
+Choosing a wick by diameter: one wick for small containers, two wicks at 10 cm and up
+
+=== b01-193 · şema yazısı · Şekil 1.5 · en çok ~23 karakter
+Up to 5.5 cm
+
+=== b01-194 · şema yazısı · Şekil 1.5 · en çok ~39 karakter
+one wick
+
+=== b01-195 · şema yazısı · Şekil 1.5 · en çok ~22 karakter
+5.5–7 cm
+
+=== b01-196 · şema yazısı · Şekil 1.5 · en çok ~46 karakter
+one wick · 150 g glass
+
+=== b01-197 · şema yazısı · Şekil 1.5 · en çok ~31 karakter
+7–10 cm
+
+=== b01-198 · şema yazısı · Şekil 1.5 · en çok ~40 karakter
+one wick + test
+
+=== b01-199 · şema yazısı · Şekil 1.5 · en çok ~32 karakter
+10 cm and up
+
+=== b01-200 · şema yazısı · Şekil 1.5 · en çok ~45 karakter
+two wicks, evenly spaced
+
+=== b01-201 · şekil yazısı
+<b>Figure 1.5</b> Containers seen from above: the candle's diameter determines how many wicks you need and how strong. In wide containers, two wicks sit at equal distances from the center.
+
+=== b01-202 · ara başlık
+Four things that change the wick you need
+
+=== b01-203 · madde
+<strong>Fragrance load:</strong> Above 6%, or with heavy fragrance oils, you may need a wick one size stronger; let the burn test decide.
+
+=== b01-204 · madde
+<strong>Dark dye:</strong> Intense color strains the wick; consider going one size stronger.
+
+=== b01-205 · madde
+<strong>Type of wax:</strong> Soy wax is harder to burn than paraffin, so the same diameter calls for a stronger wick.
+
+=== b01-206 · madde
+<strong>Light scent or no scent:</strong> A wick one size thinner is usually enough.
+
+=== b01-207 · kutu etiketi
+A healthy burn, in numbers
+
+=== b01-208 · paragraf
+The flame should be calm and <strong>1–2.5 cm</strong> tall. The melt pool should reach the edge within <strong>3–4 hours</strong> and stay <strong>6–13 mm</strong> deep. There should be no soot and no constant smoke. You'll check these numbers with the burn test in Section 8.7.
+
+=== b01-209 · ALT BAŞLIK
+Fragrance oil: where the <em>scent</em> comes from
+
+=== b01-210 · paragraf
+Candle fragrance oil is scented oil made to withstand heat and burning. The amount is always calculated as a <strong>percentage of the wax weight</strong>. The usual range is <strong>6–10%</strong>: 60–100 g of fragrance oil for 1 kg of wax.
+
+=== b01-211 · fotoğraf açıklaması
+Candle fragrance oils in amber bottles, candle dye granules, and a jar of gold mica
+
+=== b01-212 · şekil yazısı
+<b>Figure 1.6</b> Fragrance oils are weighed in grams; dye granules are used in tiny amounts.
+
+=== b01-213 · sütun başlığı
+Scent source
+
+=== b01-214 · sütun başlığı
+Can you use it in candles?
+
+=== b01-215 · sütun başlığı
+Notes
+
+=== b01-216 · hücre · sütun: Koku kaynağı
+Candle fragrance oil
+
+=== b01-217 · hücre · sütun: Mumda kullanılır mı?
+✔ Yes
+
+=== b01-218 · hücre · sütun: Not
+6–10% · comes with an IFRA certificate · the right choice for candles
+
+=== b01-219 · hücre · sütun: Koku kaynağı
+Essential oil
+
+=== b01-220 · hücre · sütun: Mumda kullanılır mı?
+With care
+
+=== b01-221 · hücre · sütun: Not
+Results vary; try a small batch, and check IFRA compliance separately.
+
+=== b01-222 · hücre · sütun: Koku kaynağı
+Perfume, cologne
+
+=== b01-223 · hücre · sütun: Mumda kullanılır mı? / Durum · 4 yerde
+✘ No
+
+=== b01-224 · hücre · sütun: Not
+Alcohol-based; it evaporates and is flammable.
+
+=== b01-225 · hücre · sütun: Koku kaynağı
+Homemade mixtures
+
+=== b01-226 · hücre · sütun: Not
+Neither the contents nor the safe limit is known.
+
+=== b01-227 · tablo yazısı
+<b>Table 1.6</b> Scent sources.
+
+=== b01-228 · kutu etiketi
+Weigh in grams, not milliliters
+
+=== b01-229 · paragraf
+Fragrance oils have different densities, so 10 ml weighs a different number of grams for each scent. That's why <strong>a 50 ml bottle isn't 50 g</strong>; don't tip the whole bottle in at once. Set a separate cup on the scale, zero it, and weigh the fragrance oil into the cup, using a pipette dropper for small amounts.
+
+=== b01-230 · kutu etiketi
+Cage Art Studio fragrance oils
+
+=== b01-231 · paragraf
+Lavender · Rose · Jasmine · Lilac · Cherry Blossom · Vanilla · Coffee · Amber · Sandalwood · Patchouli · Bergamot · Mandarin · Lemongrass · Citronella · Green Tea · Ocean · Green Apple · Strawberry · Mango · Apple Cinnamon · Pumpkin Cinnamon · Ginger. The IFRA certificates for our fragrance oils are published on cagearts.com. You'll find the scent map in Section 5.3.
+
+=== b01-232 · ALT BAŞLIK
+Dye: adding <em>color</em>
+
+=== b01-233 · paragraf
+Candle dye is an oil-based colorant that dissolves completely in wax. The most practical form is <strong>dye granules</strong>: they work better than powder and melt quickly in hot wax. <strong>10 g of granules will color about 10–15 kg of wax</strong>, so 0.7–1 g is enough for 1 kg. For light shades, start with just a few granules.
+
+=== b01-234 · paragraf
+<strong>Colors:</strong> White, Yellow, Orange, Red, Pink, Purple, Blue, Turquoise, Green, Brown, Black. By mixing these 11 colors you can create hundreds of shades (Section 5.6).
+
+=== b01-235 · sütun başlığı
+Colorant
+
+=== b01-236 · sütun başlığı · 2 yerde
+Verdict
+
+=== b01-237 · sütun başlığı · 2 yerde
+Why?
+
+=== b01-238 · hücre · sütun: Renklendirici
+Candle dye granules
+
+=== b01-239 · hücre · sütun: Durum · 2 yerde
+✔ Use it
+
+=== b01-240 · hücre · sütun: Neden?
+Dissolves in wax; works in soy and paraffin.
+
+=== b01-241 · hücre · sütun: Renklendirici
+Liquid candle dye
+
+=== b01-242 · hücre · sütun: Neden?
+Strong, and measured by the drop; write down the number of drops.
+
+=== b01-243 · hücre · sütun: Renklendirici
+Mica, pearl pigment, glitter
+
+=== b01-244 · hücre · sütun: Durum
+Outer surface only
+
+=== b01-245 · hücre · sütun: Neden?
+Doesn't dissolve in wax; inside a candle it clogs the wick.
+
+=== b01-246 · hücre · sütun: Renklendirici
+Crayons, pastels, colored pencils
+
+=== b01-247 · hücre · sütun: Durum · 2 yerde
+✘ Don't use it
+
+=== b01-248 · hücre · sütun: Neden?
+Contains pigment, which clogs the wick.
+
+=== b01-249 · hücre · sütun: Renklendirici
+Food coloring, soap dye, acrylic paint
+
+=== b01-250 · hücre · sütun: Neden?
+Doesn't mix with wax; causes spots and wick problems.
+
+=== b01-251 · tablo yazısı
+<b>Table 1.7</b> Colorants. Candle dye granules are for candles only; don't use them in soap, concrete, or stone powder.
+
+=== b01-252 · kutu etiketi
+Tip · The color in the bag isn't the color in the candle
+
+=== b01-253 · paragraf
+A dye shows its true shade only once it has melted into the wax, and hot wax looks darker than it does when set. Before you decide, let a drop fall on a white plate and wait for it to set.
+
+=== b01-254 · ALT BAŞLIK
+The container: the candle's <em>home</em>
+
+=== b01-255 · paragraf
+In a jar candle, the container is more than packaging. It's part of the look and part of what keeps the candle safe. Whichever one you choose, it has to be suitable for candles and heat-resistant.
+
+=== b01-256 · sütun başlığı
+Container
+
+=== b01-257 · sütun başlığı
+Candle capacity
+
+=== b01-258 · sütun başlığı
+Size
+
+=== b01-259 · hücre · sütun: Kap
+100 cc Amber Glass Candle Jar · black plastic lid
+
+=== b01-260 · hücre · sütun: Mum kapasitesi
+~75 g
+
+=== b01-261 · hücre · sütun: Ölçü
+6 × 6 cm
+
+=== b01-262 · hücre · sütun: Fitil
+8 cm, pre-tabbed
+
+=== b01-263 · hücre · sütun: Kap
+250 cc Amber Glass Candle Jar · black metal lid
+
+=== b01-264 · hücre · sütun: Mum kapasitesi
+~190 g
+
+=== b01-265 · hücre · sütun: Ölçü
+Diameter 7 cm · height 8.8 cm
+
+=== b01-266 · hücre · sütun: Fitil
+12 cm, pre-tabbed
+
+=== b01-267 · hücre · sütun: Kap
+Frosted Amber / Frosted / Clear Candle Glass
+
+=== b01-268 · hücre · sütun: Mum kapasitesi
+150 g
+
+=== b01-269 · hücre · sütun: Ölçü
+Inner diameter at the rim 6.4 cm · height 8 cm
+
+=== b01-270 · hücre · sütun: Fitil
+8 cm, pre-tabbed, or wooden
+
+=== b01-271 · tablo yazısı
+<b>Table 1.8</b> Cage Art Studio candle containers. "150 g" is a weight, not 150 ml; "cc" is a volume.
+
+=== b01-272 · ekran okuyucu etiketi
+Container sizes and candle capacities
+
+=== b01-273 · şema yazısı · Şekil 1.7 · en çok ~24 karakter
+100 cc amber jar
+
+=== b01-274 · şema yazısı · Şekil 1.7 · en çok ~28 karakter
+6 × 6 cm
+
+=== b01-275 · şema yazısı · Şekil 1.7 · en çok ~23 karakter
+~75 g of candle
+
+=== b01-276 · şema yazısı · Şekil 1.7 · en çok ~36 karakter
+Candle glass
+
+=== b01-277 · şema yazısı · Şekil 1.7 · en çok ~61 karakter
+inner diameter 6.4 · height 8 cm
+
+=== b01-278 · şema yazısı · Şekil 1.7 · en çok ~48 karakter
+150 g of candle
+
+=== b01-279 · şema yazısı · Şekil 1.7 · en çok ~34 karakter
+250 cc amber jar
+
+=== b01-280 · şema yazısı · Şekil 1.7 · en çok ~45 karakter
+diameter 7 · height 8.8 cm
+
+=== b01-281 · şema yazısı · Şekil 1.7 · en çok ~34 karakter
+~190 g of candle
+
+=== b01-282 · şekil yazısı
+<b>Figure 1.7</b> Cage Art Studio containers. Capacity is given for a fill line slightly below the rim.
+
+=== b01-283 · kart başlığı
+Amber glass
+
+=== b01-284 · paragraf
+Cuts the light a little and gives a warm look. It doesn't fully protect the color from yellowing.
+
+=== b01-285 · kart başlığı
+Frosted glass
+
+=== b01-286 · paragraf
+The matte surface hides small wet spots on the glass. A frosted finish on its own doesn't prove heat resistance.
+
+=== b01-287 · kart başlığı
+Clear glass
+
+=== b01-288 · paragraf
+Shows off the candle's color and layers, and every flaw along with them. This is where pouring takes the most care.
+
+=== b01-289 · ara başlık
+Check the container before the first pour
+
+=== b01-290 · kontrol listesi maddesi
+The product information says it's suitable for candles.
+
+=== b01-291 · kontrol listesi maddesi
+No cracks, chips, or damaged rims; the lid fits snugly; the container stands level.
+
+=== b01-292 · kontrol listesi maddesi
+Inner diameter and fill weight are written down.
+
+=== b01-293 · kontrol listesi maddesi
+The container is washed and completely dry (a single drop of water leaves a spot).
+
+=== b01-294 · kontrol listesi maddesi
+The wick is dead center; one sample candle is set aside for the burn test.
+
+=== b01-295 · paragraf
+A decorative glass or vase may not be suitable as a candle container. Glass that isn't heat-resistant can crack from the heat of the melt pool. With ceramic and concrete, check the porosity and heat resistance as well. If you're not sure about a container, don't use it for candles.
+
+=== b01-296 · ALT BAŞLIK
+Setting up <em>your workshop</em>
+
+=== b01-297 · paragraf
+Good news: candle making doesn't call for expensive equipment. The seven essentials below are more than enough for your first candles, and you can add the rest as you need it.
+
+=== b01-298 · fotoğraf açıklaması
+Chunks of white wax in a glass bowl on a precision scale
+
+=== b01-299 · şekil yazısı
+<b>Figure 1.8</b> Wax, fragrance oil, and dye are always weighed in grams. Zero the scale with the empty container on it first.
+
+=== b01-300 · kart üst etiketi · 3 yerde
+Essential
+
+=== b01-301 · kart başlığı
+Digital thermometer
+
+=== b01-302 · paragraf
+Measures from −50 to +300 °C, with a 15 cm stainless steel probe. The HOLD button freezes the reading. Keep the tip in the middle of the wax, not touching the bottom of the pot.
+
+=== b01-303 · kart başlığı
+Digital precision scale
+
+=== b01-304 · paragraf
+The Mini Digital Precision Scale (0.1 g – 2 kg) weighs fragrance oil and dye accurately. For large batches, you can weigh the wax on a kitchen scale.
+
+=== b01-305 · kart başlığı
+Pouring pot or Wax Melting Pot
+
+=== b01-306 · paragraf
+To start with, a steel pouring pot with a spout and a double boiler are all you need. Once you're making candles regularly, a <strong>Wax Melting Pot</strong> with a thermostat (1.2 L with stirrer, 4 L, 8 L; 60–100 °C) speeds things up. The 1.2 L pot holds about 1–1.1 kg of melted soy wax.
+
+=== b01-307 · kart üst etiketi
+Nice to have
+
+=== b01-308 · kart başlığı
+Metal candle stirring rod
+
+=== b01-309 · paragraf
+Doesn't absorb scent or color, and cleans easily. A wooden stick holds on to scent and makes gel foam up.
+
+=== b01-310 · sütun başlığı
+Shortlist
+
+=== b01-311 · sütun başlığı
+When?
+
+=== b01-312 · hücre · sütun: Kısa liste
+<strong>Essential:</strong> wax, wicks, containers or molds, fragrance oil, digital thermometer, scale, pouring pot
+
+=== b01-313 · hücre · sütun: Ne zaman?
+From day one
+
+=== b01-314 · hücre · sütun: Kısa liste
+<strong>Nice to have:</strong> wooden cord wick holder, wick stickers, metal stirring rod, dye granules, pipette dropper, silicone mold piercer and wick threading needle, craft knife, rubber bands or packing tape
+
+=== b01-315 · hücre · sütun: Ne zaman?
+Within your first few pours
+
+=== b01-316 · hücre · sütun: Kısa liste
+<strong>Later on:</strong> Wax Melting Pot, Yuma 60W Hot Glue Gun, heat gun (a hair dryer does the job at first), label printer
+
+=== b01-317 · hücre · sütun: Ne zaman?
+Once you're making candles regularly
+
+=== b01-318 · tablo yazısı
+<b>Table 1.9</b> Workshop equipment. You'll find most of the items on this list at cagearts.com.
+
+=== b01-319 · sütun başlığı
+Melting method
+
+=== b01-320 · hücre · sütun: Eritme yöntemi
+Double boiler (pot over hot water)
+
+=== b01-321 · hücre · sütun: Durum · 2 yerde
+✔ Recommended
+
+=== b01-322 · hücre · sütun: Neden?
+Water never goes above 100 °C; the wax heats safely and under control.
+
+=== b01-323 · hücre · sütun: Eritme yöntemi
+Wax Melting Pot (with thermostat)
+
+=== b01-324 · hücre · sütun: Neden?
+Holds the temperature steady; suits large batches.
+
+=== b01-325 · hücre · sütun: Eritme yöntemi
+Saucepan over direct heat
+
+=== b01-326 · hücre · sütun: Neden?
+The bottom scorches, the wax yellows, and it can catch fire.
+
+=== b01-327 · hücre · sütun: Eritme yöntemi
+Microwave
+
+=== b01-328 · hücre · sütun: Neden?
+Heats unevenly; metal wick tabs spark.
+
+=== b01-329 · hücre · sütun: Eritme yöntemi
+Heat gun / hair dryer
+
+=== b01-330 · hücre · sütun: Durum
+Surface only
+
+=== b01-331 · hücre · sütun: Neden?
+It's for smoothing the surface, not for melting.
+
+=== b01-332 · tablo yazısı
+<b>Table 1.10</b> Melting methods. Hot glue sticks may look like wax, but they're an adhesive; never use them in place of wax.
+
+=== b01-333 · kutu etiketi
+Three golden rules for buying supplies
+
+=== b01-334 · paragraf
+<strong>1.</strong> Choose fragrance oils made for candles that come with an IFRA certificate, not perfume or food flavoring. <strong>2.</strong> Keep the safety data sheet (MSDS) for each raw material and the IFRA certificate for each fragrance oil; you'll need them for labeling and safety. <strong>3.</strong> Test a new wax or wick in a small batch before a big run, then stick with what works: the same wax and the same wick give the same result.

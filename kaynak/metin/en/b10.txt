@@ -1,0 +1,677 @@
+=== b10-001 · üst çubukta kısa bölüm adı
+Recipes
+
+=== b10-002 · üst etiket
+Recipe Collection
+
+=== b10-003 · BÖLÜM BAŞLIĞI
+Sixteen <em>signature</em> recipes
+
+=== b10-004 · bölüm girişi
+Everything you've learned comes together here. Each recipe is complete and ready to follow, using Cage Art Studio products: the scent blend, the weights, the dye, the wick, and the secret of that particular candle.
+
+=== b10-005 · madde
+7 jar and glass recipes, 9 silicone mold recipes.
+
+=== b10-006 · madde
+Weights are calculated from the total capacity for the quantity given in the Container / Mold line.
+
+=== b10-007 · madde
+For molded candles, melt 10% extra wax for the second pour.
+
+=== b10-008 · numara
+Read first
+
+=== b10-009 · numara
+Jar
+
+=== b10-010 · numara
+Mold
+
+=== b10-011 · numara
+Read first
+
+=== b10-012 · ALT BAŞLIK
+<em>How</em> to read the recipes
+
+=== b10-013 · kart üst etiketi
+Jar recipes
+
+=== b10-014 · kart başlığı · 2 yerde
+Standard steps
+
+=== b10-015 · paragraf
+Heat Golden Soya Wax to 80–85 °C → melt in the dye → take it off the heat, add the fragrance oil, and stir for 2 min → pour at 55–60 °C → cool at 20–24 °C → cure for at least 24 hours, or 1–2 weeks for the strongest scent.
+
+=== b10-016 · kart üst etiketi
+Mold recipes
+
+=== b10-017 · paragraf
+Heat Pillar Soy Wax to 80–85 °C → dye first, then fragrance oil → pour, usually at 55–65 °C (up to 70 °C if the room is cold) → if needed, a second pour ~3 °C hotter → demold, usually after 3–5 hours (depending on the mold's size) → wait at least 24 hours.
+
+=== b10-018 · fotoğraf açıklaması
+Jar candles and bust-shaped molded candles on a tray
+
+=== b10-019 · şekil yazısı
+<b>Figure 10.1</b> A collection of jar and molded candles, all built on the same basics.
+
+=== b10-020 · madde
+Weights are calculated from the total capacity for <strong>the quantity given in the Container / Mold line</strong>: wax = total ÷ (1 + load).
+
+=== b10-021 · madde
+For molded candles, melt <strong>10% extra</strong> wax for the second pour, and add fragrance oil to all of the melted wax at the same load.
+
+=== b10-022 · madde
+Percentages in the scent blends are shares of the total fragrance oil.
+
+=== b10-023 · madde
+For dye, "a few granules" means about 0.05–0.1 g. Always do the white plate test.
+
+=== b10-024 · madde
+Silicone molds take pre-waxed thin wick; jars take pre-tabbed cotton or wooden wicks. Before every pour, wrap the molds that come slit (Taper Candle Molds M1–M11, Ghost Taper Candle Mold) with bands or tape.
+
+=== b10-025 · numara
+Jar
+
+=== b10-026 · ALT BAŞLIK
+<em>Container candle</em> recipes
+
+=== b10-027 · fotoğraf açıklaması
+Cream-colored soy candle in an amber jar
+
+=== b10-028 · reçete numarası
+Recipe 01 / 16
+
+=== b10-029 · ara başlık
+Warm Vanilla <em>& Coffee</em>
+
+=== b10-030 · reçete zorluk düzeyi · 8 yerde
+Easy
+
+=== b10-031 · reçete etiketi · 3 yerde
+Gourmand
+
+=== b10-032 · reçete etiketi
+Sweet
+
+=== b10-033 · reçete etiketi · 3 yerde
+Jar
+
+=== b10-034 · etiket · 7 yerde
+Container
+
+=== b10-035 · başlık · 2 yerde
+250 cc amber jar · 190 g
+
+=== b10-036 · etiket · 16 yerde
+Wax
+
+=== b10-037 · başlık · 2 yerde
+Golden Soya Wax 175.9 g
+
+=== b10-038 · etiket · 7 yerde
+Fragrance oil · 8%
+
+=== b10-039 · başlık
+Vanilla 9.9 g · Coffee 4.2 g
+
+=== b10-040 · etiket · 16 yerde
+Wick · Dye
+
+=== b10-041 · başlık
+12 cm pre-tabbed · no dye
+
+=== b10-042 · madde
+Follow the standard jar steps. Scent blend: 70% Vanilla, 30% Coffee.
+
+=== b10-043 · madde
+Skip the dye: the amber glass gives soy's off-white a warm tone.
+
+=== b10-044 · madde
+Let the first burn run for about 3 hours (7 cm diameter).
+
+=== b10-045 · reçete püf noktası
+<b>The secret:</b> Vanilla darkens a candle's color over time. Amber glass and an undyed cream base make that change look natural; in a white candle, it looks like yellowing.
+
+=== b10-046 · reçete numarası
+Recipe 02 / 16
+
+=== b10-047 · ara başlık
+Rose <em>Garden</em>
+
+=== b10-048 · reçete etiketi
+Floral
+
+=== b10-049 · reçete etiketi
+Elegant
+
+=== b10-050 · reçete etiketi · 4 yerde
+Glass
+
+=== b10-051 · başlık · 3 yerde
+Clear Candle Glass · 150 g
+
+=== b10-052 · başlık
+Golden Soya Wax 140.2 g
+
+=== b10-053 · etiket · 6 yerde
+Fragrance oil · 7%
+
+=== b10-054 · başlık
+Rose 6.9 g · Jasmine 2.9 g
+
+=== b10-055 · başlık
+8 cm pre-tabbed · pink, a few granules
+
+=== b10-056 · madde
+Start with a few pink granules; you're aiming for a pastel shade.
+
+=== b10-057 · madde
+Scent blend: 70% Rose, 30% Jasmine. Pour with the standard jar steps.
+
+=== b10-058 · reçete püf noktası
+<b>The secret:</b> Delicate floral scents are loveliest when they're light; 7% is enough. For engagement gifts, finish with a ribbon and a name card.
+
+=== b10-059 · reçete numarası
+Recipe 03 / 16
+
+=== b10-060 · ara başlık
+Coffee <em>Shop</em>
+
+=== b10-061 · reçete etiketi · 3 yerde
+Warm
+
+=== b10-062 · başlık
+Frosted Amber Candle Glass · 150 g
+
+=== b10-063 · başlık · 3 yerde
+Golden Soya Wax 138.9 g
+
+=== b10-064 · başlık
+Coffee 8.9 g · Vanilla 2.2 g
+
+=== b10-065 · başlık
+8 cm pre-tabbed · brown, a pinch
+
+=== b10-066 · madde
+A little brown dye gives a deep shade; start with a few granules.
+
+=== b10-067 · madde
+Scent blend: 80% Coffee, 20% Vanilla.
+
+=== b10-068 · reçete püf noktası
+<b>The secret:</b> The Teachers' Day favorite. Write on the card: "Your dedication lights our way. We're so lucky to have you."
+
+=== b10-069 · reçete numarası
+Recipe 04 / 16
+
+=== b10-070 · ara başlık
+Lavender <em>Calm</em>
+
+=== b10-071 · reçete etiketi
+Relaxing
+
+=== b10-072 · reçete etiketi
+Batch of 4
+
+=== b10-073 · başlık
+4 × 100 cc amber jars · 4 × 75 g
+
+=== b10-074 · başlık
+Golden Soya Wax 280.4 g
+
+=== b10-075 · başlık
+Lavender 11.8 g · Bergamot 7.9 g
+
+=== b10-076 · başlık
+4 × 8 cm pre-tabbed · purple, a few granules
+
+=== b10-077 · madde
+Set the four jars side by side and center the wicks.
+
+=== b10-078 · madde
+Melt and color the wax as a single batch. Scent blend: 60% Lavender, 40% Bergamot.
+
+=== b10-079 · madde
+Fill the jars one after another to the same level, and leave space between them as they cool.
+
+=== b10-080 · reçete püf noktası
+<b>The secret:</b> Use very little purple dye; that's the only way to get lavender's light, peaceful shade. A long cure softens the lavender.
+
+=== b10-081 · reçete numarası
+Recipe 05 / 16
+
+=== b10-082 · ara başlık
+Tropical <em>Mango</em>
+
+=== b10-083 · reçete etiketi · 3 yerde
+Fruity
+
+=== b10-084 · reçete etiketi · 2 yerde
+Fresh
+
+=== b10-085 · başlık
+Mango 7.8 g · Green Apple 3.3 g
+
+=== b10-086 · başlık
+8 cm pre-tabbed · yellow + one granule of orange
+
+=== b10-087 · madde
+Add a single orange granule to the yellow for the color of ripe mango.
+
+=== b10-088 · madde
+Scent blend: 70% Mango, 30% Green Apple.
+
+=== b10-089 · reçete püf noktası
+<b>The secret:</b> Fresh scents carry beautifully in large spaces. For summer weddings, finish it with a turquoise ribbon.
+
+=== b10-090 · reçete numarası
+Recipe 06 / 16
+
+=== b10-091 · ara başlık
+Apple <em>Orchard</em>
+
+=== b10-092 · reçete zorluk düzeyi · 6 yerde
+Medium
+
+=== b10-093 · reçete etiketi
+Wooden wick
+
+=== b10-094 · başlık
+Green Apple 11.1 g
+
+=== b10-095 · başlık
+Wooden wick · green, a few granules
+
+=== b10-096 · madde
+Stick the wooden wick, with its tab, in the exact center of the glass.
+
+=== b10-097 · madde
+Pour with the standard jar steps; aim for a light, fresh green.
+
+=== b10-098 · madde
+Trim the wick tip to 3–5 mm before burning.
+
+=== b10-099 · reçete püf noktası
+<b>The secret:</b> A wooden wick adds a gentle crackle and a natural look to the freshness of apple. Let a candle with a wooden wick cure a little longer before you test it; the pool may take 2–3 hours to reach the edge.
+
+=== b10-100 · reçete numarası
+Recipe 07 / 16
+
+=== b10-101 · ara başlık
+Winter's <em>Tale</em>
+
+=== b10-102 · reçete etiketi
+Spicy
+
+=== b10-103 · başlık
+Apple Cinnamon 8.4 g · Ginger 3.5 g · Vanilla 2.1 g
+
+=== b10-104 · başlık
+12 cm pre-tabbed · red + a tiny bit of brown
+
+=== b10-105 · madde
+Add one or two brown granules to the red for a burgundy shade.
+
+=== b10-106 · madde
+Scent blend: 60% Apple Cinnamon, 25% Ginger, 15% Vanilla.
+
+=== b10-107 · madde
+Dark color strains the wick: watch the flame and the pool closely in the burn test.
+
+=== b10-108 · reçete püf noktası
+<b>The secret:</b> The signature scent of the New Year's range. Pour it in the second week of December so the scent has fully settled by New Year's.
+
+=== b10-109 · numara
+Mold
+
+=== b10-110 · ALT BAŞLIK
+<em>Silicone mold</em> recipes
+
+=== b10-111 · fotoğraf açıklaması
+Dark green molded candle with a wavy shape
+
+=== b10-112 · reçete numarası
+Recipe 08 / 16
+
+=== b10-113 · ara başlık
+Green <em>Forest</em>
+
+=== b10-114 · reçete etiketi
+Woody
+
+=== b10-115 · reçete etiketi · 8 yerde
+Mold
+
+=== b10-116 · etiket · 9 yerde
+Mold
+
+=== b10-117 · başlık
+Swirl · 15 × 5.2 cm · ~206 g
+
+=== b10-118 · başlık
+Pillar Soy Wax 192.5 g
+
+=== b10-119 · başlık
+Green Tea 8.1 g · Sandalwood 5.4 g
+
+=== b10-120 · başlık
+Pre-waxed thin wick · green + one granule of brown
+
+=== b10-121 · madde
+Add a single brown granule to the green for a dark forest green.
+
+=== b10-122 · madde
+Scent blend: 60% Green Tea, 40% Sandalwood.
+
+=== b10-123 · madde
+Pour with the standard mold steps; melt 10% extra for the second pour.
+
+=== b10-124 · reçete püf noktası
+<b>The secret:</b> In wavy shapes, bubbles catch in the recesses. Right after pouring, tap the outside of the mold gently on every side.
+
+=== b10-125 · reçete numarası
+Recipe 09 / 16
+
+=== b10-126 · ara başlık
+Strawberry <em>Dream</em>
+
+=== b10-127 · reçete etiketi
+Valentine's Day
+
+=== b10-128 · başlık
+Heart · ~96 g
+
+=== b10-129 · başlık
+Pillar Soy Wax 88.9 g
+
+=== b10-130 · başlık
+Strawberry 5.0 g · Vanilla 2.1 g
+
+=== b10-131 · başlık
+Pre-waxed thin wick · pink + one granule of red
+
+=== b10-132 · madde
+Add one red granule to the pink base for a livelier shade.
+
+=== b10-133 · madde
+Scent blend: 70% Strawberry, 30% Vanilla.
+
+=== b10-134 · madde
+Pack two hearts in one box. For Valentine's Day, pour by January 31.
+
+=== b10-135 · reçete püf noktası
+<b>The secret:</b> Strawberry can be sharp on its own; vanilla rounds it out. The heart's pointed tip snaps while it's warm: wait for the three signs.
+
+=== b10-136 · fotoğraf açıklaması
+Ribbed pillar candle with an ombré fade from light peach to deep red
+
+=== b10-137 · reçete numarası
+Recipe 10 / 16
+
+=== b10-138 · ara başlık
+Sunset <em>Ombré</em>
+
+=== b10-139 · reçete zorluk düzeyi · 2 yerde
+Advanced
+
+=== b10-140 · reçete etiketi
+Layered
+
+=== b10-141 · başlık
+Medium Patterned Pillar · 14 × 6 cm · ~297 g
+
+=== b10-142 · başlık
+Pillar Soy Wax 277.6 g
+
+=== b10-143 · başlık
+Mango 9.7 g · Vanilla 9.7 g
+
+=== b10-144 · başlık
+Pre-waxed thin wick · yellow → orange → red
+
+=== b10-145 · madde
+Melt the wax (+10%) and add the fragrance oil, then divide it among three pots: color one yellow, one orange, and one red.
+
+=== b10-146 · madde
+The color you pour into the mold first ends up at the top of the candle: start with <strong>yellow</strong>.
+
+=== b10-147 · madde
+When the surface is firm enough not to take a fingerprint, pour the orange, then the red (Section 6.1).
+
+=== b10-148 · reçete püf noktası
+<b>The secret:</b> Pour each layer a few degrees cooler than the one before. The fade gets softer, but the colors don't mix.
+
+=== b10-149 · fotoğraf açıklaması
+Tall ribbed pillar candle with orange and brown marble veins on a cream base
+
+=== b10-150 · reçete numarası
+Recipe 11 / 16
+
+=== b10-151 · ara başlık
+Marble <em>Pillar</em>
+
+=== b10-152 · reçete etiketi
+Marbled
+
+=== b10-153 · başlık
+Large Patterned Pillar · 21 × 6 cm · ~457 g
+
+=== b10-154 · başlık
+Pillar Soy Wax 427.1 g
+
+=== b10-155 · başlık
+Vanilla 17.9 g · Coffee 12.0 g
+
+=== b10-156 · başlık
+Pre-waxed thin wick · white base + brown and orange veins
+
+=== b10-157 · madde
+Color most of the wax with a tiny amount of white. In separate cups, color a small part brown and another orange.
+
+=== b10-158 · madde
+Drip the vein colors into the main wax in a few spots, turn it only twice with a skewer, and pour right away (Section 6.3).
+
+=== b10-159 · madde
+A tall mold almost always needs a second pour; set aside the extra 10%.
+
+=== b10-160 · reçete püf noktası
+<b>The secret:</b> Natural veins come from stirring less. If in doubt, stop; overstirred marble turns into a flat pastel.
+
+=== b10-161 · reçete numarası
+Recipe 12 / 16
+
+=== b10-162 · ara başlık
+Thank You, <em>Teacher</em>
+
+=== b10-163 · reçete etiketi
+Set of 12
+
+=== b10-164 · reçete etiketi
+Teachers' Day
+
+=== b10-165 · başlık
+Mini Bubble · 12 × ~47 g
+
+=== b10-166 · başlık
+Pillar Soy Wax 532 g (+10%: melt 585 g)
+
+=== b10-167 · etiket
+Fragrance oil · 6%
+
+=== b10-168 · başlık
+Sandalwood 32 g (35 g with the extra)
+
+=== b10-169 · başlık
+12 × ~7 cm thin wick · cream: one granule of brown
+
+=== b10-170 · madde
+12 × 47 g = 564 g in total; for 6%, 564 ÷ 1.06 = 532 g wax, 32 g fragrance oil.
+
+=== b10-171 · madde
+Pouring 12 candles in a single mold takes a long time; if you can, work in rounds with several Mini Bubble molds.
+
+=== b10-172 · madde
+For Teachers' Day in Türkiye (November 24), pour by November 10 and pack November 20–23, in clear or kraft boxes.
+
+=== b10-173 · reçete püf noktası
+<b>The secret:</b> Let everyone in the class choose a bubble and let the children write the card; leave melting, fragrance oil, and pouring to an adult. A light scent (6%) is ideal for a teacher's desk.
+
+=== b10-174 · reçete numarası
+Recipe 13 / 16
+
+=== b10-175 · ara başlık
+Pine Cone <em>& Acorn</em>
+
+=== b10-176 · reçete etiketi
+Winter
+
+=== b10-177 · reçete etiketi
+Set of two
+
+=== b10-178 · başlık
+Pine Cone M2 · ~106 g · Acorn · ~145 g
+
+=== b10-179 · başlık
+Pillar Soy Wax 99.1 g + 135.5 g
+
+=== b10-180 · başlık
+Apple Cinnamon 6.9 g + 9.5 g
+
+=== b10-181 · başlık
+Thin wick · brown (pine cone), green + brown (acorn)
+
+=== b10-182 · madde
+Prepare two separate pots: brown for the pine cone, and a light, greenish brown (or undyed cream) for the acorn.
+
+=== b10-183 · madde
+To bring out the fine details between the scales, tap the mold on every side after pouring.
+
+=== b10-184 · madde
+Support the scales as you peel off the mold; don't pull by the wick.
+
+=== b10-185 · reçete püf noktası
+<b>The secret:</b> These are the two molds from the Winter Candles Set. According to the product page, 1 kg of wax makes about four candles from each mold; the extra for the second pour may lower that number. A brown pine cone looks lovely next to an undyed cream acorn.
+
+=== b10-186 · reçete numarası
+Recipe 14 / 16
+
+=== b10-187 · ara başlık
+Christmas <em>Tree</em>
+
+=== b10-188 · reçete etiketi
+Holidays
+
+=== b10-189 · reçete etiketi
+Citrus and spice
+
+=== b10-190 · başlık
+Christmas Tree M1 · ~157 g
+
+=== b10-191 · başlık
+Pillar Soy Wax 145 g (+10%: 160 g)
+
+=== b10-192 · başlık
+Mandarin 7 g · Ginger 5 g (with 10% extra: 7.7 + 5.1 g)
+
+=== b10-193 · başlık
+Thin wick · green + one granule of brown
+
+=== b10-194 · madde
+Open the wick hole with a thick needle, without forcing it. Thread the wick, center it with the holder, and tape the outside end.
+
+=== b10-195 · madde
+Use a few green granules and one brown for a dark green; check it on a white plate.
+
+=== b10-196 · madde
+Pour, usually at 55–65 °C (up to 70 °C if the room is cold), and tap the mold. If it sinks, add a thin layer.
+
+=== b10-197 · madde
+Support the branches as you peel the mold outward.
+
+=== b10-198 · reçete püf noktası
+<b>The secret:</b> Make a set of three (about 204 g) with the Small Christmas Tree (~59 g), Pine Cone, and Sleigh. You can also use Apple Cinnamon in place of this blend.
+
+=== b10-199 · reçete numarası
+Recipe 15 / 16
+
+=== b10-200 · ara başlık
+Dinner <em>Tapers</em>
+
+=== b10-201 · reçete etiketi
+Unscented
+
+=== b10-202 · reçete etiketi
+Slit mold
+
+=== b10-203 · reçete etiketi
+Taper
+
+=== b10-204 · başlık
+Taper M1 · 2 × ~63 g
+
+=== b10-205 · başlık
+Pillar Soy Wax 126 g (+10%: 139 g)
+
+=== b10-206 · etiket
+Fragrance oil
+
+=== b10-207 · başlık
+None · unscented for the dinner table
+
+=== b10-208 · başlık
+Thin wick · white or burgundy
+
+=== b10-209 · madde
+Taper Candle Mold M1 comes slit: don't cut it. Before pouring, wrap rubber bands or packing tape tightly around it along the full length of the slit.
+
+=== b10-210 · madde
+Stand the mold upright in a glass; pull the wick taut and center it.
+
+=== b10-211 · madde
+Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold), and tap the mold. When the candle is ready, take off the bands or tape, ease the slit open, and peel off the mold.
+
+=== b10-212 · reçete püf noktası
+<b>The secret:</b> At the dinner table, scent competes with the smell of the food, so we pour our tapers unscented. A white one and a burgundy one together suit any table.
+
+=== b10-213 · reçete numarası
+Recipe 16 / 16
+
+=== b10-214 · ara başlık
+Lavender <em>Wax Melts</em>
+
+=== b10-215 · reçete etiketi
+Wickless
+
+=== b10-216 · reçete etiketi
+Wax warmer
+
+=== b10-217 · başlık
+Cloud · 6 × ~47 g
+
+=== b10-218 · başlık
+Pillar Soy Wax 256.4 g
+
+=== b10-219 · etiket
+Fragrance oil · 10%
+
+=== b10-220 · başlık
+Lavender 15.4 g · Bergamot 10.3 g
+
+=== b10-221 · başlık
+No wick · purple, a few granules (pastel lilac)
+
+=== b10-222 · madde
+6 × 47 g = 282 g in total; for 10%, 282 ÷ 1.10 = 256.4 g wax, 25.6 g fragrance oil.
+
+=== b10-223 · madde
+Heat to 80–85 °C and add the dye. Take it off the heat and stir in the fragrance oil for 1–2 minutes. Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold).
+
+=== b10-224 · madde
+Once they've set, flex the mold from the edge and take them out. Cure in a closed box for at least 24 hours, or 1–2 weeks for the best scent.
+
+=== b10-225 · reçete püf noktası
+<b>The secret:</b> Put the warning label inside the box lid. Never make wax melts look like food.
+
+=== b10-226 · başlık
+APPENDIX · Workshop <em>notebook</em>

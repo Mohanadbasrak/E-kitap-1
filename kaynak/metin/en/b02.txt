@@ -1,0 +1,479 @@
+=== b02-001 · üst çubukta kısa bölüm adı
+Your First Candle
+
+=== b02-002 · üst etiket
+Your First Candle
+
+=== b02-003 · BÖLÜM BAŞLIĞI
+Time to <em>pour</em> your first candle
+
+=== b02-004 · bölüm girişi
+Let's put the theory aside and get to work. This chapter has two projects: a bubble candle in a silicone mold and a scented soy candle in a glass. Finish both, and you'll know the whole basic workflow of candle making.
+
+=== b02-005 · madde
+Melting, heating, and pouring are three separate stages. Soy wax is heated to <strong>80–85 °C</strong>.
+
+=== b02-006 · madde
+Pillar Soy Wax is usually poured at <strong>55–65 °C</strong>; if the room is cold, you can go up to 70 °C.
+
+=== b02-007 · madde
+Jar candles are poured at 55–60 °C. A container's capacity means wax and fragrance oil together.
+
+=== b02-008 · madde
+Wait <strong>at least 24 hours</strong> before burning, and on the first burn let the melt pool reach the edge.
+
+=== b02-009 · ALT BAŞLIK
+First, get <em>ready</em>
+
+=== b02-010 · paragraf
+Kitchens run on a principle called <em>mise en place</em>: everything in its place. It works for candle making too. Weigh all your materials and lay out your tools before you turn on the heat. Once you start pouring, you'll want your hands free, because wax won't wait for you.
+
+=== b02-011 · fotoğraf açıklaması
+Wicks being placed in the center of candle glasses
+
+=== b02-012 · şekil yazısı
+<b>Figure 2.1</b> Getting ready: containers clean and dry, wicks dead center. Your hands should be free once pouring starts.
+
+=== b02-013 · kontrol listesi maddesi
+The work surface is level, sturdy, heat-resistant, and covered with paper or a cloth.
+
+=== b02-014 · kontrol listesi maddesi
+A window is open a crack; children and pets are out of the area.
+
+=== b02-015 · kontrol listesi maddesi
+Wax, fragrance oil, and dye are weighed in grams, each in its own container.
+
+=== b02-016 · kontrol listesi maddesi
+The mold or container is clean and <strong>completely dry</strong>.
+
+=== b02-017 · kontrol listesi maddesi
+The wick is in and centered; the wick holder is in place.
+
+=== b02-018 · kontrol listesi maddesi
+Thermometer, stirring rod, paper towels, and heat-resistant gloves are within reach.
+
+=== b02-019 · kontrol listesi maddesi
+A lid or fire blanket is next to the stove (never water).
+
+=== b02-020 · ALT BAŞLIK
+Melt, heat, <em>then pour</em>
+
+=== b02-021 · paragraf
+Melting is the most critical step in candle making, and the one people rush most often. Here's what to remember: <strong>melting, heating, and pouring are three separate stages.</strong> You don't pour wax the moment it melts. First bring it up to its heating temperature, add the dye and fragrance oil, then wait for it to cool down to its pouring temperature.
+
+=== b02-022 · ekran okuyucu etiketi
+Temperature ladder: 80–85 degrees for heating, dye, and fragrance oil; 55–65 degrees for pouring into a mold; 55–60 degrees for pouring into a jar; 20–24 degrees for the room
+
+=== b02-023 · şema yazısı · Şekil 2.2 · en çok ~42 karakter
+80–85 °C
+
+=== b02-024 · şema yazısı · Şekil 2.2 · en çok ~79 karakter
+Heating · dye first, then fragrance oil off the heat · stir 1–2 min
+
+=== b02-025 · şema yazısı · Şekil 2.2 · en çok ~42 karakter
+55–65 °C
+
+=== b02-026 · şema yazısı · Şekil 2.2 · en çok ~76 karakter
+Pour into a silicone mold (Pillar Soy Wax) · up to 70 °C in a cold room
+
+=== b02-027 · şema yazısı · Şekil 2.2 · en çok ~9 karakter
+55–60 °C
+
+=== b02-028 · şema yazısı · Şekil 2.2 · en çok ~53 karakter
+Pour into a jar or glass (Golden Soya Wax)
+
+=== b02-029 · şema yazısı · Şekil 2.2 · en çok ~9 karakter
+20–24 °C
+
+=== b02-030 · şema yazısı · Şekil 2.2 · en çok ~55 karakter
+Room: no drafts, level surface, slow cooling
+
+=== b02-031 · şekil yazısı
+<b>Figure 2.2</b> The temperature ladder for soy wax. Values for paraffin and gel are in Section 4.4.
+
+=== b02-032 · fotoğraf açıklaması
+The temperature of the wax in a steel pouring pot being checked with a digital thermometer, next to an induction cooktop
+
+=== b02-033 · şekil yazısı
+<b>Figure 2.3</b> Temperature is measured, not guessed: keep the tip of the thermometer in the middle of the wax, clear of the bottom of the pot.
+
+=== b02-034 · ara başlık
+The double boiler, step by step
+
+=== b02-035 · adım/madde başlığı
+Prepare the water
+
+=== b02-036 · paragraf
+Pour a few centimeters of water into a saucepan, but not so much that your pot floats.
+
+=== b02-037 · adım/madde başlığı
+Set the wax in place
+
+=== b02-038 · paragraf
+Put the weighed wax in a heat-resistant steel pot and set the pot in the water.
+
+=== b02-039 · adım/madde başlığı
+Heat over medium
+
+=== b02-040 · paragraf
+If the water boils hard, turn the heat down. If it runs low, add warm water. Stir slowly from time to time.
+
+=== b02-041 · adım/madde başlığı
+Watch the thermometer
+
+=== b02-042 · paragraf
+Keep the tip in the middle of the wax, off the bottom. You're aiming for 80–85 °C. "It looks hot" isn't a measurement.
+
+=== b02-043 · adım/madde başlığı
+Dye first, then fragrance oil
+
+=== b02-044 · paragraf
+At the target temperature, add the dye granules and melt them completely. Take the pot off the heat, <strong>dry the bottom</strong> (dripping water spots the candle), add the fragrance oil, and stir slowly for 1–2 minutes.
+
+=== b02-045 · adım/madde başlığı
+Wait for the pouring temperature
+
+=== b02-046 · paragraf
+Keep the thermometer in the wax as it cools. When the reading drops into the pouring range, pour.
+
+=== b02-047 · kutu etiketi
+Tip · If you're using a Wax Melting Pot
+
+=== b02-048 · paragraf
+Set your Wax Melting Pot to 80–85 °C for soy and 85–88 °C for paraffin. For the first few weeks, check its display against a thermometer. At the end of the day, empty the leftover wax into molds and wipe the pot out with a paper towel while it's still warm.
+
+=== b02-049 · kutu etiketi
+A common mistake
+
+=== b02-050 · paragraf
+You may hear that "soy wax melts at 42 °C and pours at 47 °C." That's wrong. Pouring wax the moment it melts, at 45–50 °C, is the mistake we see most often. The surface comes out rough, layered, and blotchy, and the fragrance oil can't bind with the wax.
+
+=== b02-051 · ALT BAŞLIK
+Project A: a <em>bubble</em> candle in a silicone mold
+
+=== b02-052 · paragraf
+We'll use the Large Bubble mold for your first molded candle: a much-loved, forgiving shape that's a pleasure to demold. The same steps work for all our silicone molds; only the weights change.
+
+=== b02-053 · reçete numarası
+Project A · What you'll need
+
+=== b02-054 · ara başlık
+Large Bubble <em>candle</em>
+
+=== b02-055 · reçete zorluk düzeyi · 2 yerde
+Beginner
+
+=== b02-056 · reçete etiketi
+Silicone mold
+
+=== b02-057 · reçete etiketi
+About 135 g
+
+=== b02-058 · etiket · 2 yerde
+Wax
+
+=== b02-059 · başlık
+Pillar Soy Wax 138 g
+
+=== b02-060 · etiket · 2 yerde
+Fragrance oil · 8%
+
+=== b02-061 · başlık
+11 g (e.g., Lavender)
+
+=== b02-062 · etiket · 2 yerde
+Dye
+
+=== b02-063 · başlık
+A few granules (~0.1 g)
+
+=== b02-064 · etiket · 2 yerde
+Wick
+
+=== b02-065 · başlık
+Pre-waxed thin wick · ~12 cm
+
+=== b02-066 · küçük not
+The mold holds about 135 g: 135 ÷ 1.08 ≈ 125 g wax + 10 g fragrance oil. We melt 10% extra wax for the second pour: 125 × 1.1 ≈ 138 g wax, with 11 g of fragrance oil to match. You'll need: Large Bubble mold, wooden cord wick holder, thick needle or wick threading needle, a small piece of tape, thermometer, scale.
+
+=== b02-067 · fotoğraf açıklaması
+Hot wax being poured into a silicone mold with its wick centered by a wooden stick
+
+=== b02-068 · şekil yazısı
+<b>Figure 2.4</b> The wick is centered at the mouth and taut; the wax goes down the side of the mold in a thin stream.
+
+=== b02-069 · adım/madde başlığı
+Prepare the mold
+
+=== b02-070 · paragraf
+Wash it in warm, soapy water and dry it completely, inside and out. Set it on a level tray. A candle is poured <strong>upside down</strong> in the mold: the mouth of the mold becomes the candle's base, and the wick hole at the bottom becomes its top.
+
+=== b02-071 · adım/madde başlığı
+Thread the wick
+
+=== b02-072 · paragraf
+If the wick hole is closed, open it slowly with a thick needle. Cut the wick a few centimeters longer than the mold is tall and use the needle to thread it in through the hole at the bottom. Secure the outside end with a small piece of tape, which also stops leaks.
+
+=== b02-073 · adım/madde başlığı
+Center the wick and pull it taut
+
+=== b02-074 · paragraf
+At the mouth of the mold, pass the wick through the wooden cord wick holder and rest the holder across the opening. The wick should be taut and dead center. A loose wick curls and the candle burns crooked; pull too hard, and the mold loses its shape.
+
+=== b02-075 · adım/madde başlığı · 2 yerde
+Melt the wax
+
+=== b02-076 · paragraf
+Heat 138 g of Pillar Soy Wax to 80–85 °C in a double boiler. Melt in a few dye granules and check the shade on a white plate.
+
+=== b02-077 · adım/madde başlığı
+Add the fragrance oil
+
+=== b02-078 · paragraf
+Take the pot off the heat, add 11 g of fragrance oil, and stir for 1–2 minutes, scraping the bottom and keeping the foam down.
+
+=== b02-079 · adım/madde başlığı · 2 yerde
+Pour
+
+=== b02-080 · paragraf
+Pillar Soy Wax is usually <strong>poured at 55–65 °C; if the room is cold, you can go up to 70 °C.</strong> Pour slowly, in a thin stream down the side of the mold. Tap the outside of the mold gently to bring out air bubbles. Keep about 10% of the wax back in the pot.
+
+=== b02-081 · adım/madde başlığı
+Do the second pour
+
+=== b02-082 · paragraf
+If a sinkhole forms around the wick as the candle cools, heat the wax you kept back to about 3 °C hotter than the first pour and fill the sinkhole <strong>only up to the level of the first pour</strong>.
+
+=== b02-083 · adım/madde başlığı · 2 yerde
+Let it cool
+
+=== b02-084 · paragraf
+Leave the candle to cool at room temperature, on a level surface, away from drafts. Don't put it in the refrigerator or freezer; it will crack.
+
+=== b02-085 · adım/madde başlığı
+Demold
+
+=== b02-086 · paragraf
+With Pillar Soy Wax, the candle is <strong>usually ready in 3–5 hours</strong> (depending on the mold's size), once the outside of the mold no longer feels warm and the base is hard. Remove the tape and the holder, stretch the mouth of the mold, and peel the mold off the candle (Section 3.7).
+
+=== b02-087 · adım/madde başlığı
+Trim the wick and wait
+
+=== b02-088 · paragraf
+Trim the wick to 0.5 cm at the top and flush with the base. Let the candle rest for <strong>at least 24 hours</strong> before burning it.
+
+=== b02-089 · ALT BAŞLIK
+Project B: a scented candle in a <em>glass</em>
+
+=== b02-090 · paragraf
+Our second project is a classic container candle: a scented soy candle in a 150 g glass. Here the container holds the wax, so we use Golden Soya Wax, which is soft and clings to the glass.
+
+=== b02-091 · reçete numarası
+Project B · What you'll need
+
+=== b02-092 · ara başlık
+Coffee-scented candle <em>in a glass</em>
+
+=== b02-093 · reçete etiketi
+Container candle
+
+=== b02-094 · reçete etiketi
+150 g
+
+=== b02-095 · başlık
+Golden Soya Wax 139 g
+
+=== b02-096 · başlık
+Coffee 11 g
+
+=== b02-097 · başlık
+~0.1 g brown (optional)
+
+=== b02-098 · başlık
+8 cm pre-tabbed cotton
+
+=== b02-099 · küçük not
+The glass holds 150 g in total: 150 ÷ 1.08 ≈ 139 g wax + 11 g fragrance oil. You can melt a few extra grams to allow for what stays in the pot. You'll need: Clear or Frosted Candle Glass (150 g), wick stickers, wooden cord wick holder.
+
+=== b02-100 · fotoğraf açıklaması
+Cream-colored soy wax being poured from a steel pot into a candle glass, the wick centered with a wooden holder
+
+=== b02-101 · şekil yazısı
+<b>Figure 2.5</b> Pouring a container candle: the wick is centered, and the wax runs slowly down the side.
+
+=== b02-102 · adım/madde başlığı
+Prepare the glass and wick
+
+=== b02-103 · paragraf
+Wipe the glass and dry it. Cut a piece of wick sticker the size of the wick tab, stick it to the bottom of the tab, and press the tab down in the exact center of the glass.
+
+=== b02-104 · paragraf
+Heat 139 g of Golden Soya Wax to 80–85 °C, stirring now and then. Any hotter, and the wax can yellow.
+
+=== b02-105 · adım/madde başlığı
+Add the dye (optional)
+
+=== b02-106 · paragraf
+Add about 0.1 g of brown dye granules and stir until not a single granule is left.
+
+=== b02-107 · adım/madde başlığı
+Add the fragrance oil
+
+=== b02-108 · paragraf
+Take the pot off the heat and add 11 g of Coffee fragrance oil. Weigh it in a separate cup, with the scale zeroed for the cup. Stir slowly for a full 2 minutes without making foam.
+
+=== b02-109 · paragraf
+When the wax is down to 55–60 °C, give it a quick stir and pour it slowly down the side of the glass. Thread the wick through the wooden holder and rest the holder on the rim.
+
+=== b02-110 · paragraf
+Leave it to cool on a level surface in a draft-free room at 20–24 °C. For the first 24 hours, don't move the candle or cover it.
+
+=== b02-111 · adım/madde başlığı
+Finish
+
+=== b02-112 · paragraf
+Once the candle has set, trim the wick to 0.5 cm. If the surface is rough, warm it with a hair dryer for a few seconds to smooth it out. After that first day, put the lid on and let the candle cure somewhere cool and dark.
+
+=== b02-113 · ekran okuyucu etiketi
+Capacity bar: 139 g of wax and 11 g of fragrance oil in a 150 g glass
+
+=== b02-114 · şema yazısı · Şekil 2.6 · en çok ~85 karakter
+150 g candle glass · 8% fragrance oil
+
+=== b02-115 · şema yazısı · Şekil 2.6 · en çok ~69 karakter
+139 g wax
+
+=== b02-116 · şema yazısı · Şekil 2.6 · en çok ~5 karakter
+11 g
+
+=== b02-117 · şema yazısı · Şekil 2.6 · en çok ~27 karakter
+fragrance oil
+
+=== b02-118 · şema yazısı · Şekil 2.6 · en çok ~83 karakter
+150 ÷ 1.08 = 139 g wax
+
+=== b02-119 · şema yazısı · Şekil 2.6 · en çok ~104 karakter
+150 − 139 = 11 g fragrance oil
+
+=== b02-120 · şekil yazısı
+<b>Figure 2.6</b> A container's capacity is wax and fragrance oil together. If you add the fragrance oil on top of a full measure of wax, the container overflows.
+
+=== b02-121 · kutu etiketi
+Tip · Why total ÷ 1.08?
+
+=== b02-122 · paragraf
+Because the container's capacity (150 g) is <strong>wax + fragrance oil</strong> together. With 8% fragrance oil, divide the total by 1.08 and you have the wax. Add the fragrance oil on top of a full measure of wax, and the container overflows. The full formula is in Section 4.1.
+
+=== b02-123 · ALT BAŞLIK
+Curing: <em>patience</em> pays off
+
+=== b02-124 · paragraf
+Your candle is poured and set, but don't light it yet. Wax needs time to fully lock in the fragrance oil and finish forming its crystal structure. This waiting period is called <strong>curing</strong>, and it directly affects how strong your candle will smell.
+
+=== b02-125 · sayı kartı: etiket
+Minimum
+
+=== b02-126 · sayı kartı: değer
+24 <small>hours</small>
+
+=== b02-127 · sayı kartı: açıklama
+For every candle, before burning.
+
+=== b02-128 · sayı kartı: etiket
+Strongest scent in soy
+
+=== b02-129 · sayı kartı: değer
+1–2 <small>weeks</small>
+
+=== b02-130 · sayı kartı: açıklama
+Ideal for candles you'll sell or give as gifts.
+
+=== b02-131 · sayı kartı: etiket
+Paraffin
+
+=== b02-132 · sayı kartı: değer
+3–5 <small>days</small>
+
+=== b02-133 · sayı kartı: açıklama
+In paraffin, the scent settles sooner.
+
+=== b02-134 · fotoğraf açıklaması
+Glass jar candles curing on a linen cloth
+
+=== b02-135 · şekil yazısı
+<b>Figure 2.7</b> Curing: candles wait with their lids on, somewhere cool and out of the sun.
+
+=== b02-136 · paragraf
+While your candles cure, keep their lids on and store them at 18–25 °C, somewhere cool and out of the sun. If you're pouring more than one, leave space between them so they cool evenly.
+
+=== b02-137 · ALT BAŞLIK
+Your first burn: <em>what to look for</em>
+
+=== b02-138 · paragraf
+A candle's life is shaped by its first burn. If the melt pool doesn't get all the way to the edge that first time, the candle "remembers" the boundary and tunnels down the middle on every burn after it.
+
+=== b02-139 · fotoğraf açıklaması
+Cream-colored soy candle burning in a glass with an even melt pool that reaches the edge
+
+=== b02-140 · şekil yazısı
+<b>Figure 2.8</b> A good first burn: the flame is calm, and the melt pool has reached the edge of the container.
+
+=== b02-141 · kutu etiketi
+The first burn rule
+
+=== b02-142 · paragraf
+Keep the candle burning until the melt pool reaches the edge. A handy measure: <strong>about 1 hour for every 2.5 cm of the candle's diameter.</strong> For a 150 g glass (6.4 cm), that's about 2.5 hours. Even so, don't go over 4 hours at a time. If you don't have 2–4 hours to spare, save the first burn for another day.
+
+=== b02-143 · ara başlık
+Is your first candle flawed? That's normal
+
+=== b02-144 · paragraf
+With a first candle, the surface may be rough, the middle may have sunk a little, or there may be white patches at the edges. Each has a cause and a fix:
+
+=== b02-145 · sütun başlığı
+What you see
+
+=== b02-146 · sütun başlığı
+Most likely
+
+=== b02-147 · sütun başlığı
+Details
+
+=== b02-148 · hücre · sütun: Gördüğünüz
+White, crystal-like look on the surface
+
+=== b02-149 · hücre · sütun: Büyük ihtimalle
+Frosting: natural in soy wax; doesn't affect the burn
+
+=== b02-150 · hücre · sütun: Gördüğünüz
+Sinkhole around the wick
+
+=== b02-151 · hücre · sütun: Büyük ihtimalle
+Shrinkage as it cools → second pour
+
+=== b02-152 · hücre · sütun: Ayrıntı
+3.6 · 7.2
+
+=== b02-153 · hücre · sütun: Gördüğünüz
+Wet-looking spots on the glass
+
+=== b02-154 · hücre · sütun: Büyük ihtimalle
+Wax has pulled away from the glass; cosmetic
+
+=== b02-155 · hücre · sütun: Gördüğünüz
+Hard to get out of the mold
+
+=== b02-156 · hücre · sütun: Büyük ihtimalle
+Demolded too early, or the wrong wax
+
+=== b02-157 · hücre · sütun: Ayrıntı
+3.7 · 7.3
+
+=== b02-158 · hücre · sütun: Gördüğünüz
+Weak scent
+
+=== b02-159 · hücre · sütun: Büyük ihtimalle
+Short cure, or fragrance oil added to wax that was too cool
+
+=== b02-160 · tablo yazısı
+<b>Table 2.1</b> What often happens with a first candle, and the sections of this book that show you how to fix it.

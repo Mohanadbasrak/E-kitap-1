@@ -1,0 +1,32 @@
+=== arayuz-001 · ekran okuyucu etiketi · 3 yerde
+Cage Art Studio
+
+=== arayuz-002 · ekran okuyucu etiketi · 2 yerde
+إغلاق
+
+=== arayuz-003 · kutu etiketi · 3 yerde
+نصيحة
+
+=== arayuz-004 · kutu etiketi · 6 yerde
+تنبيه
+
+=== arayuz-005 · kutu etiketi · 2 yerde
+ملاحظة من Cage Art Studio
+
+=== arayuz-006 · kutu etiketi · 12 yerde
+باختصار
+
+=== arayuz-007 · ekran okuyucu etiketi · 24 yerde
+في هذا الفصل
+
+=== arayuz-008 · etiket · 11 yerde
+الفصل التالي
+
+=== arayuz-009 · kutu etiketi · 2 yerde
+قاعدة ذهبية
+
+=== arayuz-010 · kaydırma ipucu · 7 yerde
+مرّر الجدول جانبًا ←
+
+=== arayuz-011 · kutu etiketi · 4 yerde
+حاسبة
