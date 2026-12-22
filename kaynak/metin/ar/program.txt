@@ -1,0 +1,65 @@
+=== program-baslik · tarayıcı sekmesindeki başlık
+صناعة الشموع — من الصفر إلى الفن · Cage Art Studio
+
+=== program-aciklama · arama motorlarında görünen açıklama · en çok ~170 karakter
+دليل Cage Art Studio لصناعة الشموع وبيعها من الصفر: الشمع والفتيل والزيت العطري وقوالب السيليكون، وجداول المقادير وحل المشكلات والوصفات وأول عملية بيع. الإصدار 2.0.0.
+
+=== program-paylasim · bağlantı paylaşıldığında görünen açıklama
+دليل صناعة الشموع وبيعها من الصفر — من المواد إلى القالب، ومن المقادير إلى أول عملية بيع، في كتاب واحد.
+
+=== program-kosu · baskıda ve PDF'te her sayfanın üstünde yazan kitap adı
+صناعة الشموع — من الصفر إلى الفن
+
+=== program-sema · telefonda geniş şemaların altındaki ipucu
+مرّر الشكل جانبًا ←
+
+=== program-son · üst çubuk başlığı (kitabın son sayfasında)
+<b>النهاية</b> · الخاتمة
+
+=== program-kaldiginiz · kitaba geri dönen okura bildirim; {bolum} yerine alt başlık gelir
+توقفت عند: {bolum}
+
+=== program-sifirla · kontrol listelerinin altındaki düğme
+إعادة ضبط القائمة
+
+=== program-adet · hesaplayıcı sonucu, mum sayısı; çoğul biçimler | ile ayrılır
+one: شمعة واحدة | two: شمعتان | few: {n} شموع | many: {n} شمعة | other: {n} شمعة
+
+=== program-cok-az · hesaplayıcı sonucu, jel mumda boya miktarı
+قليل جدًا
+
+=== program-gram · hesaplayıcı sonucu
+{n} غ
+
+=== program-lira · hesaplayıcı sonucu
+{n} TL
+
+=== program-dok-kalip · hesaplayıcı sonucu, döküm sıcaklığı
+55–65 °م
+
+=== program-dok-kap · hesaplayıcı sonucu, döküm sıcaklığı
+55–60 °م
+
+=== program-dok-parafin · hesaplayıcı sonucu, döküm sıcaklığı
+~70 °م
+
+=== program-dok-jel · hesaplayıcı sonucu, döküm sıcaklığı
+85–95 °م
+
+=== program-not-kalip · hesaplayıcı notu: silikon kalıp mumu
+يُصب Pillar Soy Wax عادةً عند 55–65 °م؛ وإذا كانت الغرفة باردة فحتى 70 °م. ويكفي شمعة القالب 6–8% من الزيت العطري. ويستغرق الإخراج من القالب عادةً 3–5 ساعات (بحسب حجم القالب)؛ وقبل الإشعال انتظر 24 ساعة على الأقل.
+
+=== program-not-kap · hesaplayıcı notu: kap içi mum
+يُسخَّن Golden Soya Wax إلى 80–85 °م، ويُصب في البرطمان عند 55–60 °م. وأقصى نسبة زيت عطري فيه 8% في المتوسط. انتظر 24 ساعة على الأقل قبل الإشعال؛ ولأقوى رائحة من أسبوع إلى أسبوعين.
+
+=== program-not-parafin · hesaplayıcı notu: parafin; {par} ve {st} yerine hesaplanan gram gelir
+بارافين {par} غ + حمض الستياريك {st} غ (10% من البارافين). سخّن إلى 85–88 °م ولا تتجاوز 93 °م. تُصب حبيبات البارافين عند ~70 °م، والشموع العمودية عند 77–82 °م. والزيت العطري في العمودية 4–6%.
+
+=== program-not-melt · hesaplayıcı notu: wax melt
+لشمع الإذابة المعطر استخدم Pillar Soy Wax مع 9–10% من الزيت العطري. اتركه يرتاح 24 ساعة على الأقل قبل الاستخدام، ولأقوى رائحة من أسبوع إلى أسبوعين.
+
+=== program-not-jel · hesaplayıcı notu: jel mum
+يذوب شمع الجل عند 90–95 °م. استخدم فقط زيتًا عطريًا ملائمًا للجل نقطة وميضه 77 °م على الأقل (3–5%)، وزجاجًا سميكًا مقاومًا للحرارة. والصبغة قليلة جدًا، ويُفضَّل أن تكون سائلة.
+
+=== program-dil · dil düğmesinin ekran okuyucu etiketi
+اختر اللغة
