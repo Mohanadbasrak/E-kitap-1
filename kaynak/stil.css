@@ -465,14 +465,38 @@ details.prob.hide{display:none}
   .ch-title{font-size:28pt}
   .ch-lead{font-size:11pt;margin-bottom:5mm}
   .chapter > .wrap > section{padding:6mm 0 0}
-  .chapter > .wrap > section + section{margin-top:5mm}
-  h3.sec-h{font-size:17pt;break-after:avoid;margin-bottom:4mm}
+  .chapter > .wrap > section + section{margin-top:5mm;padding-top:0;border-top:0}
+  .chapter > .wrap > section + section > h3.sec-h{padding-top:6mm;border-top:1px solid var(--line)}   /* çizgi ve numara başlıktan ayrılmaz */
+  h3.sec-h{font-size:17pt;break-after:avoid;break-inside:avoid;margin-bottom:4mm}
   h3.sec-h .num{min-width:34px;height:34px;font-size:10pt;border-radius:10px}
   h4{break-after:avoid;font-size:11pt;margin:9pt 0 4pt}
-  p,li{orphans:3;widows:3}
+  p,li{break-inside:avoid}                                  /* sayfa başında tek satır kalmaz */
+  p:has(+ :is(ul,ol,.form)),#b07 p:has(+ .tbl){break-after:avoid}   /* listeyi, formu ya da teşhis tablosunu tanıtan cümle ondan ayrılmaz */
+  .chapter section > p:last-child{break-before:avoid}       /* kısmın son cümlesi yeni sayfaya tek başına düşmez */
   .box,.formula,.calc,.card,.stat,details.prob,.recipe,figure,.form,ol.steps > li,.ks,.checklist li,tr{break-inside:avoid}
   .tbl,.checklist,.cards,.stats{break-inside:auto}
+  .tbl:has(tbody > tr:last-child:nth-child(-n+6)){break-inside:avoid}                       /* kısa tablo bölünmez */
+  tbody > tr:is(:first-child,:nth-child(2),:nth-last-child(2),:nth-last-child(3)){break-after:avoid}   /* uzun tablo en az üç satırla bölünür */
+  :is(.checklist,ul.ticks,ul.dots) > li:first-child{break-after:avoid}
+  :is(.checklist,ul.ticks,ul.dots,ol.steps) > li:last-child,.checklist > li:has(+ li > .reset){break-before:avoid}
   .tbl .scroll{overflow:visible}
+  /* çerçeve kapsayıcıda değil satırlardadır; sayfa sonunda boş çerçeve uzamaz */
+  .tbl > .scroll:not([style]){border:0;border-radius:0}
+  .tbl > .scroll:not([style]) > table{border-collapse:separate;border-spacing:0}
+  .tbl > .scroll:not([style]) > table :is(th,td):first-child{border-inline-start:1px solid #E7E3DC}
+  .tbl > .scroll:not([style]) > table :is(th,td):last-child{border-inline-end:1px solid #E7E3DC}
+  .tbl > .scroll:not([style]) > table > thead th{border-top:1px solid #E7E3DC;border-radius:.1px}
+  .tbl > .scroll:not([style]) > table > tbody > tr:last-child td{border-bottom:1px solid #E7E3DC;border-radius:.1px}
+  .tbl > .scroll:not([style]) > table > thead th:first-child{border-start-start-radius:14px}
+  .tbl > .scroll:not([style]) > table > thead th:last-child{border-start-end-radius:14px}
+  .tbl > .scroll:not([style]) > table > tbody > tr:last-child td:first-child{border-end-start-radius:14px}
+  .tbl > .scroll:not([style]) > table > tbody > tr:last-child td:last-child{border-end-end-radius:14px}
+  .checklist{border:0;border-radius:0;overflow:visible}
+  .checklist > li{border:1px solid var(--line)!important}
+  .checklist > li + li{margin-top:-1px}
+  .checklist > li:first-child{border-radius:18px 18px 0 0}
+  .checklist > li:has(> .reset){display:none}
+  .checklist > li:is(:last-child,:has(+ li > .reset)){border-radius:0 0 18px 18px}
   thead{display:table-header-group}
   .tbl .cap{break-before:avoid}
   h3.sec-h + p,h4 + p{break-before:avoid}
@@ -485,6 +509,7 @@ details.prob.hide{display:none}
   figure.portrait figcaption{max-width:62mm;margin-left:auto;margin-right:auto}
   .chapter:is(.tight,.tighter) figure.portrait img{max-height:70mm}
   .chapter.tighter figure.portrait img{max-height:60mm}
+  #b10 figure.portrait img{max-height:58mm}
   #onsoz p,#onsoz li{line-height:1.5}
   #onsoz .lead{margin-bottom:3mm}
   #onsoz .box{margin:3mm 0}
@@ -493,7 +518,9 @@ details.prob.hide{display:none}
   #onsoz h4{margin:4mm 0 2mm}
   #onsoz ul.ticks li{padding-bottom:4pt}
   .cards{gap:6pt}
-  .cards.c2,.cards.c3{grid-template-columns:1fr 1fr}
+  .cards.c2{grid-template-columns:1fr 1fr}
+  .cards.c3{grid-template-columns:repeat(3,1fr)}
+  .cards.c3 > .card{padding:10pt}
   .stats{grid-template-columns:repeat(3,1fr);gap:6pt}
   .stat{padding:10pt}
   .stat .v{font-size:17pt}
@@ -502,11 +529,11 @@ details.prob.hide{display:none}
   details.prob .pm{display:none}
   .pbody{padding:0 12pt 10pt}
   .pbx{padding:6pt 9pt;margin-top:5pt}
-  .recipe{display:grid;grid-template-columns:.85fr 1.15fr;margin:4mm 0;border-radius:12pt}
+  .recipe{display:grid;grid-template-columns:.74fr 1.26fr;margin:4mm 0;border-radius:12pt}
   .recipe .rh{grid-column:1;grid-row:1;margin:6pt 0 0;margin-inline-start:6pt;padding:0;border-radius:9pt;overflow:hidden}
-  .recipe .rh img{height:36mm;aspect-ratio:auto}
-  .recipe .rh .art{height:36mm;min-height:0}
-  .recipe .rh .art svg{height:28mm}
+  .recipe .rh img{height:44mm;min-height:0;aspect-ratio:auto}
+  .recipe .rh .art{height:44mm;min-height:0}
+  .recipe .rh .art svg{height:34mm}
   .recipe .rt{grid-column:2;grid-row:1;align-self:center;padding:2mm 5mm}
   .recipe .rt:first-child{grid-column:1/-1;padding-top:4mm}
   .recipe .rno{font-size:6.8pt}
@@ -521,8 +548,14 @@ details.prob.hide{display:none}
   .recipe .rb ol li{font-size:8.4pt;line-height:1.45;margin-bottom:2pt}
   .recipe .secret{font-size:8.2pt;line-height:1.45;padding:5pt 8pt;margin-top:5pt}
   .calc{border-width:1pt}
-  .chapter:is(.tight,.tighter) > .wrap > section{padding-top:4mm}
+  /* simgeler baskıda maske yerine kendi renginde çizilir; her PDF okuyucuda temiz görünür */
+  :root{--i-check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E34E05' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M8 12.5l2.7 2.7L16 9.8'/%3E%3C/svg%3E");--i-xc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F1A16' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M9 9l6 6M15 9l-6 6'/%3E%3C/svg%3E");--i-spark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E34E05' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z'/%3E%3C/svg%3E");--i-info:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F1A16' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M12 11v5M12 7.6v.4'/%3E%3C/svg%3E");--i-warn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E34E05' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9L2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 16.5v.3'/%3E%3C/svg%3E");--i-studio:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E34E05' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z'/%3E%3Ccircle cx='7' cy='7' r='1.5'/%3E%3C/svg%3E");--i-star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E34E05' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z'/%3E%3C/svg%3E")}
+  .ks li,ul.ticks li{--ico:var(--i-check)}
+  ul.ticks.xs li{--ico:var(--i-xc)}
+  .ks li::before,ul.ticks li::before,ul.ticks.xs li::before,.box .lbl::before{background:var(--ico) center/contain no-repeat;-webkit-mask:none;mask:none}
+  .chapter:is(.tight,.tighter) > .wrap > section:first-of-type{padding-top:4mm}
   .chapter:is(.tight,.tighter) > .wrap > section + section{margin-top:3mm}
+  .chapter:is(.tight,.tighter) > .wrap > section + section > h3.sec-h{padding-top:4mm}
   .chapter:is(.tight,.tighter) figure img{max-height:66mm}
   .chapter:is(.tight,.tighter) :is(p,li){line-height:1.45}
   .chapter:is(.tight,.tighter) :is(.box,.formula){margin:3.5mm 0}
