@@ -1,0 +1,2 @@
+# Bilinçli tercihler: denetleyicinin uyarısı doğru görüldü, metin böyle kalacak
+on-042 · kılavuz bölüm 5: "Önceki sürüm: 1.0.0" yerine "Original edition: Turkish, November 2026"
