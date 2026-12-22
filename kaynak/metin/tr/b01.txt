@@ -1,0 +1,1001 @@
+=== b01-001 · üst çubukta kısa bölüm adı
+Malzemeler
+
+=== b01-002 · üst etiket
+Malzemeler & Ekipman
+
+=== b01-003 · BÖLÜM BAŞLIĞI
+İyi mum, iyi <em>malzemeyle</em> başlar
+
+=== b01-004 · bölüm girişi
+Bir mumun nasıl yanacağı, daha ateşi görmeden, malzemeleri seçtiğiniz anda büyük ölçüde belli olur. Bu bölüm o seçimleri bilinçli yapmanız için yazıldı.
+
+=== b01-005 · madde
+Kaba yumuşak, kalıba sert wax: kavanozda <strong>Golden Soya Wax</strong>, silikon kalıpta <strong>Pillar Soy Wax</strong>.
+
+=== b01-006 · madde
+Parafin kalıpta %10 stearik asitle kullanılır; soya wax'a stearik eklenmez.
+
+=== b01-007 · madde
+Fitilin gücünü mumun çapı belirler; son kararı yanma testi verir.
+
+=== b01-008 · madde
+Esans wax ağırlığının <strong>%6–10</strong>'u kadardır ve mililitreyle değil gramla tartılır.
+
+=== b01-009 · madde
+10 g granül boya 10–15 kg wax'ı renklendirir.
+
+=== b01-010 · ALT BAŞLIK
+Wax: mumun <em>gövdesi</em>
+
+=== b01-011 · paragraf
+Wax hem mumun gövdesini oluşturur hem de yakıtıdır. Eriyip fitile ulaşır, buharlaşarak yanar ve içinde taşıdığı kokuyu havaya bırakır. Mum yapımında en sık kullanılan wax'lar bitkisel kökenli <strong>soya wax</strong>, petrol kökenli <strong>parafin</strong> ve mineral yağ ile polimerden oluşan <strong>jel mum</strong>dur.
+
+=== b01-012 · fotoğraf açıklaması
+Dört kâsede farklı formlarda mum wax'ları
+
+=== b01-013 · şekil yazısı
+<b>Şekil 1.1</b> Wax pul, yaprak, boncuk ve blok gibi farklı formlarda gelir. Form, eritme kolaylığını; formül ise kullanım alanını belirler.
+
+=== b01-014 · ara başlık
+Soya wax <em>ailesi</em>
+
+=== b01-015 · paragraf
+Soya wax, soya fasulyesinden elde edilen yağın hidrojenize edilmesiyle üretilir. Kremsi, mat bir görünümü vardır; renkleri pastel tonlarda verir. Ancak her soya wax aynı değildir: bazıları kaba yapışacak kadar yumuşak, bazıları kalıptan pürüzsüz çıkacak kadar serttir.
+
+=== b01-016 · fotoğraf açıklaması
+Avuç içinde soya wax pulları
+
+=== b01-017 · şekil yazısı
+<b>Şekil 1.2</b> Soya wax kremsi, mat bir görünüme sahiptir. Yaprak ve boncuk formlar kolay tartılır ve hızlı erir.
+
+=== b01-018 · rozet
+P
+
+=== b01-019 · kart başlığı
+Pillar Soy Wax
+
+=== b01-020 · küçük not
+Silikon Kalıp İçin Soya Wax · boncuk
+
+=== b01-021 · paragraf
+Sert döküm formülü. Kalıptan pürüzsüz çıkar, çatlamaya ve şekil bozulmasına dirençlidir, kokuyu iyi tutar. <strong>Silikon kalıp, sütun mumu ve wax melt</strong> için ilk tercihtir. Katkı gerektirmez.
+
+=== b01-022 · rozet
+G
+
+=== b01-023 · kart başlığı
+Golden Soya Wax
+
+=== b01-024 · küçük not
+Yaprak şeklinde · kirli beyaz, opak
+
+=== b01-025 · paragraf
+Kaba yapışan yumuşak formül. <strong>Bardak, kavanoz ve aromaterapi mumları</strong> için. Erime noktası yaklaşık 51–55 °C; esans doyum oranı ortalama %8. Kalıpta yumuşak kalır, önerilmez.
+
+=== b01-026 · rozet
+D
+
+=== b01-027 · kart başlığı
+Doğal Soya Wax
+
+=== b01-028 · küçük not
+Kalıp (blok) şeklinde
+
+=== b01-029 · paragraf
+%100 hidrojenize soya yağı. Hafif, kendine has bir soya kokusu vardır. <strong>Kap içi mumlar</strong> için. Erime noktası 65–70 °C.
+
+=== b01-030 · rozet
+A
+
+=== b01-031 · kart başlığı
+Amerikan Soya Wax
+
+=== b01-032 · küçük not
+%100 natural · bitki bazlı
+
+=== b01-033 · paragraf
+Kremsi, pürüzsüz yüzey verir ve kokuyu iyi taşır. Hem <strong>kap içi</strong> hem <strong>sütun</strong> mumlarında kullanılabilir. Kapta 55–60 °C dökümle başlayıp deneme dökümüyle doğrulayın.
+
+=== b01-034 · paragraf
+<strong>Kaba yumuşak, kalıba sert wax.</strong> Kavanoz wax'ı (Golden, Doğal) silikon kalıpta yapışır, ezilir ve yüzeyi yağlı kalır. Kalıp wax'ı (Pillar) ise kavanozda camdan ayrılabilir. Wax'ı her zaman projeye göre seçin.
+
+=== b01-035 · ara başlık
+Parafin <em>ve</em> jel
+
+=== b01-036 · kart başlığı
+Boncuk Parafin
+
+=== b01-037 · paragraf
+Tane formunda; kırma, kesme gerektirmez, hızlı ve homojen erir, belirgin koku çıkarmaz. Erime aralığı 54–70 °C. Silikon kalıp ve sütun mumu için; kalıpta <strong>%10 stearik asit</strong> ile kullanılır.
+
+=== b01-038 · kart başlığı
+Yerli Parafin A Kalite
+
+=== b01-039 · paragraf
+Blok formunda; kesilip kırılarak tartılır. Damlama noktası 56–58 °C, donma noktası 55–57 °C. Sert, parlak ve canlı renkli kalıp mumları verir.
+
+=== b01-040 · kart başlığı
+Jel Mum
+
+=== b01-041 · paragraf
+Şeffaf, kokusuz, kullanıma hazır. 90–95 °C'de erir, 50–60 °C'de jelleşir. Yalnızca <strong>kalın, ısıya dayanıklı cam</strong> içinde kullanılır; kalıpta şekil tutmaz.
+
+=== b01-042 · sütun başlığı · 2 yerde
+Wax
+
+=== b01-043 · sütun başlığı
+Form
+
+=== b01-044 · sütun başlığı
+Kullanım
+
+=== b01-045 · sütun başlığı
+Erime
+
+=== b01-046 · sütun başlığı
+Döküm
+
+=== b01-047 · sütun başlığı
+Dinlendirme
+
+=== b01-048 · hücre · sütun: Wax · 3 yerde
+Pillar Soy Wax
+
+=== b01-049 · hücre · sütun: Form
+Boncuk
+
+=== b01-050 · hücre · sütun: Kullanım
+Silikon kalıp, sütun, wax melt
+
+=== b01-051 · hücre · sütun: Döküm
+55–65 °C (soğuk odada 70 °C'ye kadar)
+
+=== b01-052 · hücre · sütun: Dinlendirme
+En az 24 saat
+
+=== b01-053 · hücre · sütun: Wax
+Golden Soya Wax
+
+=== b01-054 · hücre · sütun: Form
+Yaprak
+
+=== b01-055 · hücre · sütun: Kullanım
+Kavanoz, bardak, aromaterapi
+
+=== b01-056 · hücre · sütun: Erime
+~51–55 °C
+
+=== b01-057 · hücre · sütun: Döküm
+55–60 °C
+
+=== b01-058 · hücre · sütun: Dinlendirme · 3 yerde
+24 saat · koku için 1–2 hafta
+
+=== b01-059 · hücre · sütun: Wax
+Doğal Soya Wax
+
+=== b01-060 · hücre · sütun: Form
+Blok
+
+=== b01-061 · hücre · sütun: Kullanım
+Kap içi
+
+=== b01-062 · hücre · sütun: Erime
+65–70 °C
+
+=== b01-063 · hücre · sütun: Döküm
+Ürün talimatı + deneme
+
+=== b01-064 · hücre · sütun: Wax · 2 yerde
+Amerikan Soya Wax
+
+=== b01-065 · hücre · sütun: Kullanım
+Kap içi ve sütun
+
+=== b01-066 · hücre · sütun: Döküm
+Kapta 55–60 °C'den başlayın
+
+=== b01-067 · hücre · sütun: Wax
+Boncuk Parafin
+
+=== b01-068 · hücre · sütun: Form
+Tane
+
+=== b01-069 · hücre · sütun: Kullanım
+Kalıp, sütun
+
+=== b01-070 · hücre · sütun: Erime
+54–70 °C
+
+=== b01-071 · hücre · sütun: Döküm
+~70 °C · sütunda 77–82 °C
+
+=== b01-072 · hücre · sütun: Dinlendirme
+3–5 gün ideal
+
+=== b01-073 · hücre · sütun: Wax · 2 yerde
+Jel Mum
+
+=== b01-074 · hücre · sütun: Form
+Hazır jel
+
+=== b01-075 · hücre · sütun: Kullanım
+Kalın cam
+
+=== b01-076 · hücre · sütun: Erime
+90–95 °C
+
+=== b01-077 · hücre · sütun: Döküm
+85–95 °C
+
+=== b01-078 · hücre · sütun: Dinlendirme
+Tamamen soğuyunca · en az 24 saat
+
+=== b01-079 · tablo yazısı
+<b>Tablo 1.1</b> Cage Art Studio wax'larının özeti. Isıtma sıcaklıkları Bölüm 4.4'teki sıcaklık cetvelindedir.
+
+=== b01-080 · ekran okuyucu etiketi
+Wax formları: Pillar Soy Wax boncuk, Golden Soya Wax yaprak, Doğal Soya Wax blok, boncuk parafin ve jel mum
+
+=== b01-081 · şema yazısı · Şekil 1.3 · en çok ~18 karakter
+Pillar Soy Wax
+
+=== b01-082 · şema yazısı · Şekil 1.3 · en çok ~17 karakter
+Silikon kalıp
+
+=== b01-083 · şema yazısı · Şekil 1.3 · en çok ~17 karakter
+Golden Soya Wax
+
+=== b01-084 · şema yazısı · Şekil 1.3 · en çok ~7 karakter
+Kavanoz
+
+=== b01-085 · şema yazısı · Şekil 1.3 · en çok ~16 karakter
+Doğal Soya Wax
+
+=== b01-086 · şema yazısı · Şekil 1.3 · en çok ~8 karakter
+Kap içi
+
+=== b01-087 · şema yazısı · Şekil 1.3 · en çok ~19 karakter
+Boncuk Parafin
+
+=== b01-088 · şema yazısı · Şekil 1.3 · en çok ~16 karakter
+Kalıp · sütun
+
+=== b01-089 · şema yazısı · Şekil 1.3 · en çok ~18 karakter
+Jel Mum
+
+=== b01-090 · şema yazısı · Şekil 1.3 · en çok ~9 karakter
+Kalın cam
+
+=== b01-091 · şekil yazısı
+<b>Şekil 1.3</b> Wax formları ve kullanım alanları. Boncuk ve yaprak formlar kolay tartılır ve hızlı erir; blok formlar kırılarak ya da kesilerek tartılır.
+
+=== b01-092 · kutu etiketi
+Bilgi · Diğer wax'lar
+
+=== b01-093 · paragraf
+<strong>Balmumu</strong> arıların peteğinden elde edilir, doğal sarımsı rengi ve hafif bal kokusu vardır; esansı daha az tutar. <strong>Hindistan cevizi</strong> ve <strong>palm</strong> wax'ları çoğunlukla karışım hâlinde kullanılır. Evde iki farklı wax paketini karıştırmak ise üretici formülü değildir: esans kapasitesi, döküm sıcaklığı ve fitil yeniden test edilmelidir. Bu kitaptaki tüm ölçüler, bu bölümde tanıtılan Cage Art Studio wax'ları içindir.
+
+=== b01-094 · kutu etiketi
+Saf soya nasıl anlaşılır?
+
+=== b01-095 · paragraf
+Renk, koku ya da yüzeydeki beyaz kristaller (frosting) saflığın kanıtı değildir. Ürün tanımına, bileşim beyanına ve MSDS belgesine birlikte bakın. "Soya balmumu" ifadesi yanlıştır: balmumu arı ürünüdür, soya wax ile yapılan muma "soya mumu" denir.
+
+=== b01-096 · ALT BAŞLIK
+Hangi wax, <em>hangi</em> projeye?
+
+=== b01-097 · paragraf
+Doğru wax "en iyi" olan değil, projenize en uygun olandır. Aşağıdaki pusula, kararı saniyeler içinde vermenizi sağlar.
+
+=== b01-098 · sütun başlığı
+Ne yapacaksınız?
+
+=== b01-099 · sütun başlığı · 2 yerde
+Fitil
+
+=== b01-100 · sütun başlığı
+Esans
+
+=== b01-101 · hücre · sütun: Ne yapacaksınız?
+Silikon kalıp mumu (bubble, figür, şamdan)
+
+=== b01-102 · hücre · sütun: Fitil · 2 yerde
+Mumlanmış ince fitil
+
+=== b01-103 · hücre · sütun: Esans
+%6–8
+
+=== b01-104 · hücre · sütun: Ne yapacaksınız?
+Parlak, canlı renkli kalıp mumu
+
+=== b01-105 · hücre · sütun: Wax
+Parafin + %10 stearik asit
+
+=== b01-106 · hücre · sütun: Esans
+%4–6 (sütunda)
+
+=== b01-107 · hücre · sütun: Ne yapacaksınız?
+Kavanoz / bardak mumu
+
+=== b01-108 · hücre · sütun: Wax
+Golden Soya Wax · Doğal Soya Wax
+
+=== b01-109 · hücre · sütun: Fitil
+Çıtçıtlı pamuk ya da ahşap
+
+=== b01-110 · hücre · sütun: Esans
+%6–10 (Golden'da ~%8)
+
+=== b01-111 · hücre · sütun: Ne yapacaksınız?
+Hem kap hem sütun
+
+=== b01-112 · hücre · sütun: Fitil
+Kullanıma göre
+
+=== b01-113 · hücre · sütun: Esans
+%6–10
+
+=== b01-114 · hücre · sütun: Ne yapacaksınız?
+Wax melt (fitilsiz kokulu tablet)
+
+=== b01-115 · hücre · sütun: Esans
+%9–10
+
+=== b01-116 · hücre · sütun: Ne yapacaksınız?
+Şeffaf, içi süslü mum
+
+=== b01-117 · hücre · sütun: Fitil
+Bir boy kalın çıtçıtlı
+
+=== b01-118 · hücre · sütun: Esans
+%3–5 (jele uygun)
+
+=== b01-119 · tablo yazısı
+<b>Tablo 1.2</b> Projeye göre wax, fitil ve esans seçimi.
+
+=== b01-120 · ALT BAŞLIK
+Stearik asit: parafinin <em>sırrı</em>
+
+=== b01-121 · paragraf
+<strong>Stearik Asit (Starin)</strong>, parafini sertleştiren, opaklaştıran ve kalıptan çıkışını kolaylaştıran katkıdır. Mağazamızın önerisi <strong>parafin ağırlığının %10'u</strong>dur: 1 kg parafine 100 g stearik asit eklenir ve toplam karışım 1.100 g olur.
+
+=== b01-122 · sütun başlığı
+Parafin
+
+=== b01-123 · sütun başlığı
+Stearik asit (%10)
+
+=== b01-124 · sütun başlığı
+Toplam
+
+=== b01-125 · hücre · sütun: Parafin / Stearik asit (%10) · 2 yerde
+100 g
+
+=== b01-126 · hücre · sütun: Stearik asit (%10)
+10 g
+
+=== b01-127 · hücre · sütun: Toplam
+110 g
+
+=== b01-128 · hücre · sütun: Parafin
+250 g
+
+=== b01-129 · hücre · sütun: Stearik asit (%10)
+25 g
+
+=== b01-130 · hücre · sütun: Toplam
+275 g
+
+=== b01-131 · hücre · sütun: Parafin
+500 g
+
+=== b01-132 · hücre · sütun: Stearik asit (%10)
+50 g
+
+=== b01-133 · hücre · sütun: Toplam
+550 g
+
+=== b01-134 · hücre · sütun: Parafin
+1.000 g
+
+=== b01-135 · hücre · sütun: Toplam
+1.100 g
+
+=== b01-136 · tablo yazısı
+<b>Tablo 1.3</b> Tam 1.000 g karışım istiyorsanız 909 g parafin + 91 g stearik asit tartın.
+
+=== b01-137 · madde
+Parafin ve stearik asidi ayrı tartın, birlikte eritip homojen hâle getirin.
+
+=== b01-138 · madde
+<strong>Pillar Soy Wax'a stearik asit gerekmez;</strong> Golden Soya Wax'a da %10 kuralı uygulanmaz.
+
+=== b01-139 · madde
+Fazlası mumu kırılgan yapar, fitili tıkayabilir ve rengi soldurur. Stearik asit esans kapasitesini artırmaz; çökme ve hava cebini tek başına çözmez.
+
+=== b01-140 · madde
+Stearik asit ekledikten sonra fitili yeniden test edin; karışım daha sert yandığı için bir boy kalın fitil gerekebilir.
+
+=== b01-141 · ALT BAŞLIK
+Fitil: mumun <em>motoru</em>
+
+=== b01-142 · paragraf
+Fitil, eriyen wax'ı kılcal etkiyle yukarı, aleve taşır. Ne kadar wax'ın ne hızla yanacağını fitil belirler. Bu yüzden fitil seçimi mum yapımında en çok göz ardı edilen ama en belirleyici adımdır. Fitilleri hazır alın: bu kitap fitil yapımını değil, doğru fitili seçmeyi ve kullanmayı öğretir.
+
+=== b01-143 · fotoğraf açıklaması
+Farklı kalınlıklarda çıtçıtlı pamuk fitiller, ahşap fitiller ve mumlanmış fitil makarası
+
+=== b01-144 · şekil yazısı
+<b>Şekil 1.4</b> Soldan sağa: çıtçıtlı pamuk fitiller, ahşap fitiller ve mumlanmış ince fitil makarası.
+
+=== b01-145 · kart başlığı
+Hazır Çıtçıtlı Mum Fitili (8 cm / 12 cm)
+
+=== b01-146 · paragraf
+%100 ham pamuktan, mumlanmış; altında metal çıtçıt (taban) vardır. <strong>Kavanoz ve bardak mumları</strong> içindir. Fitil, kabın ağzına ulaşıp tutucuya geçecek uzunlukta olmalıdır: 100 cc kavanoz ve 150 g bardak için 8 cm, 250 cc kavanoz gibi daha yüksek kaplar için 12 cm.
+
+=== b01-147 · kart başlığı
+Mumlanmış İnce Mum Fitili (10 metre)
+
+=== b01-148 · paragraf
+Makaradan istediğiniz boyda kesilir. <strong>Silikon kalıp mumlarının</strong> fitilidir: kalıbın deliğinden geçirilir. Çıtçıtlı fitil kalıpta kullanılmaz.
+
+=== b01-149 · kart başlığı
+Ahşap Mum Fitili
+
+=== b01-150 · paragraf
+Geniş, alçak bir alev ve hafif bir çıtırtı verir. <strong>Yalnızca kap mumlarında</strong> kullanılır. Yakmadan önce ucu 3–5 mm bırakılır.
+
+=== b01-151 · kart başlığı
+Hazır fitil 4 cm
+
+=== b01-152 · paragraf
+Küçük kaplar ve düzenli üretim için kısa hazır fitiller. Çok sayıda küçük mum dökerken zaman kazandırır.
+
+=== b01-153 · ara başlık
+Fitili sabitleyen yardımcılar
+
+=== b01-154 · sütun başlığı
+Ürün
+
+=== b01-155 · sütun başlığı
+Ne işe yarar?
+
+=== b01-156 · sütun başlığı
+İpucu
+
+=== b01-157 · hücre · sütun: Ürün
+Fitil Altı Yapıştırıcı Rulo
+
+=== b01-158 · hücre · sütun: Ne işe yarar?
+Çıtçıtı kabın dibine yapıştırır.
+
+=== b01-159 · hücre · sütun: İpucu
+Temiz, kuru camda en iyi sonucu verir; ısınma beklemez. İlk denemeler için ideal.
+
+=== b01-160 · hücre · sütun: Ürün
+Yuma 60W Mum Silikon Tabancası
+
+=== b01-161 · hücre · sütun: Ne işe yarar?
+Çıtçıtı sıcak silikonla sabitler.
+
+=== b01-162 · hücre · sütun: İpucu
+Kalın (11,2 mm) silikon çubuk kullanır. Pürüzlü yüzeyde de güçlü tutar; atölye üretimine uygundur.
+
+=== b01-163 · hücre · sütun: Ürün
+Ahşap İp Fitil Tutucu
+
+=== b01-164 · hücre · sütun: Ne işe yarar?
+Fitili kabın ya da kalıbın ağzında ortalar ve dik tutar.
+
+=== b01-165 · hücre · sütun: İpucu
+Wax tamamen donana kadar çıkarmayın.
+
+=== b01-166 · hücre · sütun: Ürün
+Silikon Kalıp Delici ve Fitil Geçirme İğnesi
+
+=== b01-167 · hücre · sütun: Ne işe yarar?
+Kalıbın fitil deliğini açar, fitili kalıbın içinden geçirir.
+
+=== b01-168 · hücre · sütun: İpucu
+Deliği yavaşça, kuvvet uygulamadan açın.
+
+=== b01-169 · hücre · sütun: Ürün
+Fitil Sabitleme Demiri (Çıt Çıt)
+
+=== b01-170 · hücre · sütun: Ne işe yarar?
+Makaradan kesilen fitile taban olur.
+
+=== b01-171 · hücre · sütun: İpucu
+Hazır çıtçıtlı fitil, kap mumlarında daha pratik ve güvenlidir.
+
+=== b01-172 · tablo yazısı
+<b>Tablo 1.4</b> Fitil sabitleme ürünleri.
+
+=== b01-173 · paragraf
+Silikon kalıbın fitil deliğini sıcak silikonla kapatmayın. Kalıpta fitil delikten geçirilir; dışarıdaki ucu küçük bir bant parçasıyla sabitlenir (Bölüm 3.4).
+
+=== b01-174 · ALT BAŞLIK
+Doğru fitili <em>seçmek</em>
+
+=== b01-175 · paragraf
+Fitil seçiminin altın kuralı: <strong>fitilin gücünü mumun çapı belirler.</strong> Kalıp mumlarında bu, mumun en geniş yeridir. Fitil çok inceyse alev wax'ın tamamını eritemez ve ortada tünel açılır. Çok kalınsa alev büyür, is yapar ve mum hızlı tükenir.
+
+=== b01-176 · sütun başlığı
+Mumun / kabın iç çapı
+
+=== b01-177 · sütun başlığı
+Başlangıç önerisi
+
+=== b01-178 · sütun başlığı
+Test sonrası
+
+=== b01-179 · hücre · sütun: Mumun / kabın iç çapı
+5,5 cm'ye kadar
+
+=== b01-180 · hücre · sütun: Başlangıç önerisi
+Tek çıtçıtlı pamuk fitil · kalıpta tek ince fitil
+
+=== b01-181 · hücre · sütun: Test sonrası
+Havuz 2 saatte kenara ulaşıyorsa uygundur.
+
+=== b01-182 · hücre · sütun: Mumun / kabın iç çapı
+5,5–7 cm
+
+=== b01-183 · hücre · sütun: Başlangıç önerisi
+Tek çıtçıtlı pamuk fitil ya da ahşap fitil
+
+=== b01-184 · hücre · sütun: Test sonrası
+150 g bardaklar (6,4 cm) bu aralıktadır.
+
+=== b01-185 · hücre · sütun: Mumun / kabın iç çapı
+7–10 cm
+
+=== b01-186 · hücre · sütun: Başlangıç önerisi
+Tek fitil + mutlaka yanma testi
+
+=== b01-187 · hücre · sütun: Test sonrası
+4 saatte havuz kenara ulaşmıyorsa iki fitile geçin.
+
+=== b01-188 · hücre · sütun: Mumun / kabın iç çapı
+10 cm ve üzeri
+
+=== b01-189 · hücre · sütun: Başlangıç önerisi
+İki fitil (merkeze eşit uzaklıkta)
+
+=== b01-190 · hücre · sütun: Test sonrası
+Çok geniş mumlarda üç fitil gerekebilir.
+
+=== b01-191 · tablo yazısı
+<b>Tablo 1.5</b> Çapa göre fitil başlangıcı. Mağazamızdaki fitiller numarayla değil, boy ve kullanım alanıyla satılır; son kararı yanma testi verir (Bölüm 8.7).
+
+=== b01-192 · ekran okuyucu etiketi
+Çapa göre fitil seçimi: küçük kaplarda tek fitil, 10 cm ve üzerinde iki fitil
+
+=== b01-193 · şema yazısı · Şekil 1.5 · en çok ~23 karakter
+5,5 cm'ye kadar
+
+=== b01-194 · şema yazısı · Şekil 1.5 · en çok ~39 karakter
+tek fitil
+
+=== b01-195 · şema yazısı · Şekil 1.5 · en çok ~22 karakter
+5,5–7 cm
+
+=== b01-196 · şema yazısı · Şekil 1.5 · en çok ~46 karakter
+tek fitil · 150 g bardak
+
+=== b01-197 · şema yazısı · Şekil 1.5 · en çok ~31 karakter
+7–10 cm
+
+=== b01-198 · şema yazısı · Şekil 1.5 · en çok ~40 karakter
+tek fitil + test
+
+=== b01-199 · şema yazısı · Şekil 1.5 · en çok ~32 karakter
+10 cm ve üzeri
+
+=== b01-200 · şema yazısı · Şekil 1.5 · en çok ~45 karakter
+iki fitil, merkeze eşit
+
+=== b01-201 · şekil yazısı
+<b>Şekil 1.5</b> Kaba üstten bakış: fitil sayısını ve gücünü mumun çapı belirler. Geniş kaplarda iki fitil merkeze eşit uzaklıkta yerleştirilir.
+
+=== b01-202 · ara başlık
+Fitil gücünü değiştiren dört etken
+
+=== b01-203 · madde
+<strong>Esans oranı:</strong> %6'nın üzerindeki oranlarda ya da yoğun esanslarda bir boy güçlü fitil gerekebilir; kararı yanma testi verir.
+
+=== b01-204 · madde
+<strong>Koyu boya:</strong> Yoğun renk fitili zorlar; bir boy güçlü fitil düşünün.
+
+=== b01-205 · madde
+<strong>Wax türü:</strong> Soya wax, parafine göre daha zor yanar; aynı çapta daha güçlü fitil ister.
+
+=== b01-206 · madde
+<strong>Hafif koku ya da kokusuz mum:</strong> Bir boy ince fitil çoğu zaman yeterlidir.
+
+=== b01-207 · kutu etiketi
+Sağlıklı yanmanın ölçüleri
+
+=== b01-208 · paragraf
+Alev sakin ve <strong>1–2,5 cm</strong> boyunda olmalı; erime havuzu en geç <strong>3–4 saatte</strong> kenara ulaşmalı; havuz derinliği <strong>6–13 mm</strong> arasında kalmalı; is ve sürekli duman olmamalı. Bu ölçüleri Bölüm 8.7'deki yanma testiyle doğrularsınız.
+
+=== b01-209 · ALT BAŞLIK
+Esans: kokunun <em>kaynağı</em>
+
+=== b01-210 · paragraf
+Mum esansı, ısıya ve yanmaya uygun olarak üretilmiş koku yağıdır. Miktarı her zaman <strong>wax ağırlığının yüzdesi</strong> olarak hesaplanır. Genel aralık <strong>%6–10</strong>'dur: 1 kg wax için 60–100 g esans.
+
+=== b01-211 · fotoğraf açıklaması
+Amber şişelerde mum esansları, granül mum boyaları ve sedef tozu
+
+=== b01-212 · şekil yazısı
+<b>Şekil 1.6</b> Esanslar gramla tartılır; granül boya ise çok az miktarda kullanılır.
+
+=== b01-213 · sütun başlığı
+Koku kaynağı
+
+=== b01-214 · sütun başlığı
+Mumda kullanılır mı?
+
+=== b01-215 · sütun başlığı
+Not
+
+=== b01-216 · hücre · sütun: Koku kaynağı
+Mum esansı
+
+=== b01-217 · hücre · sütun: Mumda kullanılır mı?
+✔ Evet
+
+=== b01-218 · hücre · sütun: Not
+%6–10 · IFRA belgeli · mum için doğru seçim
+
+=== b01-219 · hücre · sütun: Koku kaynağı
+Uçucu yağ
+
+=== b01-220 · hücre · sütun: Mumda kullanılır mı?
+Dikkatle
+
+=== b01-221 · hücre · sütun: Not
+Sonucu değişkendir; küçük partide deneyin, IFRA uygunluğunu ayrıca kontrol edin.
+
+=== b01-222 · hücre · sütun: Koku kaynağı
+Parfüm, kolonya
+
+=== b01-223 · hücre · sütun: Mumda kullanılır mı? / Durum · 4 yerde
+✘ Hayır
+
+=== b01-224 · hücre · sütun: Not
+Alkol bazlıdır; buharlaşır ve yanıcıdır.
+
+=== b01-225 · hücre · sütun: Koku kaynağı
+Evde hazırlanan karışımlar
+
+=== b01-226 · hücre · sütun: Not
+İçeriği ve güvenli kullanım sınırı bilinmez.
+
+=== b01-227 · tablo yazısı
+<b>Tablo 1.6</b> Koku kaynakları.
+
+=== b01-228 · kutu etiketi
+Gramla tartın, mililitreyle değil
+
+=== b01-229 · paragraf
+Esanslar farklı yoğunluktadır: 10 ml esans her kokuda farklı gram eder. Bu yüzden <strong>50 ml'lik bir şişe 50 g değildir</strong>; şişenin tamamını bir kerede eklemeyin. Esansı ayrı bir kapta, terazinin darasını alarak tartın; küçük miktarlar için pastör pipeti kullanın.
+
+=== b01-230 · kutu etiketi
+Cage Art Studio esansları
+
+=== b01-231 · paragraf
+Lavanta · Gül · Yasemin · Leylak · Kiraz Çiçeği · Vanilya · Kahve · Amber · Sandal Wood · Paçuli · Bergamot · Mandalina · Limon Otu · Citronella · Yeşil Çay · Okyanus · Yeşil Elma · Çilek · Mango · Elmalı Tarçın · Bal Kabağı Tarçın · Zencefil. Esanslarımızın IFRA sertifikaları cagearts.com'da yayımlanır. Kokuların nota haritası Bölüm 5.3'tedir.
+
+=== b01-232 · ALT BAŞLIK
+Boya: <em>renk</em> vermek
+
+=== b01-233 · paragraf
+Mum boyası, wax içinde tamamen çözünen yağ bazlı bir renklendiricidir. En pratik form <strong>granül boyadır</strong>: tozdan etkilidir ve sıcak wax'ta hızla erir. <strong>10 g granül boya yaklaşık 10–15 kg wax'ı</strong> renklendirir; yani 1 kg wax için 0,7–1 g yeterlidir. Açık tonlar için birkaç taneyle başlayın.
+
+=== b01-234 · paragraf
+<strong>Renkler:</strong> Beyaz, Sarı, Turuncu, Kırmızı, Pembe, Mor, Mavi, Turkuaz, Yeşil, Kahverengi, Siyah. Bu 11 rengi karıştırarak yüzlerce ton elde edebilirsiniz (Bölüm 5.6).
+
+=== b01-235 · sütun başlığı
+Renklendirici
+
+=== b01-236 · sütun başlığı · 2 yerde
+Durum
+
+=== b01-237 · sütun başlığı · 2 yerde
+Neden?
+
+=== b01-238 · hücre · sütun: Renklendirici
+Granül mum boyası
+
+=== b01-239 · hücre · sütun: Durum · 2 yerde
+✔ Kullanın
+
+=== b01-240 · hücre · sütun: Neden?
+Wax'ta çözünür; soya ve parafinde çalışır.
+
+=== b01-241 · hücre · sütun: Renklendirici
+Sıvı mum boyası
+
+=== b01-242 · hücre · sütun: Neden?
+Damlayla dozlanır, güçlüdür; damla sayısını not edin.
+
+=== b01-243 · hücre · sütun: Renklendirici
+Mika, sedef, sim
+
+=== b01-244 · hücre · sütun: Durum
+Yalnızca dış yüzeyde
+
+=== b01-245 · hücre · sütun: Neden?
+Wax'ta çözünmez; mumun içinde fitili tıkar.
+
+=== b01-246 · hücre · sütun: Renklendirici
+Pastel boya, boya kalemi
+
+=== b01-247 · hücre · sütun: Durum · 2 yerde
+✘ Kullanmayın
+
+=== b01-248 · hücre · sütun: Neden?
+Pigmentlidir, fitili tıkar.
+
+=== b01-249 · hücre · sütun: Renklendirici
+Gıda, sabun, akrilik boya
+
+=== b01-250 · hücre · sütun: Neden?
+Wax'a karışmaz; leke ve fitil sorunu yapar.
+
+=== b01-251 · tablo yazısı
+<b>Tablo 1.7</b> Renklendiriciler. Granül mum boyası yalnızca mum içindir; sabun, beton ya da taş tozunda kullanılmaz.
+
+=== b01-252 · kutu etiketi
+İpucu · Paketteki renk mumdaki renk değildir
+
+=== b01-253 · paragraf
+Boyanın gerçek tonu ancak wax ile eridiğinde ortaya çıkar; sıcak wax da donmuş hâlinden koyu görünür. Karar vermeden önce bir damlayı beyaz bir tabağa damlatın ve donmasını bekleyin.
+
+=== b01-254 · ALT BAŞLIK
+Kaplar: mumun <em>evi</em>
+
+=== b01-255 · paragraf
+Kavanoz mumunda kap yalnızca bir "kutu" değildir; hem estetiğin hem güvenliğin parçasıdır. Hangi kabı seçerseniz seçin, mum kullanımına uygun ve ısıya dayanıklı olmalıdır.
+
+=== b01-256 · sütun başlığı
+Kap
+
+=== b01-257 · sütun başlığı
+Mum kapasitesi
+
+=== b01-258 · sütun başlığı
+Ölçü
+
+=== b01-259 · hücre · sütun: Kap
+100 cc Amber Cam Kavanoz · siyah plastik kapak
+
+=== b01-260 · hücre · sütun: Mum kapasitesi
+~75 g
+
+=== b01-261 · hücre · sütun: Ölçü
+6 × 6 cm
+
+=== b01-262 · hücre · sütun: Fitil
+8 cm çıtçıtlı
+
+=== b01-263 · hücre · sütun: Kap
+250 cc Amber Cam Kavanoz · siyah metal kapak
+
+=== b01-264 · hücre · sütun: Mum kapasitesi
+~190 g
+
+=== b01-265 · hücre · sütun: Ölçü
+Çap 7 cm · yükseklik 8,8 cm
+
+=== b01-266 · hücre · sütun: Fitil
+12 cm çıtçıtlı
+
+=== b01-267 · hücre · sütun: Kap
+Buzlu Amber / Buzlu / Şeffaf Cam Mum Bardağı
+
+=== b01-268 · hücre · sütun: Mum kapasitesi
+150 g
+
+=== b01-269 · hücre · sütun: Ölçü
+Üst iç çap 6,4 cm · yükseklik 8 cm
+
+=== b01-270 · hücre · sütun: Fitil
+8 cm çıtçıtlı ya da ahşap
+
+=== b01-271 · tablo yazısı
+<b>Tablo 1.8</b> Cage Art Studio mum kapları. "150 g" bir ağırlıktır, 150 ml değil; "cc" ise hacimdir.
+
+=== b01-272 · ekran okuyucu etiketi
+Kapların ölçüleri ve mum kapasiteleri
+
+=== b01-273 · şema yazısı · Şekil 1.7 · en çok ~24 karakter
+100 cc amber kavanoz
+
+=== b01-274 · şema yazısı · Şekil 1.7 · en çok ~28 karakter
+6 × 6 cm
+
+=== b01-275 · şema yazısı · Şekil 1.7 · en çok ~23 karakter
+~75 g mum
+
+=== b01-276 · şema yazısı · Şekil 1.7 · en çok ~36 karakter
+Cam mum bardağı
+
+=== b01-277 · şema yazısı · Şekil 1.7 · en çok ~61 karakter
+iç çap 6,4 · boy 8 cm
+
+=== b01-278 · şema yazısı · Şekil 1.7 · en çok ~48 karakter
+150 g mum
+
+=== b01-279 · şema yazısı · Şekil 1.7 · en çok ~34 karakter
+250 cc amber kavanoz
+
+=== b01-280 · şema yazısı · Şekil 1.7 · en çok ~45 karakter
+çap 7 · boy 8,8 cm
+
+=== b01-281 · şema yazısı · Şekil 1.7 · en çok ~34 karakter
+~190 g mum
+
+=== b01-282 · şekil yazısı
+<b>Şekil 1.7</b> Cage Art Studio kapları. Kapasite, kabın ağzından biraz aşağıda kalan dolum seviyesine göre verilir.
+
+=== b01-283 · kart başlığı
+Amber cam
+
+=== b01-284 · paragraf
+Işığı bir miktar azaltır, sıcak bir görünüm verir. Rengi sararmaya karşı tam koruma sağlamaz.
+
+=== b01-285 · kart başlığı
+Buzlu cam
+
+=== b01-286 · paragraf
+Mat yüzey, camdaki küçük ıslak görünümleri gizler. Matlık tek başına ısı dayanımı belgesi değildir.
+
+=== b01-287 · kart başlığı
+Şeffaf cam
+
+=== b01-288 · paragraf
+Mumun rengini ve katmanlarını gösterir; her kusuru da gösterir. En dikkatli döküm burada gerekir.
+
+=== b01-289 · ara başlık
+İlk dolumdan önce kap kontrolü
+
+=== b01-290 · kontrol listesi maddesi
+Ürün bilgisinde mum kullanımına uygun olduğu yazıyor.
+
+=== b01-291 · kontrol listesi maddesi
+Çatlak, çentik ve kenar hasarı yok; kapak tam oturuyor; kap düz duruyor.
+
+=== b01-292 · kontrol listesi maddesi
+İç çapı ve dolum ağırlığı not edildi.
+
+=== b01-293 · kontrol listesi maddesi
+Kap yıkandı ve tamamen kurudu (tek damla su lekeye yol açar).
+
+=== b01-294 · kontrol listesi maddesi
+Fitil tam ortada; bir numune mum yanma testine ayrıldı.
+
+=== b01-295 · paragraf
+Süs amaçlı bir bardak ya da vazo, mum kabı olmayabilir. Isıya dayanıklı olmayan cam, erime havuzunun sıcaklığıyla çatlayabilir. Seramik ve beton kapların gözenekliliği ve ısı dayanımı ayrıca doğrulanmalıdır. Emin değilseniz o kabı mum için kullanmayın.
+
+=== b01-296 · ALT BAŞLIK
+Ekipman: atölyenizi <em>kurun</em>
+
+=== b01-297 · paragraf
+İyi haber: mum yapımı pahalı ekipman gerektirmez. Aşağıdaki yedi parça ilk mumlarınız için fazlasıyla yeterlidir; gerisini ihtiyaç duydukça eklersiniz.
+
+=== b01-298 · fotoğraf açıklaması
+Hassas terazi üzerinde çelik kapta wax
+
+=== b01-299 · şekil yazısı
+<b>Şekil 1.8</b> Wax, esans ve boya her zaman gramla tartılır. Teraziyi darasını alarak kullanın.
+
+=== b01-300 · kart üst etiketi · 3 yerde
+Şart
+
+=== b01-301 · kart başlığı
+Dijital Termometre
+
+=== b01-302 · paragraf
+−50 ile +300 °C arasını ölçer; 15 cm paslanmaz çelik çubuklu. HOLD tuşu değeri sabitler. Ucu wax'ın ortasında tutun, kabın dibine değdirmeyin.
+
+=== b01-303 · kart başlığı
+Hassas terazi
+
+=== b01-304 · paragraf
+Mini Dijital Hassas Terazi (0,1 g – 2 kg) esans ve boyayı doğru tartar. Büyük partilerde wax için ayrıca mutfak terazisi kullanılabilir.
+
+=== b01-305 · kart başlığı
+Eritme potu ya da kazanı
+
+=== b01-306 · paragraf
+Başlangıçta ağızlı çelik bir pot ve benmari yeterlidir. Düzenli üretimde termostatlı <strong>Mum Eritme Kazanı</strong> (1,2 L karıştırıcılı, 4 L, 8 L; 60–100 °C) iş akışını hızlandırır. 1,2 L kazan yaklaşık 1–1,1 kg eriyik soya wax alır.
+
+=== b01-307 · kart üst etiketi
+Olsa iyi olur
+
+=== b01-308 · kart başlığı
+Metal karıştırma çubuğu
+
+=== b01-309 · paragraf
+Koku ve renk emmez, kolay temizlenir. Ahşap çubuk koku tutar ve jel mumda köpürtür.
+
+=== b01-310 · sütun başlığı
+Kısa liste
+
+=== b01-311 · sütun başlığı
+Ne zaman?
+
+=== b01-312 · hücre · sütun: Kısa liste
+<strong>Şart:</strong> wax, fitil, kap ya da kalıp, esans, dijital termometre, terazi, eritme potu
+
+=== b01-313 · hücre · sütun: Ne zaman?
+İlk günden
+
+=== b01-314 · hücre · sütun: Kısa liste
+<strong>Olsa iyi olur:</strong> ahşap ip fitil tutucu, fitil altı yapıştırıcı, metal karıştırma çubuğu, granül boya, pastör pipeti, silikon kalıp delici ve fitil geçirme iğnesi, maket bıçağı, para lastiği ya da koli bandı
+
+=== b01-315 · hücre · sütun: Ne zaman?
+İlk birkaç dökümde
+
+=== b01-316 · hücre · sütun: Kısa liste
+<strong>İleride:</strong> Mum Eritme Kazanı, Yuma 60W silikon tabancası, ısı tabancası (başta saç kurutma makinesi iş görür), etiket yazıcı
+
+=== b01-317 · hücre · sütun: Ne zaman?
+Düzenli üretimde
+
+=== b01-318 · tablo yazısı
+<b>Tablo 1.9</b> Atölye ekipmanı. Listedeki malzemelerin çoğu cagearts.com'da bulunur.
+
+=== b01-319 · sütun başlığı
+Eritme yöntemi
+
+=== b01-320 · hücre · sütun: Eritme yöntemi
+Benmari (sıcak su üzerinde pot)
+
+=== b01-321 · hücre · sütun: Durum · 2 yerde
+✔ Önerilir
+
+=== b01-322 · hücre · sütun: Neden?
+Su 100 °C'yi geçmez; kontrollü ve güvenli ısınır.
+
+=== b01-323 · hücre · sütun: Eritme yöntemi
+Termostatlı eritme kazanı
+
+=== b01-324 · hücre · sütun: Neden?
+Sıcaklığı sabit tutar; büyük partilere uygundur.
+
+=== b01-325 · hücre · sütun: Eritme yöntemi
+Tencerede doğrudan ateş
+
+=== b01-326 · hücre · sütun: Neden?
+Dip yanar, wax sararır, tutuşma riski vardır.
+
+=== b01-327 · hücre · sütun: Eritme yöntemi
+Mikrodalga
+
+=== b01-328 · hücre · sütun: Neden?
+Eşit ısıtmaz; metal çıtçıt kıvılcım yapar.
+
+=== b01-329 · hücre · sütun: Eritme yöntemi
+Isı tabancası / saç kurutma makinesi
+
+=== b01-330 · hücre · sütun: Durum
+Yalnızca yüzey
+
+=== b01-331 · hücre · sütun: Neden?
+Yüzey düzeltmek içindir, eritmek için değil.
+
+=== b01-332 · tablo yazısı
+<b>Tablo 1.10</b> Eritme yöntemleri. Sıcak silikon tabancasının "mum silikon" çubuğu bir yapıştırıcıdır; mum yapımında wax yerine kullanılmaz.
+
+=== b01-333 · kutu etiketi
+Tedarikte üç altın kural
+
+=== b01-334 · paragraf
+<strong>1.</strong> Mum için üretilmiş, IFRA belgeli esans seçin; parfüm ya da gıda aroması değil. <strong>2.</strong> Etiketleme ve güvenlik için hammaddenin MSDS'ini ve esansın IFRA belgesini saklayın. <strong>3.</strong> Yeni bir wax ya da fitili büyük seriden önce küçük partide test edin. Aynı wax ve fitil, aynı sonucu verir.

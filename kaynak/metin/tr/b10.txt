@@ -1,0 +1,677 @@
+=== b10-001 · üst çubukta kısa bölüm adı
+Reçeteler
+
+=== b10-002 · üst etiket
+Reçete Koleksiyonu
+
+=== b10-003 · BÖLÜM BAŞLIĞI
+On altı <em>imza</em> reçete
+
+=== b10-004 · bölüm girişi
+Öğrendiğiniz her şey burada birleşiyor. Her reçete; Cage Art Studio ürünleriyle koku formülünü, gramajları, boyayı, fitili ve o mumun sırrını içeren, doğrudan uygulayabileceğiniz eksiksiz bir tariftir.
+
+=== b10-005 · madde
+7 kavanoz ve 9 silikon kalıp reçetesi.
+
+=== b10-006 · madde
+Gramajlar, Kap / Kalıp satırında yazan adet için toplam kapasiteden hesaplanmıştır.
+
+=== b10-007 · madde
+Kalıp mumlarında ikinci döküm için %10 fazla wax eritin.
+
+=== b10-008 · numara
+B
+
+=== b10-009 · numara
+K
+
+=== b10-010 · numara
+Kalıp
+
+=== b10-011 · numara
+Başlamadan
+
+=== b10-012 · ALT BAŞLIK
+Reçeteler nasıl <em>okunur?</em>
+
+=== b10-013 · kart üst etiketi
+Kavanoz reçeteleri
+
+=== b10-014 · kart başlığı · 2 yerde
+Standart akış
+
+=== b10-015 · paragraf
+Golden Soya Wax'ı 80–85 °C'ye ısıtın → boyayı eritin → ocaktan alıp esansı ekleyin, 2 dk karıştırın → 55–60 °C'de dökün → 20–24 °C'de soğutun → en az 24 saat, en güçlü koku için 1–2 hafta dinlendirin.
+
+=== b10-016 · kart üst etiketi
+Kalıp reçeteleri
+
+=== b10-017 · paragraf
+Pillar Soy Wax'ı 80–85 °C'ye ısıtın → boya, sonra esans → genellikle 55–65 °C'de dökün (oda soğuksa 70 °C'ye kadar) → gerekirse ~3 °C sıcak ikinci döküm → genellikle 3–5 saat sonra (kalıbın boyutuna göre) çıkarın → en az 24 saat bekletin.
+
+=== b10-018 · fotoğraf açıklaması
+Tepside kavanoz mumlar ve büst biçimli kalıp mumlar
+
+=== b10-019 · şekil yazısı
+<b>Şekil 10.1</b> Aynı temel bilgiyle kavanoz ve kalıp mumlarından oluşan bir koleksiyon.
+
+=== b10-020 · madde
+Gramajlar, <strong>Kap / Kalıp satırında yazan adet</strong> için toplam kapasiteden hesaplanmıştır: wax = toplam ÷ (1 + oran).
+
+=== b10-021 · madde
+Kalıp mumlarında ikinci döküm için wax'ı <strong>%10 fazla</strong> eritin; esansı eritilen wax'ın tamamına aynı oranda ekleyin.
+
+=== b10-022 · madde
+Koku formüllerindeki yüzdeler toplam esansın içindeki paylardır.
+
+=== b10-023 · madde
+Boya için "birkaç tane", yaklaşık 0,05–0,1 g demektir. Her zaman beyaz tabak testi yapın.
+
+=== b10-024 · madde
+Silikon kalıplarda mumlanmış ince fitil, kavanozlarda çıtçıtlı pamuk ya da ahşap fitil kullanılır. Kesik gelen kalıpları (Şamdan M1–M11, Hayalet Şamdan) her dökümden önce lastik ya da bantla sarın.
+
+=== b10-025 · numara
+Kavanoz
+
+=== b10-026 · ALT BAŞLIK
+Kap mumu <em>reçeteleri</em>
+
+=== b10-027 · fotoğraf açıklaması
+Amber kavanozda krem rengi soya mumu
+
+=== b10-028 · reçete numarası
+Reçete 01 / 16
+
+=== b10-029 · ara başlık
+Sıcak Vanilya <em>& Kahve</em>
+
+=== b10-030 · reçete zorluk düzeyi · 8 yerde
+Kolay
+
+=== b10-031 · reçete etiketi · 3 yerde
+Gurme
+
+=== b10-032 · reçete etiketi
+Tatlı
+
+=== b10-033 · reçete etiketi · 3 yerde
+Kavanoz
+
+=== b10-034 · etiket · 7 yerde
+Kap
+
+=== b10-035 · başlık · 2 yerde
+250 cc amber kavanoz · 190 g
+
+=== b10-036 · etiket · 16 yerde
+Wax
+
+=== b10-037 · başlık · 2 yerde
+Golden Soya Wax 175,9 g
+
+=== b10-038 · etiket · 7 yerde
+Esans · %8
+
+=== b10-039 · başlık
+Vanilya 9,9 g · Kahve 4,2 g
+
+=== b10-040 · etiket · 16 yerde
+Fitil · Boya
+
+=== b10-041 · başlık
+12 cm çıtçıtlı · boyasız
+
+=== b10-042 · madde
+Standart kavanoz akışını uygulayın; esans formülü Vanilya %70, Kahve %30.
+
+=== b10-043 · madde
+Boya kullanmayın: amber cam, soyanın kırık beyazına sıcak bir ton verir.
+
+=== b10-044 · madde
+İlk yakışta yaklaşık 3 saat yakın (7 cm çap).
+
+=== b10-045 · reçete püf noktası
+<b>Sırrı:</b> Vanilya zamanla rengi koyulaştırır. Amber cam ve boyasız krem zemin bu değişimi doğal gösterir; beyaz mumda ise sararma olarak görünür.
+
+=== b10-046 · reçete numarası
+Reçete 02 / 16
+
+=== b10-047 · ara başlık
+Gül <em>Bahçesi</em>
+
+=== b10-048 · reçete etiketi
+Çiçeksi
+
+=== b10-049 · reçete etiketi
+Zarif
+
+=== b10-050 · reçete etiketi · 4 yerde
+Bardak
+
+=== b10-051 · başlık · 3 yerde
+Şeffaf Cam Mum Bardağı · 150 g
+
+=== b10-052 · başlık
+Golden Soya Wax 140,2 g
+
+=== b10-053 · etiket · 6 yerde
+Esans · %7
+
+=== b10-054 · başlık
+Gül 6,9 g · Yasemin 2,9 g
+
+=== b10-055 · başlık
+8 cm çıtçıtlı · pembe, birkaç tane
+
+=== b10-056 · madde
+Pembe granülü birkaç taneyle başlatın; pastel bir ton hedefleyin.
+
+=== b10-057 · madde
+Esans formülü Gül %70, Yasemin %30. Standart kavanoz akışıyla dökün.
+
+=== b10-058 · reçete püf noktası
+<b>Sırrı:</b> Zarif çiçek kokuları hafifken güzeldir; %7 yeter. Söz ve nişan hediyelerinde kurdele ve isim kartıyla tamamlayın.
+
+=== b10-059 · reçete numarası
+Reçete 03 / 16
+
+=== b10-060 · ara başlık
+Kahve <em>Dükkânı</em>
+
+=== b10-061 · reçete etiketi · 3 yerde
+Sıcak
+
+=== b10-062 · başlık
+Buzlu Amber Cam Mum Bardağı · 150 g
+
+=== b10-063 · başlık · 3 yerde
+Golden Soya Wax 138,9 g
+
+=== b10-064 · başlık
+Kahve 8,9 g · Vanilya 2,2 g
+
+=== b10-065 · başlık
+8 cm çıtçıtlı · kahverengi, bir tutam
+
+=== b10-066 · madde
+Kahverengi boya az miktarla derin bir ton verir; birkaç taneyle başlayın.
+
+=== b10-067 · madde
+Esans formülü Kahve %80, Vanilya %20.
+
+=== b10-068 · reçete püf noktası
+<b>Sırrı:</b> Öğretmenler Günü'nün favorisi. Kartına "Emeğiniz yolumuzu aydınlatıyor. İyi ki varsınız." yazın.
+
+=== b10-069 · reçete numarası
+Reçete 04 / 16
+
+=== b10-070 · ara başlık
+Lavanta <em>Dinginliği</em>
+
+=== b10-071 · reçete etiketi
+Rahatlatıcı
+
+=== b10-072 · reçete etiketi
+4'lü parti
+
+=== b10-073 · başlık
+4 × 100 cc amber kavanoz · 4 × 75 g
+
+=== b10-074 · başlık
+Golden Soya Wax 280,4 g
+
+=== b10-075 · başlık
+Lavanta 11,8 g · Bergamot 7,9 g
+
+=== b10-076 · başlık
+4 × 8 cm çıtçıtlı · mor, birkaç tane
+
+=== b10-077 · madde
+Dört kavanozu yan yana hazırlayın, fitilleri ortalayın.
+
+=== b10-078 · madde
+Tek partide eritip renklendirin; esans formülü Lavanta %60, Bergamot %40.
+
+=== b10-079 · madde
+Kavanozları sırayla, eşit seviyeye dökün; aralarında boşluk bırakarak soğutun.
+
+=== b10-080 · reçete püf noktası
+<b>Sırrı:</b> Mor boyayı çok az tutun; lavantanın huzurlu, açık tonu ancak böyle çıkar. Uzun dinlendirme lavantayı yumuşatır.
+
+=== b10-081 · reçete numarası
+Reçete 05 / 16
+
+=== b10-082 · ara başlık
+Tropik <em>Mango</em>
+
+=== b10-083 · reçete etiketi · 3 yerde
+Meyveli
+
+=== b10-084 · reçete etiketi · 2 yerde
+Ferah
+
+=== b10-085 · başlık
+Mango 7,8 g · Yeşil Elma 3,3 g
+
+=== b10-086 · başlık
+8 cm çıtçıtlı · sarı + bir tane turuncu
+
+=== b10-087 · madde
+Sarıya tek bir turuncu tane ekleyerek olgun mango tonunu yakalayın.
+
+=== b10-088 · madde
+Esans formülü Mango %70, Yeşil Elma %30.
+
+=== b10-089 · reçete püf noktası
+<b>Sırrı:</b> Ferah kokular geniş alanlarda güzel yayılır. Yaz düğünlerinde turkuaz kurdeleyle sunun.
+
+=== b10-090 · reçete numarası
+Reçete 06 / 16
+
+=== b10-091 · ara başlık
+Elma <em>Bahçesi</em>
+
+=== b10-092 · reçete zorluk düzeyi · 6 yerde
+Orta
+
+=== b10-093 · reçete etiketi
+Ahşap fitil
+
+=== b10-094 · başlık
+Yeşil Elma 11,1 g
+
+=== b10-095 · başlık
+Ahşap fitil · yeşil, birkaç tane
+
+=== b10-096 · madde
+Ahşap fitili çıtçıtıyla bardağın tam ortasına yapıştırın.
+
+=== b10-097 · madde
+Standart kavanoz akışıyla dökün; açık, taze bir yeşil hedefleyin.
+
+=== b10-098 · madde
+Yakmadan önce fitil ucunu 3–5 mm bırakın.
+
+=== b10-099 · reçete püf noktası
+<b>Sırrı:</b> Ahşap fitil, elmanın tazeliğine hafif bir çıtırtı ve doğal bir görünüm katar. Ahşap fitilli mumu test etmeden önce biraz daha uzun dinlendirin; havuzun kenara ulaşması 2–3 saat sürebilir.
+
+=== b10-100 · reçete numarası
+Reçete 07 / 16
+
+=== b10-101 · ara başlık
+Kış <em>Masalı</em>
+
+=== b10-102 · reçete etiketi
+Baharatlı
+
+=== b10-103 · başlık
+Elmalı Tarçın 8,4 g · Zencefil 3,5 g · Vanilya 2,1 g
+
+=== b10-104 · başlık
+12 cm çıtçıtlı · kırmızı + çok az kahverengi
+
+=== b10-105 · madde
+Kırmızıya bir iki tane kahverengi ekleyerek bordo bir ton elde edin.
+
+=== b10-106 · madde
+Esans formülü Elmalı Tarçın %60, Zencefil %25, Vanilya %15.
+
+=== b10-107 · madde
+Koyu renk fitili zorlar: yanma testinde alev ve havuzu dikkatle izleyin.
+
+=== b10-108 · reçete püf noktası
+<b>Sırrı:</b> Yılbaşı serisinin imza kokusu. Aralık'ın ikinci haftasında dökün ki yılbaşına kadar koku tam otursun.
+
+=== b10-109 · numara
+Kalıp
+
+=== b10-110 · ALT BAŞLIK
+Silikon kalıp <em>reçeteleri</em>
+
+=== b10-111 · fotoğraf açıklaması
+Dalgalı formlu koyu yeşil kalıp mumu
+
+=== b10-112 · reçete numarası
+Reçete 08 / 16
+
+=== b10-113 · ara başlık
+Yeşil <em>Orman</em>
+
+=== b10-114 · reçete etiketi
+Odunsu
+
+=== b10-115 · reçete etiketi · 8 yerde
+Kalıp
+
+=== b10-116 · etiket · 9 yerde
+Kalıp
+
+=== b10-117 · başlık
+Swiral · 15 × 5,2 cm · ~206 g
+
+=== b10-118 · başlık
+Pillar Soy Wax 192,5 g
+
+=== b10-119 · başlık
+Yeşil Çay 8,1 g · Sandal Wood 5,4 g
+
+=== b10-120 · başlık
+Mumlanmış ince fitil · yeşil + bir tane kahverengi
+
+=== b10-121 · madde
+Yeşile tek bir kahverengi tane ekleyerek koyu orman yeşilini yakalayın.
+
+=== b10-122 · madde
+Esans formülü Yeşil Çay %60, Sandal Wood %40.
+
+=== b10-123 · madde
+Standart kalıp akışıyla dökün; ikinci döküm için %10 fazla eritin.
+
+=== b10-124 · reçete püf noktası
+<b>Sırrı:</b> Dalgalı formlarda kabarcıklar girintilere takılır. Dökümden hemen sonra kalıbın dışına her yönden hafifçe vurun.
+
+=== b10-125 · reçete numarası
+Reçete 09 / 16
+
+=== b10-126 · ara başlık
+Çilek <em>Rüyası</em>
+
+=== b10-127 · reçete etiketi
+Sevgililer Günü
+
+=== b10-128 · başlık
+Kalp · ~96 g
+
+=== b10-129 · başlık
+Pillar Soy Wax 88,9 g
+
+=== b10-130 · başlık
+Çilek 5,0 g · Vanilya 2,1 g
+
+=== b10-131 · başlık
+Mumlanmış ince fitil · pembe + bir tane kırmızı
+
+=== b10-132 · madde
+Pembe zemine bir tane kırmızı ekleyerek daha canlı bir ton elde edin.
+
+=== b10-133 · madde
+Esans formülü Çilek %70, Vanilya %30.
+
+=== b10-134 · madde
+İki kalbi bir kutuda sunun: Sevgililer Günü için son döküm 31 Ocak.
+
+=== b10-135 · reçete püf noktası
+<b>Sırrı:</b> Çilek tek başına keskin olabilir; vanilya onu yuvarlar. Kalbin sivri ucu ılıkken kopar: üç işareti bekleyin.
+
+=== b10-136 · fotoğraf açıklaması
+Açık şeftaliden koyu kırmızıya ombre geçişli nervürlü sütun mum
+
+=== b10-137 · reçete numarası
+Reçete 10 / 16
+
+=== b10-138 · ara başlık
+Gün Batımı <em>Ombre</em>
+
+=== b10-139 · reçete zorluk düzeyi · 2 yerde
+İleri
+
+=== b10-140 · reçete etiketi
+Katmanlı
+
+=== b10-141 · başlık
+Orta Boy Desenli Sütun · 14 × 6 cm · ~297 g
+
+=== b10-142 · başlık
+Pillar Soy Wax 277,6 g
+
+=== b10-143 · başlık
+Mango 9,7 g · Vanilya 9,7 g
+
+=== b10-144 · başlık
+Mumlanmış ince fitil · sarı → turuncu → kırmızı
+
+=== b10-145 · madde
+Wax'ı (+%10) eritip esansı ekleyin, sonra üç pota bölün: birini sarı, birini turuncu, birini kırmızı boyayın.
+
+=== b10-146 · madde
+Kalıpta ilk dökülen renk mumun tepesinde görünür: önce <strong>sarıyı</strong> dökün.
+
+=== b10-147 · madde
+Yüzey parmak izi bırakmayacak kadar tutunca turuncuyu, sonra kırmızıyı dökün (Bölüm 6.1).
+
+=== b10-148 · reçete püf noktası
+<b>Sırrı:</b> Her katmanı bir öncekinden birkaç derece düşük sıcaklıkta dökün; geçiş yumuşar ama renkler karışmaz.
+
+=== b10-149 · fotoğraf açıklaması
+Krem zemin üzerinde turuncu ve kahverengi mermer damarlı nervürlü uzun sütun mum
+
+=== b10-150 · reçete numarası
+Reçete 11 / 16
+
+=== b10-151 · ara başlık
+Mermer <em>Sütun</em>
+
+=== b10-152 · reçete etiketi
+Mermer
+
+=== b10-153 · başlık
+Büyük Desenli Sütun · 21 × 6 cm · ~457 g
+
+=== b10-154 · başlık
+Pillar Soy Wax 427,1 g
+
+=== b10-155 · başlık
+Vanilya 17,9 g · Kahve 12,0 g
+
+=== b10-156 · başlık
+Mumlanmış ince fitil · beyaz zemin + kahverengi ve turuncu damar
+
+=== b10-157 · madde
+Wax'ın büyük kısmını çok az beyazla boyayın; küçük bir kısmını ayrı kapta kahverengi, bir kısmını turuncu yapın.
+
+=== b10-158 · madde
+Damar renklerini ana wax'a birkaç noktadan damlatın, şişle yalnızca iki kez çevirin ve hemen dökün (Bölüm 6.3).
+
+=== b10-159 · madde
+Uzun kalıpta ikinci döküm neredeyse her zaman gerekir; %10 payı ayırın.
+
+=== b10-160 · reçete püf noktası
+<b>Sırrı:</b> Az karıştırmak doğal damar verir. Emin değilseniz durun; fazla karıştırılan mermer düz bir pastel renge döner.
+
+=== b10-161 · reçete numarası
+Reçete 12 / 16
+
+=== b10-162 · ara başlık
+Öğretmene <em>Teşekkür</em>
+
+=== b10-163 · reçete etiketi
+12'li set
+
+=== b10-164 · reçete etiketi
+Öğretmenler Günü
+
+=== b10-165 · başlık
+Mini Bubble · 12 × ~47 g
+
+=== b10-166 · başlık
+Pillar Soy Wax 532 g (+%10: 585 g eritin)
+
+=== b10-167 · etiket
+Esans · %6
+
+=== b10-168 · başlık
+Sandal Wood 32 g (pay dâhil 35 g)
+
+=== b10-169 · başlık
+12 × ~7 cm ince fitil · krem: bir tane kahverengi
+
+=== b10-170 · madde
+12 × 47 g = 564 g toplam; %6 için 564 ÷ 1,06 = 532 g wax, 32 g esans.
+
+=== b10-171 · madde
+Tek kalıpla 12 döküm uzun sürer; mümkünse birkaç Mini Bubble kalıbıyla turlar hâlinde çalışın.
+
+=== b10-172 · madde
+En geç 10 Kasım'da dökün, 20–23 Kasım'da şeffaf kutu ya da kraft kutuda paketleyin.
+
+=== b10-173 · reçete püf noktası
+<b>Sırrı:</b> Sınıfta herkes bir bubble seçsin, kartı çocuklar yazsın; eritme, esans ve döküm yetişkinde kalsın. Hafif koku (%6) öğretmen masası için idealdir.
+
+=== b10-174 · reçete numarası
+Reçete 13 / 16
+
+=== b10-175 · ara başlık
+Kozalak <em>& Palamut</em>
+
+=== b10-176 · reçete etiketi
+Kış
+
+=== b10-177 · reçete etiketi
+İkili set
+
+=== b10-178 · başlık
+Kozalak M2 · ~106 g · Meşe Palamudu · ~145 g
+
+=== b10-179 · başlık
+Pillar Soy Wax 99,1 g + 135,5 g
+
+=== b10-180 · başlık
+Elmalı Tarçın 6,9 g + 9,5 g
+
+=== b10-181 · başlık
+İnce fitil · kahverengi (kozalak), yeşil + kahverengi (palamut)
+
+=== b10-182 · madde
+İki ayrı pot hazırlayın: kozalak için kahverengi, palamut için yeşile çalan açık kahverengi (ya da boyasız krem).
+
+=== b10-183 · madde
+Pulların arasındaki ince detaylar için dökümden sonra kalıba her yönden vurun.
+
+=== b10-184 · madde
+Çıkarırken pulları destekleyerek kalıbı sıyırın; fitilden çekmeyin.
+
+=== b10-185 · reçete püf noktası
+<b>Sırrı:</b> Kış Mumları Seti'nin iki kalıbı; ürün sayfasına göre 1 kg wax ile her kalıptan yaklaşık dörder mum çıkar. İkinci döküm payı bu sayıyı azaltabilir. Kahverengi kozalak, boyasız krem bir palamutla yan yana çok şık durur.
+
+=== b10-186 · reçete numarası
+Reçete 14 / 16
+
+=== b10-187 · ara başlık
+Yılbaşı <em>Ağacı</em>
+
+=== b10-188 · reçete etiketi
+Yılbaşı
+
+=== b10-189 · reçete etiketi
+Narenciye-baharat
+
+=== b10-190 · başlık
+Yılbaşı Ağacı M1 · ~157 g
+
+=== b10-191 · başlık
+Pillar Soy Wax 145 g (+%10: 160 g)
+
+=== b10-192 · başlık
+Mandalina 7 g · Zencefil 5 g (+%10 payla 7,7 + 5,1 g)
+
+=== b10-193 · başlık
+İnce fitil · yeşil + bir tane kahverengi
+
+=== b10-194 · madde
+Fitil deliğini kalın iğneyle zorlamadan açın; fitili geçirip tutucuyla ortalayın, dışarıyı bantlayın.
+
+=== b10-195 · madde
+Birkaç yeşil ve bir kahverengi taneyle koyu yeşili yakalayın; beyaz tabakta kontrol edin.
+
+=== b10-196 · madde
+Genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) dökün, kalıba vurun; çökme olursa ince bir kat ekleyin.
+
+=== b10-197 · madde
+Dalları destekleyerek kalıbı dışa sıyırın.
+
+=== b10-198 · reçete püf noktası
+<b>Sırrı:</b> Küçük Yılbaşı Ağacı (~59 g), Kozalak ve Kızak ile üçlü bir set (yaklaşık 204 g) yapın. Bu harman yerine Elmalı Tarçın da kullanabilirsiniz.
+
+=== b10-199 · reçete numarası
+Reçete 15 / 16
+
+=== b10-200 · ara başlık
+Akşam Yemeği <em>Şamdanları</em>
+
+=== b10-201 · reçete etiketi
+Kokusuz
+
+=== b10-202 · reçete etiketi
+Kesik kalıp
+
+=== b10-203 · reçete etiketi
+Şamdan
+
+=== b10-204 · başlık
+Şamdan M1 · 2 × ~63 g
+
+=== b10-205 · başlık
+Pillar Soy Wax 126 g (+%10: 139 g)
+
+=== b10-206 · etiket
+Esans
+
+=== b10-207 · başlık
+Yok · yemek masası için kokusuz
+
+=== b10-208 · başlık
+İnce fitil · beyaz ya da bordo
+
+=== b10-209 · madde
+Şamdan M1 kesik gelir: kesmeyin, dökümden önce kesik boyunca para lastiği ya da koli bandıyla sıkıca sarın.
+
+=== b10-210 · madde
+Kalıbı bir bardak içinde dik tutun; fitili gerin ve ortalayın.
+
+=== b10-211 · madde
+Genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) ince akışla dökün, kalıba vurun. Mum hazır olunca bandı açın, kesiği aralayıp kalıbı sıyırın.
+
+=== b10-212 · reçete püf noktası
+<b>Sırrı:</b> Yemek masasında koku, yemeğin kokusuyla yarışır; şamdan mumları kokusuz dökülür. Beyaz ve bordo bir çift, her sofraya yakışır.
+
+=== b10-213 · reçete numarası
+Reçete 16 / 16
+
+=== b10-214 · ara başlık
+Lavanta <em>Wax Melt</em>
+
+=== b10-215 · reçete etiketi
+Fitilsiz
+
+=== b10-216 · reçete etiketi
+Buhurdanlık
+
+=== b10-217 · başlık
+Bulut · 6 × ~47 g
+
+=== b10-218 · başlık
+Pillar Soy Wax 256,4 g
+
+=== b10-219 · etiket
+Esans · %10
+
+=== b10-220 · başlık
+Lavanta 15,4 g · Bergamot 10,3 g
+
+=== b10-221 · başlık
+Fitil yok · mor, birkaç tane (pastel lila)
+
+=== b10-222 · madde
+6 × 47 g = 282 g toplam; %10 için 282 ÷ 1,10 = 256,4 g wax, 25,6 g esans.
+
+=== b10-223 · madde
+80–85 °C'ye ısıtın, boyayı ekleyin, ocaktan alıp esansı 1–2 dk karıştırın; genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) ince akışla dökün.
+
+=== b10-224 · madde
+Donunca kenardan esneterek çıkarın; kapalı kutuda en az 24 saat, en iyi koku için 1–2 hafta dinlendirin.
+
+=== b10-225 · reçete püf noktası
+<b>Sırrı:</b> Uyarı etiketini kutu kapağının içine koyun. Wax melt'e asla yiyecek görünümü vermeyin.
+
+=== b10-226 · başlık
+EK · Atölye <em>defteri</em>

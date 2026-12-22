@@ -1,0 +1,602 @@
+=== b07-001 · üst çubukta kısa bölüm adı
+Sorun Giderme
+
+=== b07-002 · üst etiket
+Sorun Giderme Atlası
+
+=== b07-003 · BÖLÜM BAŞLIĞI
+Her kusurun bir <em>adı</em> var
+
+=== b07-004 · bölüm girişi
+Mum yapımında sorun yaşamak başarısızlık değil, sürecin parçasıdır. İyi haber şu: hemen her sorunun tanınabilir bir belirtisi, bilinen bir sebebi ve net bir çözümü vardır. Bu bölümü bir sözlük gibi kullanın.
+
+=== b07-005 · madde
+Önce sorunun soğurken mi, yanarken mi ortaya çıktığını belirleyin.
+
+=== b07-006 · madde
+Her denemede yalnızca tek bir değişkeni değiştirin.
+
+=== b07-007 · madde
+Çukur ikinci dökümle, tünel doğru ilk yakışla çözülür.
+
+=== b07-008 · madde
+Frosting ve camdaki ıslak lekeler görseldir; yanışı etkilemez.
+
+=== b07-009 · ALT BAŞLIK
+Teşhisin <em>mantığı</em>
+
+=== b07-010 · paragraf
+Bir sorunla karşılaştığınızda önce şu soruyu sorun: <strong>Sorun mum soğurken mi, yoksa yanarken mi ortaya çıktı?</strong> Soğurken oluşan sorunlar (çukur, kabarcık, çatlak, frosting) döküm ve soğumayla ilgilidir. Yanarken oluşanlar (tünel, is, mantar) ise fitil ve yakma koşullarıyla ilgilidir. İki farklı belirtiye aynı işlemi uygulamak doğru sonucu vermez.
+
+=== b07-011 · ekran okuyucu etiketi
+Sağlıklı yanma, tünelleşme ve mantarlaşan fitil karşılaştırması
+
+=== b07-012 · şema yazısı · Şekil 7.1 · en çok ~37 karakter
+Sağlıklı
+
+=== b07-013 · şema yazısı · Şekil 7.1 · en çok ~41 karakter
+Tünelleşme
+
+=== b07-014 · şema yazısı · Şekil 7.1 · en çok ~35 karakter
+Mantar · is
+
+=== b07-015 · şekil yazısı
+<b>Şekil 7.1</b> Sağlıklı yanmada havuz kenara ulaşır. Tünelde fitil ortadan iner, kenarda wax duvarı kalır. Mantarlaşan fitilde alev büyür, uç kararır, cam islenir.
+
+=== b07-016 · paragraf
+Bir seferde tek bir değişkeni değiştirin. Sonucu not edin, sonra bir sonraki adıma geçin. Aynı anda fitili, esansı ve sıcaklığı değiştirirseniz hangisinin işe yaradığını bilemezsiniz.
+
+=== b07-017 · arama kutusu ipucu
+Belirti yazın: çukur, is, kokmuyor, yapışıyor…
+
+=== b07-018 · ekran okuyucu etiketi
+Sorun ara
+
+=== b07-019 · arama sonucu yok mesajı
+Bu aramayla eşleşen sorun bulunamadı. Daha kısa bir kelime deneyin ya da Tablo 7.1'e bakın.
+
+=== b07-020 · ALT BAŞLIK
+Döküm ve yüzey <em>sorunları</em>
+
+=== b07-021 · arama sözcükleri
+çukur çökme çöktü ortası fitil çevresi boşluk sinkhole ikinci döküm
+
+=== b07-022 · sorun kartı başlığı
+Fitil çevresinde çökme, çukur<small>Soğurken ortaya çıkar</small>
+
+=== b07-023 · sorun kartı etiketi · 12 yerde
+Belirti
+
+=== b07-024 · paragraf
+Fitilin etrafında çukur ya da yüzeyin altında gizli boşluk.
+
+=== b07-025 · sorun kartı etiketi · 24 yerde
+Neden olur?
+
+=== b07-026 · paragraf
+Wax soğurken büzülür; en son donan yer fitil çevresidir. Çok sıcak döküm, hızlı soğuma ve hapsolan hava çukuru büyütür. Parafin sütunlarda neredeyse her zaman görülür.
+
+=== b07-027 · sorun kartı etiketi · 24 yerde
+Nasıl düzelir?
+
+=== b07-028 · paragraf
+Kalıpta: kalın mumlarda havalandırma delikleri açın, ayırdığınız wax'ı ~3 °C sıcak ısıtıp yalnızca ilk seviyeye kadar ikinci döküm yapın. Kavanozda: çukuru şişle delip yaklaşık 3 mm'lik ince bir kat sıcak wax dökün.
+
+=== b07-029 · sorun kartı etiketi · 22 yerde
+Önlemek için
+
+=== b07-030 · paragraf
+Baştan aynı partiden %10 wax ayırın; döküm sıcaklığına uyun; 20–24 °C'de yavaş soğutun, buzdolabına koymayın.
+
+=== b07-031 · arama sözcükleri
+hava kabarcığı delik kabarcık gözenek tabanda delik
+
+=== b07-032 · sorun kartı başlığı
+Hava kabarcıkları, delikler<small>Yüzeyde ya da tabanda</small>
+
+=== b07-033 · paragraf
+Yüzeyde küçük delikler, tabanda boşluklar; desen net çıkmamış.
+
+=== b07-034 · paragraf
+Hızlı karıştırma, yüksekten ya da hızlı döküm, çok soğuk döküm, kalıpta kalan su damlası.
+
+=== b07-035 · paragraf
+Isı tabancası ya da saç kurutma makinesiyle yüzeyi kısa, dairesel hareketlerle eritin. Görünür yüzdeki derin kusurda mumu eritip yeniden dökün.
+
+=== b07-036 · paragraf
+Yavaş karıştırın, kalıbın kenarından ince akışla dökün, dökümden sonra kalıba hafifçe vurun, kalıbın tamamen kuru olduğundan emin olun.
+
+=== b07-037 · arama sözcükleri
+frosting beyaz kristal buzlanma beyazlık lekeler soya
+
+=== b07-038 · sorun kartı başlığı
+Frosting (beyaz kristaller)<small>Soya wax'ta</small>
+
+=== b07-039 · paragraf
+Yüzeyde ve kenarlarda beyaz, kristalimsi, buzlu bir görünüm.
+
+=== b07-040 · paragraf
+Soya wax'ın doğal kristalleşmesi. Sert karıştırma, hızlı soğuma, sıcaklık dalgalanması ve çok sıcak döküm belirginleştirir.
+
+=== b07-041 · paragraf
+Görseldir; kokuyu ve yanışı etkilemez. Yüzeyi ısı tabancasıyla kısaca ısıtmak görünümü düzeltebilir.
+
+=== b07-042 · paragraf
+Yavaş karıştırın, kabı 38 °C'nin altında ılıtın, döküm sıcaklığını 3 °C'lik adımlarla düşürüp deneyin, 21–24 °C'de soğutun. %100 soyada tamamen önlenemez; saflığın kanıtı da değildir.
+
+=== b07-043 · arama sözcükleri
+ıslak leke cam kenarı wet spot hava boşluğu camdan ayrılma yapışmıyor
+
+=== b07-044 · sorun kartı başlığı
+Camda ıslak görünümlü lekeler<small>Kavanoz ve bardak mumlarında</small>
+
+=== b07-045 · paragraf
+Cam kenarında ıslak gibi görünen, wax'ın camdan ayrıldığı bölgeler.
+
+=== b07-046 · paragraf
+Büzülen wax'ın camdan ayrılması; soğuk cam ve düzensiz soğuma.
+
+=== b07-047 · paragraf
+Yanışı etkilemez. Mevcut mumda düzeltmesi zordur; etiket ya da buzlu cam gizler.
+
+=== b07-048 · paragraf
+Kabı dökümden önce yaklaşık 38 °C'ye ılıtın, yavaş dökün, kavanozları aralarında 10 cm bırakarak tel ızgarada ve 20 °C'nin üzerindeki bir odada soğutun.
+
+=== b07-049 · arama sözcükleri
+pürüzlü yüzey topaklı engebeli mat yüzey bozuk
+
+=== b07-050 · sorun kartı başlığı
+Pürüzlü, engebeli yüzey
+
+=== b07-051 · paragraf
+Üst yüzey dalgalı, topaklı ya da gözenekli.
+
+=== b07-052 · paragraf
+Çok soğuk döküm (wax eridiği anda dökülmüş) ya da soğuk oda.
+
+=== b07-053 · paragraf
+Yüzeyi ısı tabancasıyla eritin ya da yaklaşık 3 mm'lik ince bir üst kat dökün.
+
+=== b07-054 · paragraf
+Döküm sıcaklığını 3–6 °C artırın; 20–22 °C'lik bir odada çalışın.
+
+=== b07-055 · arama sözcükleri
+çatlak çatladı yarık dondurucu buzdolabı
+
+=== b07-056 · sorun kartı başlığı
+Çatlaklar
+
+=== b07-057 · paragraf
+Yüzeyde ya da gövdede çatlaklar; özellikle kalıp ve sütun mumlarında.
+
+=== b07-058 · paragraf
+Dondurucu, buzdolabında soğutma, soğuk mermer tezgâh, cereyan; dipte kalan hava cebi.
+
+=== b07-059 · paragraf
+İnce çatlakları ısı tabancasıyla kapatın; derin çatlakta şişle açıp ~3 mm sıcak wax dökün ya da mumu eritip yeniden dökün.
+
+=== b07-060 · paragraf
+Mumu oda sıcaklığında yavaş soğutun; dökümden sonra 48 saat boyunca 18–25 °C'de sabit tutun. Dondurucu asla.
+
+=== b07-061 · arama sözcükleri
+terleme yağ damlacık yüzeyde yağ esans sızması
+
+=== b07-062 · sorun kartı başlığı
+Terleme (yüzeyde yağ)
+
+=== b07-063 · paragraf
+Yüzeyde yağlı damlacıklar, parlak ıslak film.
+
+=== b07-064 · paragraf
+Fazla esans, soğuk wax'a eklenen esans, sıcaklık dalgalanması, mum için üretilmemiş koku yağı.
+
+=== b07-065 · paragraf
+Yağı kâğıt havluyla alın, yüzeyi ısı tabancasıyla kısaca eritin; esans wax'a geri karışır.
+
+=== b07-066 · paragraf
+Esansı %6–10 (parafin sütunda %4–6) aralığında tutun, 80–85 °C'de ekleyin, mumları 18–25 °C'de saklayın.
+
+=== b07-067 · arama sözcükleri
+basamak çizgi katman çizgisi mat leke halka parafin soğuk
+
+=== b07-068 · sorun kartı başlığı
+Basamak çizgileri, mat lekeler<small>Kalıp mumlarında</small>
+
+=== b07-069 · paragraf
+Mumun gövdesinde yatay halkalar, katman katman donmuş görünüm, mat bölgeler.
+
+=== b07-070 · paragraf
+Wax çok soğuk dökülmüş; kalıp soğuk zeminde durmuş.
+
+=== b07-071 · paragraf
+Sonradan düzelmez; mumu eritip yeniden dökün.
+
+=== b07-072 · paragraf
+Döküm sıcaklığını birkaç derece artırın; kalıbı soğuk mermer ya da metal yüzeye koymayın.
+
+=== b07-073 · arama sözcükleri
+renk noktası benek tane erimemiş boya
+
+=== b07-074 · sorun kartı başlığı
+Renkli noktalar, benekler
+
+=== b07-075 · paragraf
+Mumun içinde ya da yüzeyinde koyu noktalar.
+
+=== b07-076 · paragraf
+Granül boya tamamen erimemiş.
+
+=== b07-077 · paragraf
+Mumu yeniden eritip boyayı tamamen çözün.
+
+=== b07-078 · paragraf
+Boyayı 80–85 °C'de ekleyin, potun dibinde tane kalmayana kadar karıştırın.
+
+=== b07-079 · ALT BAŞLIK
+Kalıp <em>sorunları</em>
+
+=== b07-080 · arama sözcükleri
+kalıptan çıkmıyor yapışıyor yapıştı zor çıkıyor
+
+=== b07-081 · sorun kartı başlığı
+Mum kalıptan çıkmıyor, yapışıyor
+
+=== b07-082 · paragraf
+Mum tam soğumamış; kavanoz wax'ı (yumuşak) ya da jel kullanılmış; esans çok yüksek; kalıp kirli ya da nemli; çok soğuk döküm katman katman donmuş.
+
+=== b07-083 · paragraf
+Biraz daha bekleyin, kalıbın ağzını esnetip hava girmesini sağlayın. Bırakmıyorsa kalıbı buzdolabında yaklaşık 5 dakika bekletin. Dondurucu asla.
+
+=== b07-084 · paragraf
+Pillar Soy Wax ya da %10 stearik asitli parafin kullanın; kalıpta esansı %6–8'de tutun; genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) dökün; kalıbı her dökümden sonra temizleyip kurulayın. Çok zorlayan kesiksiz kalıbı bir sonraki dökümden önce, boşken arka ya da yan yüzünden maket bıçağıyla kesebilir, dökümden önce kesik boyunca para lastiği ya da koli bandıyla sarabilirsiniz (Bölüm 3.3).
+
+=== b07-085 · arama sözcükleri
+kırıldı kopan uç kırılma ince parça
+
+=== b07-086 · sorun kartı başlığı
+Mum kırıldı, ince uç koptu
+
+=== b07-087 · paragraf
+İçi hâlâ ılıkken çıkarılmış; mum çekilerek çıkarılmış; yumuşak wax.
+
+=== b07-088 · paragraf
+Mumu eritip yeniden dökün. Ilık wax'la yapıştırmak temiz sonuç vermez.
+
+=== b07-089 · paragraf
+Üç işareti bekleyin (kalıp ılık değil, taban sert, ikinci döküm donmuş); kalıbı mumun üzerinden sıyırın, ince bölgeleri destekleyin.
+
+=== b07-090 · arama sözcükleri
+dikiş izi kesik izi çizgi
+
+=== b07-091 · sorun kartı başlığı
+Kesik yerinde çizgi (dikiş izi)
+
+=== b07-092 · paragraf
+Kesik kenarları tam hizalanmamış ya da lastik aşırı sıkılmış.
+
+=== b07-093 · paragraf
+İnce çizgiyi ılık bir bez ya da ısı tabancasıyla yumuşatın.
+
+=== b07-094 · paragraf
+Kenarları tam eşleştirin, lastiği ya da bandı dengeli ve aşırı sıkmadan sarın. Kesik her zaman arka ya da yan yüzde olsun.
+
+=== b07-095 · arama sözcükleri
+sızıntı akıyor kesikten sızma fitil deliği
+
+=== b07-096 · sorun kartı başlığı
+Kalıptan wax sızıyor
+
+=== b07-097 · paragraf
+Kesik kalıp yeterince sıkı sarılmamış ya da fitil deliği gereğinden büyük açılmış.
+
+=== b07-098 · paragraf
+Kesiği lastik ya da bantla yeniden sıkıca sarın; fitil deliğinin dışına yeni bir bant yapıştırın.
+
+=== b07-099 · paragraf
+Fitil deliğini fitil geçirme iğnesiyle, gereğinden büyük açmadan açın ve her dökümde aynı deliği kullanın. Kalıbı bir tepsi üzerinde dökün.
+
+=== b07-100 · arama sözcükleri
+yırtık kalıp yırtıldı eskidi sarardı esnemiyor
+
+=== b07-101 · sorun kartı başlığı
+Kalıpta yırtık ya da yıpranma
+
+=== b07-102 · paragraf
+Mumun erken ya da ince yerinden çekilerek çıkarılması; sivri aletle kazıma; güneşte saklama.
+
+=== b07-103 · paragraf
+Küçük yırtıklar dökümü genellikle etkilemez. Büyüyen yırtıkta ya da kalıp esnekliğini kaybettiyse kalıbı yenileyin.
+
+=== b07-104 · paragraf
+Kalıbı sıyırarak çıkarın, ince bölgeleri zorlamayın; düz, serin ve güneşsiz bir rafta saklayın (Bölüm 3.9).
+
+=== b07-105 · ALT BAŞLIK
+Yanma <em>sorunları</em>
+
+=== b07-106 · fotoğraf açıklaması
+Söndürülmüş fitilden yükselen duman
+
+=== b07-107 · şekil yazısı
+<b>Şekil 7.2</b> Üflenerek söndürülen fitilin közü tüter ve duman yükselir. Söndürücü ya da fitil daldırma bu dumanı önler (Bölüm 8.3).
+
+=== b07-108 · arama sözcükleri
+tünel tünelleşme ortadan yanıyor kenarda wax kalıyor hafıza
+
+=== b07-109 · sorun kartı başlığı
+Tünelleşme
+
+=== b07-110 · paragraf
+Mum ortadan aşağı iniyor, kenarlarda kalın bir wax duvarı kalıyor.
+
+=== b07-111 · paragraf
+İlk yakış kısa tutulmuş (havuz kenara ulaşmadan söndürülmüş); fitil ince; cereyan; fazla esans.
+
+=== b07-112 · paragraf
+Hafif tünelde bir sonraki yakışta havuz kenara ulaşana kadar yakın (4 saati aşmadan). Derin tünelde cam kaplar için folyo yöntemini uygulayın (Bölüm 8.4).
+
+=== b07-113 · paragraf
+İlk yakışta her 2,5 cm çap için yaklaşık 1 saat yakın; sonraki üretimde bir boy güçlü fitil ya da iki fitil kullanın.
+
+=== b07-114 · arama sözcükleri
+is duman kararan cam siyah is titrek alev
+
+=== b07-115 · sorun kartı başlığı
+İs ve kararan cam
+
+=== b07-116 · paragraf
+Siyah duman, camın üst kısmında kararma, titrek alev.
+
+=== b07-117 · paragraf
+Eksik yanma: fitil uzun ya da mantarlı; ortamda cereyan; fitil kaba göre kalın; esans %10'un üzerinde; fazla ya da pigmentli boya; havuzda kibrit ya da fitil kırpıntısı.
+
+=== b07-118 · paragraf
+Mumu söndürüp soğutun, fitili 0,5 cm'ye kesin ve karbon topunu alın; cereyanı kesin; havuzdaki kırpıntıları çıkarın; yeniden yakıp alevin sakinleştiğini görün.
+
+=== b07-119 · paragraf
+Kendi mumunuzsa bir boy ince fitil, esans en fazla %10, boya 1 kg'a en fazla 1 g. Soya isi beyazımsı, parafin isi siyah olur; ikisi de doğru fitille önlenir.
+
+=== b07-120 · arama sözcükleri
+mantar mantarlaşma karbon topu fitil ucu kararıyor
+
+=== b07-121 · sorun kartı başlığı
+Mantarlaşma (fitil ucunda karbon topu)
+
+=== b07-122 · paragraf
+Fitil yakabileceğinden fazla yakıt alıyor: kalın fitil, fazla esans ya da boya.
+
+=== b07-123 · paragraf
+Mum soğuyunca topağı kırın, fitili 5–6 mm'ye kesin.
+
+=== b07-124 · paragraf
+Bir boy ince fitil; esans ve boyayı azaltın. Bazı pamuk fitillerde hafif mantar normaldir; alev sakinse sorun yoktur.
+
+=== b07-125 · arama sözcükleri
+alev boğuluyor sönüyor küçük alev sönme
+
+=== b07-126 · sorun kartı başlığı
+Alev küçülüyor, boğuluyor ya da sönüyor
+
+=== b07-127 · paragraf
+Fitil çok ince; esans ya da boya yükü fazla; havuza mika veya süs karışmış; fitil çok kısa kesilmiş.
+
+=== b07-128 · paragraf
+Havuzdaki yabancı maddeyi alın; fitili 5 mm'den kısa kesmeyin. Alev çok küçükse yakmadan önce fitili biraz uzun bırakın.
+
+=== b07-129 · paragraf
+Bir boy güçlü fitil; esansı %10'un altında tutun; mumun içine mika ya da sim koymayın.
+
+=== b07-130 · arama sözcükleri
+büyük alev yüksek alev titrek hızlı eriyor derin havuz
+
+=== b07-131 · sorun kartı başlığı
+Alev çok büyük, havuz çok derin
+
+=== b07-132 · paragraf
+Alev 5 cm'yi aşıyor, havuz 13 mm'den derin, mum hızlı eriyor, cam aşırı ısınıyor.
+
+=== b07-133 · paragraf
+Fitil kabın çapına göre kalın ya da uzun.
+
+=== b07-134 · paragraf
+Mumu hemen söndürün. Soğuyunca fitili 0,5 cm'ye kısaltıp karbon topunu alın ve yeniden yakın. Alev yine büyüyor ya da cam aşırı ısınıyorsa mumu kullanmayın.
+
+=== b07-135 · paragraf
+Sonraki üretimde bir boy ince fitil seçin ve yanma testiyle doğrulayın.
+
+=== b07-136 · arama sözcükleri
+dalgalı yanma tek taraflı eğri yanma cereyan
+
+=== b07-137 · sorun kartı başlığı
+Tek taraflı, dalgalı yanma
+
+=== b07-138 · paragraf
+Hava akımı (cereyan, klima, kapı) ya da fitilin merkezde olmaması.
+
+=== b07-139 · paragraf
+Cereyanın kaynağını kesin (pencere, kapı, klima, vantilatör). Mumu başka yere almanız gerekiyorsa önce söndürün ve wax donana kadar bekleyin. Fitil eğikse söndürdükten hemen sonra, wax henüz yumuşakken nazikçe ortaya doğrultun.
+
+=== b07-140 · paragraf
+Fitili dökümde tutucuyla tam ortada sabitleyin; tutucuyu wax tamamen donana kadar çıkarmayın.
+
+=== b07-141 · arama sözcükleri
+söndürünce duman siyah duman üfleme köz
+
+=== b07-142 · sorun kartı başlığı
+Söndürünce siyah duman
+
+=== b07-143 · paragraf
+Üflenen fitilin közü tütmeye devam eder.
+
+=== b07-144 · paragraf
+Mum söndürücü ya da fitil daldırma yöntemini kullanın (Bölüm 8.3).
+
+=== b07-145 · ALT BAŞLIK
+Koku ve renk <em>sorunları</em>
+
+=== b07-146 · arama sözcükleri
+koku yok kokmuyor zayıf koku koku vermiyor
+
+=== b07-147 · sorun kartı başlığı
+Mum kokmuyor ya da zayıf kokuyor
+
+=== b07-148 · paragraf
+Az ya da ölçülmeden eklenmiş esans, soğuk wax'a ekleme, kısa dinlendirme, dar havuz, büyük oda.
+
+=== b07-149 · paragraf
+Önce 1–2 hafta bekletin. Sonraki dökümde 80–85 °C'de ekleyin, 2 dakika karıştırın, %8'e çıkın, gramla tartın. Ayrıntılı teşhis Tablo 5.2'de.
+
+=== b07-150 · arama sözcükleri
+sararma sarardı beyaz mum sarı vanilya renk değişti
+
+=== b07-151 · sorun kartı başlığı
+Beyaz mum sarardı
+
+=== b07-152 · paragraf
+Vanilin ve bazı narenciye notalarının oksitlenmesi, aşırı ısıtma, güneş ışığı.
+
+=== b07-153 · paragraf
+Geri dönmez. Görseldir, yanışı etkilemez. Krem ya da karamel tonla maskeleyin.
+
+=== b07-154 · paragraf
+Vanilyalı kokularda sıcak tonlar seçin; çok az beyaz boya kullanın; wax'ı 85 °C'nin üzerinde tutmayın; güneşten uzak saklayın (Bölüm 5.7).
+
+=== b07-155 · arama sözcükleri
+renk soldu solma açıldı güneş
+
+=== b07-156 · sorun kartı başlığı
+Renk soldu
+
+=== b07-157 · paragraf
+Güneş ve güçlü ışık; açık tonlar en hızlı solar.
+
+=== b07-158 · paragraf
+Solan mum eski hâline dönmez.
+
+=== b07-159 · paragraf
+Mumları kapaklı, karanlık ve serin yerde saklayın; vitrinde güneş almayan bir köşe seçin.
+
+=== b07-160 · ALT BAŞLIK
+Hızlı teşhis <em>tablosu</em>
+
+=== b07-161 · paragraf
+Aceleniz varsa belirtiden yola çıkın:
+
+=== b07-162 · sütun başlığı
+Gördüğünüz
+
+=== b07-163 · sütun başlığı
+Muhtemel sebep
+
+=== b07-164 · sütun başlığı
+İlk deneme
+
+=== b07-165 · hücre · sütun: Gördüğünüz
+Ortada çukur (soğurken)
+
+=== b07-166 · hücre · sütun: Muhtemel sebep
+Büzülme, sıcak döküm
+
+=== b07-167 · hücre · sütun: İlk deneme
+~3 °C sıcak ikinci döküm
+
+=== b07-168 · hücre · sütun: Gördüğünüz
+Ortadan tünel (yanarken)
+
+=== b07-169 · hücre · sütun: Muhtemel sebep
+Kısa ilk yakış, ince fitil
+
+=== b07-170 · hücre · sütun: İlk deneme
+Havuz kenara ulaşana dek yak
+
+=== b07-171 · hücre · sütun: Gördüğünüz
+Siyah is
+
+=== b07-172 · hücre · sütun: Muhtemel sebep
+Uzun fitil, cereyan
+
+=== b07-173 · hücre · sütun: İlk deneme
+Fitili 0,5 cm'ye kes
+
+=== b07-174 · hücre · sütun: Gördüğünüz
+Alev boğuluyor
+
+=== b07-175 · hücre · sütun: Muhtemel sebep
+İnce fitil, fazla yük
+
+=== b07-176 · hücre · sütun: İlk deneme
+Güçlü fitil, esansı azalt
+
+=== b07-177 · hücre · sütun: Gördüğünüz
+Beyaz kristaller
+
+=== b07-178 · hücre · sütun: Muhtemel sebep
+Frosting (doğal)
+
+=== b07-179 · hücre · sütun: İlk deneme
+Müdahale gerekmez
+
+=== b07-180 · hücre · sütun: Gördüğünüz
+Camda ıslak leke
+
+=== b07-181 · hücre · sütun: Muhtemel sebep
+Soğuk cam
+
+=== b07-182 · hücre · sütun: İlk deneme
+Kabı ~38 °C ılıt
+
+=== b07-183 · hücre · sütun: Gördüğünüz
+Pürüzlü yüzey
+
+=== b07-184 · hücre · sütun: Muhtemel sebep
+Soğuk döküm
+
+=== b07-185 · hücre · sütun: İlk deneme
+Sıcaklığı 3–6 °C artır
+
+=== b07-186 · hücre · sütun: Gördüğünüz
+Çatlak
+
+=== b07-187 · hücre · sütun: Muhtemel sebep
+Hızlı soğuma
+
+=== b07-188 · hücre · sütun: İlk deneme
+Oda sıcaklığında soğut
+
+=== b07-189 · hücre · sütun: Gördüğünüz
+Yüzeyde yağ
+
+=== b07-190 · hücre · sütun: Muhtemel sebep
+Fazla ya da soğuk esans
+
+=== b07-191 · hücre · sütun: İlk deneme
+%6–10, 80–85 °C'de ekle
+
+=== b07-192 · hücre · sütun: Gördüğünüz
+Kalıptan çıkmıyor
+
+=== b07-193 · hücre · sütun: Muhtemel sebep
+Erken / yumuşak wax
+
+=== b07-194 · hücre · sütun: İlk deneme
+Bekle, 5 dk buzdolabı
+
+=== b07-195 · hücre · sütun: Gördüğünüz
+Kokmuyor
+
+=== b07-196 · hücre · sütun: Muhtemel sebep
+Dinlenme, ekleme sıcaklığı
+
+=== b07-197 · hücre · sütun: İlk deneme
+1–2 hafta bekle
+
+=== b07-198 · hücre · sütun: Gördüğünüz
+Sarardı
+
+=== b07-199 · hücre · sütun: Muhtemel sebep
+Vanilin, ısı, güneş
+
+=== b07-200 · hücre · sütun: İlk deneme
+Sıcak ton seç
+
+=== b07-201 · tablo yazısı
+<b>Tablo 7.1</b> Hızlı teşhis. Her başarısız mum, bir sonraki mumunuz için ücretsiz bir derstir.

@@ -1,0 +1,32 @@
+=== kapanis-001 · ekran okuyucu etiketi
+Kapanış
+
+=== kapanis-002 · BAŞLIK
+Işığınız <em>bol</em> olsun
+
+=== kapanis-003 · paragraf
+Bu kitabı bitirdiniz, ama asıl yolculuk şimdi başlıyor. Öğrendiğiniz her şey ilk mumunuzu döktüğünüzde, ilk kokunuzu harmanladığınızda ve ilk satışınızı yaptığınızda anlam kazanacak. Mükemmeli beklemeyin; üretmeye devam edin. Ustalık her dökümde biraz daha büyür.
+
+=== kapanis-004 · paragraf
+Sorularınız için her zaman buradayız.
+
+=== kapanis-005 · düğme
+cagearts.com
+
+=== kapanis-006 · düğme
+hello@cagearts.com
+
+=== kapanis-007 · düğme
+WhatsApp · 0850 309 45 24
+
+=== kapanis-008 · küçük not
+Mum Yapımı — Sıfırdan Sanata · Sürüm 2.0.0 · © 2026 Cage Art Studio
+
+=== kapanis-009 · ekran okuyucu etiketi
+Başa dön
+
+=== kapanis-010 · bildirim
+Kaldığınız yerden devam edin
+
+=== kapanis-011 · düğme
+Devam et

@@ -1,0 +1,479 @@
+=== b02-001 · üst çubukta kısa bölüm adı
+İlk Mumunuz
+
+=== b02-002 · üst etiket
+İlk Mumunuz
+
+=== b02-003 · BÖLÜM BAŞLIĞI
+İlk mumunuzu <em>dökme</em> vakti
+
+=== b02-004 · bölüm girişi
+Teoriyi bir kenara bırakıp işe koyulma zamanı. Bu bölümde iki proje var: silikon kalıpta bir bubble mum ve cam bardakta kokulu bir soya mumu. İkisini de bitirdiğinizde mum yapımının tüm temel akışını öğrenmiş olacaksınız.
+
+=== b02-005 · madde
+Erime, ısıtma ve döküm üç ayrı aşamadır: soya wax <strong>80–85 °C</strong>'ye ısıtılır.
+
+=== b02-006 · madde
+Pillar Soy Wax genellikle <strong>55–65 °C</strong>'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz.
+
+=== b02-007 · madde
+Kavanoz mumu 55–60 °C'de dökülür; kabın kapasitesi wax + esans toplamıdır.
+
+=== b02-008 · madde
+Yakmadan önce <strong>en az 24 saat</strong> bekleyin; ilk yakışta erime havuzu kenara ulaşmalı.
+
+=== b02-009 · ALT BAŞLIK
+Önce <em>hazırlık</em>
+
+=== b02-010 · paragraf
+Mutfakta "her şey yerli yerinde" anlamına gelen bir ilke vardır: <em>mise en place</em>. Mum yapımında da aynısı geçerlidir. Ocağı yakmadan önce tüm malzemeyi tartın ve aletleri hazırlayın. Döküm başladığında elleriniz serbest olmalı, çünkü wax sizi beklemez.
+
+=== b02-011 · fotoğraf açıklaması
+Cam bardakların ortasına fitiller yerleştiriliyor
+
+=== b02-012 · şekil yazısı
+<b>Şekil 2.1</b> Hazırlık: kaplar temiz ve kuru, fitiller tam ortada. Döküm başladığında elleriniz serbest olmalı.
+
+=== b02-013 · kontrol listesi maddesi
+Çalışma alanı düz, sağlam ve ısıya dayanıklı; üstüne kâğıt ya da örtü serildi.
+
+=== b02-014 · kontrol listesi maddesi
+Pencere aralık, çocuklar ve evcil hayvanlar alanın dışında.
+
+=== b02-015 · kontrol listesi maddesi
+Wax, esans ve boya ayrı kaplarda gram gram tartıldı.
+
+=== b02-016 · kontrol listesi maddesi
+Kalıp ya da kap temiz ve <strong>tamamen kuru</strong>.
+
+=== b02-017 · kontrol listesi maddesi
+Fitil takıldı ve ortalandı; fitil tutucu yerinde.
+
+=== b02-018 · kontrol listesi maddesi
+Termometre, karıştırma çubuğu, kâğıt havlu ve ısı eldiveni el altında.
+
+=== b02-019 · kontrol listesi maddesi
+Kapak ya da yangın örtüsü ocağın yanında (asla su değil).
+
+=== b02-020 · ALT BAŞLIK
+Wax'ı <em>doğru</em> eritmek
+
+=== b02-021 · paragraf
+Eritme, mum yapımının en kritik ama en çok aceleye getirilen adımıdır. Akılda tutmanız gereken şey şu: <strong>erime, ısıtma ve döküm üç ayrı aşamadır.</strong> Wax eridiği anda dökülmez. Önce ısıtma sıcaklığına çıkarılır, boya ve esans eklenir, sonra döküm sıcaklığına kadar soğuması beklenir.
+
+=== b02-022 · ekran okuyucu etiketi
+Sıcaklık merdiveni: 80-85 derece eritme, boya ve esans; 55-65 derece kalıba döküm; 55-60 derece kavanoza döküm; 20-24 derece oda
+
+=== b02-023 · şema yazısı · Şekil 2.2 · en çok ~42 karakter
+80–85 °C
+
+=== b02-024 · şema yazısı · Şekil 2.2 · en çok ~79 karakter
+Isıtma · önce boya, sonra ocaktan alınca esans · 1–2 dk karıştır
+
+=== b02-025 · şema yazısı · Şekil 2.2 · en çok ~42 karakter
+55–65 °C
+
+=== b02-026 · şema yazısı · Şekil 2.2 · en çok ~76 karakter
+Silikon kalıba döküm (Pillar Soy Wax) · soğuk odada 70 °C'ye kadar
+
+=== b02-027 · şema yazısı · Şekil 2.2 · en çok ~9 karakter
+55–60 °C
+
+=== b02-028 · şema yazısı · Şekil 2.2 · en çok ~53 karakter
+Kavanoz / bardağa döküm (Golden Soya Wax)
+
+=== b02-029 · şema yazısı · Şekil 2.2 · en çok ~9 karakter
+20–24 °C
+
+=== b02-030 · şema yazısı · Şekil 2.2 · en çok ~55 karakter
+Oda: cereyansız, düz zeminde yavaş soğuma
+
+=== b02-031 · şekil yazısı
+<b>Şekil 2.2</b> Soya wax için sıcaklık merdiveni. Parafin ve jel değerleri Bölüm 4.4'tedir.
+
+=== b02-032 · fotoğraf açıklaması
+Ocak başında çelik potta eriyen wax'ın sıcaklığı dijital termometreyle ölçülüyor
+
+=== b02-033 · şekil yazısı
+<b>Şekil 2.3</b> Sıcaklık tahmin edilmez, ölçülür: termometrenin ucu wax'ın ortasında, kabın dibine değmeden.
+
+=== b02-034 · ara başlık
+Benmari ile adım adım
+
+=== b02-035 · adım/madde başlığı
+Su hazırlığı
+
+=== b02-036 · paragraf
+Tencereye potu yüzdürmeyecek kadar, birkaç parmak su koyun.
+
+=== b02-037 · adım/madde başlığı
+Wax'ı yerleştirin
+
+=== b02-038 · paragraf
+Gramla tarttığınız wax'ı ısıya dayanıklı çelik pota alıp suyun içine oturtun.
+
+=== b02-039 · adım/madde başlığı
+Orta ateşte ısıtın
+
+=== b02-040 · paragraf
+Su fokurdarsa ateşi kısın; azalırsa ılık su ekleyin. Ara ara yavaşça karıştırın.
+
+=== b02-041 · adım/madde başlığı
+Termometreyle izleyin
+
+=== b02-042 · paragraf
+Ucu wax'ın ortasında, dibe değmeden tutun. Hedef 80–85 °C. "Sıcak görünüyor" bir ölçü değildir.
+
+=== b02-043 · adım/madde başlığı
+Boya, sonra esans
+
+=== b02-044 · paragraf
+Hedef sıcaklıkta granül boyayı ekleyip tamamen eritin. Potu ocaktan alın, <strong>dibini kurulayın</strong> (damlayan su mumu lekeler), esansı ekleyip 1–2 dakika yavaşça karıştırın.
+
+=== b02-045 · adım/madde başlığı
+Döküm sıcaklığını bekleyin
+
+=== b02-046 · paragraf
+Wax'ın döküm aralığına inmesini termometreyle takip edin; sonra dökün.
+
+=== b02-047 · kutu etiketi
+İpucu · Kazan kullanıyorsanız
+
+=== b02-048 · paragraf
+Mum Eritme Kazanı'nı soya için 80–85 °C'ye, parafin için 85–88 °C'ye ayarlayın. İlk haftalarda kazanın gösterdiği değeri termometreyle doğrulayın. Gün sonunda kalan wax'ı kalıplara boşaltın, kazanı ılıkken kâğıt havluyla silin.
+
+=== b02-049 · kutu etiketi
+Yaygın bir hata
+
+=== b02-050 · paragraf
+"Soya wax 42 °C'de erir, 47 °C'de dökülür" bilgisi yanlıştır. Wax'ı eridiği anda, 45–50 °C'de dökmek en sık yapılan hatadır: yüzey pürüzlü, katmanlı ve lekeli çıkar, esans da wax'a bağlanamaz.
+
+=== b02-051 · ALT BAŞLIK
+Proje A: silikon kalıpta <em>bubble</em> mum
+
+=== b02-052 · paragraf
+İlk kalıp mumunuz için Büyük Bubble kalıbını örnek alıyoruz: sevilen, affedici ve kalıptan çıkarması keyifli bir form. Aynı adımlar tüm silikon kalıplarımız için geçerlidir; yalnızca gramajlar değişir.
+
+=== b02-053 · reçete numarası
+Proje A · Malzeme listesi
+
+=== b02-054 · ara başlık
+Büyük Bubble <em>mum</em>
+
+=== b02-055 · reçete zorluk düzeyi · 2 yerde
+Başlangıç
+
+=== b02-056 · reçete etiketi
+Silikon kalıp
+
+=== b02-057 · reçete etiketi
+Yaklaşık 135 g
+
+=== b02-058 · etiket · 2 yerde
+Wax
+
+=== b02-059 · başlık
+Pillar Soy Wax 138 g
+
+=== b02-060 · etiket · 2 yerde
+Esans · %8
+
+=== b02-061 · başlık
+11 g (ör. Lavanta)
+
+=== b02-062 · etiket · 2 yerde
+Boya
+
+=== b02-063 · başlık
+Birkaç tane granül (~0,1 g)
+
+=== b02-064 · etiket · 2 yerde
+Fitil
+
+=== b02-065 · başlık
+Mumlanmış ince fitil · ~12 cm
+
+=== b02-066 · küçük not
+Kalıp yaklaşık 135 g alır: 135 ÷ 1,08 ≈ 125 g wax + 10 g esans. İkinci döküm için %10 fazla wax eritiyoruz: 125 × 1,1 ≈ 138 g wax ve buna göre 11 g esans. Gerekenler: Büyük Bubble kalıbı, ahşap ip fitil tutucu, kalın iğne ya da fitil geçirme iğnesi, küçük bir bant, termometre, terazi.
+
+=== b02-067 · fotoğraf açıklaması
+Fitili ahşap çubukla ortalanmış silikon kalıba sıcak wax dökülüyor
+
+=== b02-068 · şekil yazısı
+<b>Şekil 2.4</b> Fitil ağızda ortalanmış ve gergin; wax kalıbın kenarından ince bir akışla dökülüyor.
+
+=== b02-069 · adım/madde başlığı
+Kalıbı hazırlayın
+
+=== b02-070 · paragraf
+Ilık sabunlu suyla yıkayın ve iç kısmı dâhil tamamen kurulayın. Kalıbı düz bir tepsiye koyun. Mum kalıpta <strong>ters dökülür</strong>: kalıbın ağzı mumun tabanı, dipteki fitil deliği ise mumun tepesi olur.
+
+=== b02-071 · adım/madde başlığı
+Fitili geçirin
+
+=== b02-072 · paragraf
+Fitil deliği kapalıysa kalın bir iğneyle yavaşça açın. Fitili kalıp boyundan birkaç santim uzun kesin ve iğneyle dipteki delikten içeri geçirin. Dışarıda kalan ucu küçük bir bant parçasıyla sabitleyin; bu sızıntıyı da önler.
+
+=== b02-073 · adım/madde başlığı
+Fitili ortalayın ve gerin
+
+=== b02-074 · paragraf
+Ağız tarafındaki ucu ahşap ip fitil tutucudan geçirin ve kalıbın ağzına yatırın. Fitil gergin ve tam ortada olmalı. Gevşek fitil kıvrılır, mum yamuk yanar; aşırı gerginlik ise kalıbın şeklini bozar.
+
+=== b02-075 · adım/madde başlığı · 2 yerde
+Wax'ı eritin
+
+=== b02-076 · paragraf
+138 g Pillar Soy Wax'ı benmaride 80–85 °C'ye ısıtın. Birkaç tane granül boyayı ekleyip eritin; beyaz tabakta tonu kontrol edin.
+
+=== b02-077 · adım/madde başlığı
+Esansı ekleyin
+
+=== b02-078 · paragraf
+Potu ocaktan alın, 11 g esansı ekleyin ve 1–2 dakika köpürtmeden, dibi sıyırarak karıştırın.
+
+=== b02-079 · adım/madde başlığı · 2 yerde
+Dökün
+
+=== b02-080 · paragraf
+Pillar Soy Wax genellikle <strong>55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz.</strong> Wax'ı kalıbın kenarından ince bir akışla, yavaşça dökün. Kalıbın dışına hafifçe vurarak hava kabarcıklarını çıkarın. Yaklaşık %10'luk wax'ı potta ayırın.
+
+=== b02-081 · adım/madde başlığı
+İkinci dökümü yapın
+
+=== b02-082 · paragraf
+Mum soğurken fitil çevresinde çukur oluşursa, ayırdığınız wax'ı ilk dökümden yaklaşık 3 °C daha sıcak ısıtın ve yalnızca <strong>ilk döküm seviyesine kadar</strong> doldurun.
+
+=== b02-083 · adım/madde başlığı · 2 yerde
+Soğutun
+
+=== b02-084 · paragraf
+Mumu oda sıcaklığında, cereyansız ve düz bir zeminde soğumaya bırakın. Buzdolabına ya da dondurucuya koymayın; mum çatlar.
+
+=== b02-085 · adım/madde başlığı
+Kalıptan çıkarın
+
+=== b02-086 · paragraf
+Pillar Soy Wax ile bu <strong>genellikle 3–5 saat</strong> sürer (kalıbın boyutuna göre). Kalıp dışı ılık gelmiyorsa ve taban sertse hazırdır. Bandı ve tutucuyu sökün, kalıbın ağzını esnetin ve kalıbı mumun üzerinden sıyırın (Bölüm 3.7).
+
+=== b02-087 · adım/madde başlığı
+Fitili kesin ve bekletin
+
+=== b02-088 · paragraf
+Fitili tepeden 0,5 cm kalacak şekilde, tabandan ise sıfır kesin. Mumu yakmadan önce <strong>en az 24 saat</strong> bekletin.
+
+=== b02-089 · ALT BAŞLIK
+Proje B: kokulu <em>bardak</em> mumu
+
+=== b02-090 · paragraf
+İkinci projemiz klasik bir kap mumu: 150 g kapasiteli cam bardakta kokulu bir soya mumu. Kap mumunda wax'ı kap taşır; bu yüzden yumuşak ve kaba yapışan Golden Soya Wax kullanıyoruz.
+
+=== b02-091 · reçete numarası
+Proje B · Malzeme listesi
+
+=== b02-092 · ara başlık
+Kahve kokulu <em>bardak</em> mumu
+
+=== b02-093 · reçete etiketi
+Kap mumu
+
+=== b02-094 · reçete etiketi
+150 g
+
+=== b02-095 · başlık
+Golden Soya Wax 139 g
+
+=== b02-096 · başlık
+Kahve 11 g
+
+=== b02-097 · başlık
+~0,1 g kahverengi (isteğe bağlı)
+
+=== b02-098 · başlık
+8 cm çıtçıtlı pamuk
+
+=== b02-099 · küçük not
+Bardağın toplam kapasitesi 150 g: 150 ÷ 1,08 ≈ 139 g wax + 11 g esans. Potta kalacak pay için birkaç gram fazla eritebilirsiniz. Gerekenler: Şeffaf ya da Buzlu Cam Mum Bardağı (150 g), fitil altı yapıştırıcı, ahşap ip fitil tutucu.
+
+=== b02-100 · fotoğraf açıklaması
+Çelik potla cam bardağa krem rengi soya wax dökülüyor, fitil ahşap tutucuyla ortada
+
+=== b02-101 · şekil yazısı
+<b>Şekil 2.5</b> Kap mumunda döküm: fitil ortada, wax kenardan yavaşça akıyor.
+
+=== b02-102 · adım/madde başlığı
+Kabı ve fitili hazırlayın
+
+=== b02-103 · paragraf
+Bardağı silip kurulayın. Fitil altı yapıştırıcıdan çıtçıt büyüklüğünde bir parça kesin, çıtçıtın altına yapıştırın ve bardağın tam ortasına bastırın.
+
+=== b02-104 · paragraf
+139 g Golden Soya Wax'ı ara ara karıştırarak 80–85 °C'ye ısıtın. Daha yüksek sıcaklık rengi sarartabilir.
+
+=== b02-105 · adım/madde başlığı
+Boya (isteğe bağlı)
+
+=== b02-106 · paragraf
+Yaklaşık 0,1 g kahverengi granül boyayı ekleyin, tek tane kalmayana kadar eritin.
+
+=== b02-107 · adım/madde başlığı
+Esans
+
+=== b02-108 · paragraf
+Potu ocaktan alın; darası alınmış ayrı bir kapta tarttığınız 11 g Kahve esansını ekleyin. Tam 2 dakika yavaşça, köpürtmeden karıştırın.
+
+=== b02-109 · paragraf
+Wax 55–60 °C'ye inince kısaca karıştırın ve bardağın kenarından yavaşça dökün. Fitili ahşap tutucudan geçirip bardağın ağzına yerleştirin.
+
+=== b02-110 · paragraf
+20–24 °C'lik, cereyansız bir odada, düz zeminde soğumaya bırakın. İlk 24 saat mumu oynatmayın ve üstünü örtmeyin.
+
+=== b02-111 · adım/madde başlığı
+Bitirin
+
+=== b02-112 · paragraf
+Mum donunca fitili 0,5 cm'ye kesin. Yüzey pürüzlüyse saç kurutma makinesiyle birkaç saniye ısıtıp düzeltin. Kapağını kapatıp serin ve karanlık bir yerde dinlendirin.
+
+=== b02-113 · ekran okuyucu etiketi
+Kapasite çubuğu: 150 g bardakta 139 g wax ve 11 g esans
+
+=== b02-114 · şema yazısı · Şekil 2.6 · en çok ~85 karakter
+150 g cam bardak · %8 esans
+
+=== b02-115 · şema yazısı · Şekil 2.6 · en çok ~69 karakter
+139 g wax
+
+=== b02-116 · şema yazısı · Şekil 2.6 · en çok ~5 karakter
+11 g
+
+=== b02-117 · şema yazısı · Şekil 2.6 · en çok ~27 karakter
+esans
+
+=== b02-118 · şema yazısı · Şekil 2.6 · en çok ~83 karakter
+150 ÷ 1,08 = 139 g wax
+
+=== b02-119 · şema yazısı · Şekil 2.6 · en çok ~104 karakter
+150 − 139 = 11 g esans
+
+=== b02-120 · şekil yazısı
+<b>Şekil 2.6</b> Kabın kapasitesi wax ve esansın toplamıdır. Esansı wax'ın üstüne eklerseniz kap taşar.
+
+=== b02-121 · kutu etiketi
+İpucu · Neden toplam ÷ 1,08?
+
+=== b02-122 · paragraf
+Kabın kapasitesi (150 g) <strong>wax + esans</strong> toplamıdır. %8 esans kullanıyorsanız toplamı 1,08'e bölerek wax'ı bulursunuz. Esansı wax'ın üstüne eklerseniz kap taşar. Bu formülün tamamı Bölüm 4.1'de.
+
+=== b02-123 · ALT BAŞLIK
+Sabır aşaması: <em>dinlendirme</em>
+
+=== b02-124 · paragraf
+Mumunuz döküldü ve dondu, ama henüz yakmayın. Wax, esansı içine tam olarak "oturtmak" ve kristal yapısını tamamlamak için zamana ihtiyaç duyar. Bu bekleme süresine <strong>dinlendirme</strong> (kürlenme) denir ve mumun ne kadar güçlü kokacağını doğrudan etkiler.
+
+=== b02-125 · sayı kartı: etiket
+En az
+
+=== b02-126 · sayı kartı: değer
+24 <small>saat</small>
+
+=== b02-127 · sayı kartı: açıklama
+Yakmadan önce her mum için.
+
+=== b02-128 · sayı kartı: etiket
+Soyada en güçlü koku
+
+=== b02-129 · sayı kartı: değer
+1–2 <small>hafta</small>
+
+=== b02-130 · sayı kartı: açıklama
+Satış ve hediye mumları için ideal.
+
+=== b02-131 · sayı kartı: etiket
+Parafin
+
+=== b02-132 · sayı kartı: değer
+3–5 <small>gün</small>
+
+=== b02-133 · sayı kartı: açıklama
+Parafin kokuyu daha çabuk oturtur.
+
+=== b02-134 · fotoğraf açıklaması
+Keten örtü üzerinde dinlenen cam kavanoz mumlar
+
+=== b02-135 · şekil yazısı
+<b>Şekil 2.7</b> Dinlendirme: mumlar kapaklı, serin ve güneş görmeyen bir yerde bekletilir.
+
+=== b02-136 · paragraf
+Dinlendirme boyunca mumları kapakları kapalı, 18–25 °C'de, güneş görmeyen serin bir yerde tutun. Birden fazla mum döküyorsanız eşit soğumaları için aralarında boşluk bırakın.
+
+=== b02-137 · ALT BAŞLIK
+İlk yakış ve <em>ilk</em> değerlendirme
+
+=== b02-138 · paragraf
+Bir mumun ömrü ilk yakışında şekillenir. İlk seferde erime havuzu kenara kadar ulaşmazsa mum bu sınırı "hatırlar" ve sonraki her yakışta ortadan tünel açarak yanar.
+
+=== b02-139 · fotoğraf açıklaması
+Cam bardakta düzgün, kenara ulaşmış erime havuzuyla yanan krem rengi soya mumu
+
+=== b02-140 · şekil yazısı
+<b>Şekil 2.8</b> Doğru ilk yakış: alev sakin, erime havuzu kabın kenarına ulaşmış.
+
+=== b02-141 · kutu etiketi
+İlk yakış kuralı
+
+=== b02-142 · paragraf
+Mumu, erime havuzu kenara ulaşana kadar yanık bırakın. Pratik ölçü: <strong>mumun her 2,5 cm çapı için yaklaşık 1 saat.</strong> 150 g bardak (6,4 cm) için bu yaklaşık 2,5 saattir. Yine de tek seferde 4 saati aşmayın. O gün 2–4 saatiniz yoksa mumu o gün yakmayın.
+
+=== b02-143 · ara başlık
+İlk mumunuz kusurlu mu? Bu normal
+
+=== b02-144 · paragraf
+İlk dökümde yüzey pürüzlü, ortası hafif çökmüş ya da kenarında beyazlıklar olabilir. Hepsinin bir sebebi ve çözümü var:
+
+=== b02-145 · sütun başlığı
+Gördüğünüz
+
+=== b02-146 · sütun başlığı
+Büyük ihtimalle
+
+=== b02-147 · sütun başlığı
+Ayrıntı
+
+=== b02-148 · hücre · sütun: Gördüğünüz
+Yüzeyde beyaz, kristal görünüm
+
+=== b02-149 · hücre · sütun: Büyük ihtimalle
+Frosting: soya wax'ın doğası, yanışı etkilemez
+
+=== b02-150 · hücre · sütun: Gördüğünüz
+Fitil çevresinde çukur
+
+=== b02-151 · hücre · sütun: Büyük ihtimalle
+Soğurken büzülme → ikinci döküm
+
+=== b02-152 · hücre · sütun: Ayrıntı
+3.6 · 7.2
+
+=== b02-153 · hücre · sütun: Gördüğünüz
+Camda ıslak görünümlü lekeler
+
+=== b02-154 · hücre · sütun: Büyük ihtimalle
+Wax camdan ayrılmış; görseldir
+
+=== b02-155 · hücre · sütun: Gördüğünüz
+Kalıptan zor çıktı
+
+=== b02-156 · hücre · sütun: Büyük ihtimalle
+Erken çıkarma ya da yanlış wax
+
+=== b02-157 · hücre · sütun: Ayrıntı
+3.7 · 7.3
+
+=== b02-158 · hücre · sütun: Gördüğünüz
+Kokusu zayıf
+
+=== b02-159 · hücre · sütun: Büyük ihtimalle
+Dinlenme kısa ya da esans soğuk wax'a eklenmiş
+
+=== b02-160 · tablo yazısı
+<b>Tablo 2.1</b> İlk dökümde sık görülen durumlar ve kitapta çözümlerinin anlatıldığı bölümler.

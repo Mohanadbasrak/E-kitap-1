@@ -1,0 +1,1019 @@
+=== b09-001 · üst çubukta kısa bölüm adı
+Satış
+
+=== b09-002 · üst etiket
+Hobiden Satışa
+
+=== b09-003 · BÖLÜM BAŞLIĞI
+Mumlarınız <em>satılmaya</em> hazır
+
+=== b09-004 · bölüm girişi
+Güzel mumlar yapabiliyorsunuz. Peki insanlar onlara para ödemeye başlarsa? Bu bölüm, hobinizi küçük ve sağlam bir işe dönüştürmenin adımlarını gerçekçi biçimde anlatıyor: maliyet, fiyat, kalite, etiket, ambalaj, satış kanalları ve özel gün takvimi.
+
+=== b09-005 · madde
+<strong>Fiyat = maliyet ÷ (1 − marj)</strong>; maliyete yüzde eklemek marjı eritir.
+
+=== b09-006 · madde
+Pazaryeri komisyonunu fiyata baştan katın.
+
+=== b09-007 · madde
+Her partiye numara verin ve etiketi bu kayda bağlayın.
+
+=== b09-008 · madde
+Alerjen etiketini esansın bileşenleri belirler; IFRA sınırı bir tavandır, önerilen oran değildir.
+
+=== b09-009 · kutu etiketi
+Önce bir uyarı
+
+=== b09-010 · paragraf
+İyi bir ürün yapmak ile iyi bir iş kurmak farklı becerilerdir. Çoğu el emeği girişimi ürün kötü olduğu için değil, sayılar bilinmediği için zorlanır. Maliyetini bilmeden fiyat koyan, farkında olmadan zarar eder. Bu yüzden romantik kısımdan değil, hesaptan başlıyoruz.
+
+=== b09-011 · ALT BAŞLIK
+Önce <em>maliyetinizi</em> bilin
+
+=== b09-012 · paragraf
+Bir mumun size gerçekte kaça mal olduğunu bilmeden fiyat koyamazsınız. Aşağıdaki örnek, 150 g'lık buzlu amber cam bardakta, Golden Soya Wax ve %8 Lavanta esansıyla yapılan bir mumun malzeme maliyetidir: 139 g wax + 11 g esans + 8 cm çıtçıtlı fitil.
+
+=== b09-013 · sütun başlığı
+Kalem
+
+=== b09-014 · sütun başlığı
+Küçük paketle
+
+=== b09-015 · sütun başlığı · 2 yerde
+Mum başına
+
+=== b09-016 · sütun başlığı
+Büyük paketle
+
+=== b09-017 · hücre · sütun: Kalem
+Golden Soya Wax · 139 g
+
+=== b09-018 · hücre · sütun: Küçük paketle
+1 kg · 399 TL
+
+=== b09-019 · hücre · sütun: Mum başına
+55,46 TL
+
+=== b09-020 · hücre · sütun: Büyük paketle
+25 kg · 9.499 TL
+
+=== b09-021 · hücre · sütun: Mum başına
+52,81 TL
+
+=== b09-022 · hücre · sütun: Kalem
+Esans · 11 g
+
+=== b09-023 · hücre · sütun: Küçük paketle
+100 ml · 409 TL
+
+=== b09-024 · hücre · sütun: Mum başına
+44,99 TL
+
+=== b09-025 · hücre · sütun: Büyük paketle
+1.000 ml · 3.279 TL
+
+=== b09-026 · hücre · sütun: Mum başına
+36,07 TL
+
+=== b09-027 · hücre · sütun: Kalem
+Cam bardak
+
+=== b09-028 · hücre · sütun: Küçük paketle
+10 adet · 929 TL
+
+=== b09-029 · hücre · sütun: Mum başına
+92,90 TL
+
+=== b09-030 · hücre · sütun: Büyük paketle
+100 adet · 7.899 TL
+
+=== b09-031 · hücre · sütun: Mum başına
+78,99 TL
+
+=== b09-032 · hücre · sütun: Kalem
+Fitil 8 cm
+
+=== b09-033 · hücre · sütun: Küçük paketle
+25 adet · 69 TL
+
+=== b09-034 · hücre · sütun: Mum başına
+2,76 TL
+
+=== b09-035 · hücre · sütun: Büyük paketle
+1.000 adet · 2.199 TL
+
+=== b09-036 · hücre · sütun: Mum başına
+2,20 TL
+
+=== b09-037 · hücre · sütun: Kalem
+Malzeme toplamı
+
+=== b09-038 · hücre · sütun: Mum başına
+196,11 TL
+
+=== b09-039 · hücre · sütun: Mum başına
+170,07 TL
+
+=== b09-040 · tablo yazısı
+<b>Tablo 9.1</b> Örnek malzeme maliyeti (Ekim 2026 fiyatlarıyla; güncel fiyatları cagearts.com'dan kontrol edin). Esansta 1 g ≈ 1 ml kabul edilmiştir; kendi şişenizi tartarak düzeltin.
+
+=== b09-041 · kart başlığı
+%47
+
+=== b09-042 · paragraf
+Bu örnekte maliyetin neredeyse yarısı cam bardaktır. Kap seçimi, maliyeti en çok etkileyen karardır.
+
+=== b09-043 · kart başlığı
+%13
+
+=== b09-044 · paragraf
+Büyük paketle alım, aynı mumu yaklaşık %13 daha ucuza mal eder.
+
+=== b09-045 · kart başlığı
+~34 TL
+
+=== b09-046 · paragraf
+Kalıp mumunda kap yoktur: bir Mini Bubble (43,5 g wax + 3,5 g esans + fitil) yaklaşık 34 TL'ye mal olur.
+
+=== b09-047 · ara başlık
+Tabloda olmayan, ama maliyet olan kalemler
+
+=== b09-048 · madde
+Etiket, kutu ve ambalaj; kargo kutusu ve dolgu malzemesi.
+
+=== b09-049 · madde
+Deneme ve test mumları; fire.
+
+=== b09-050 · madde
+Elektrik ve ekipman payı (termometre, terazi, eritme kazanı, kalıp). <strong>Kalıp fiyatını, o kalıpla dökeceğiniz mum sayısına bölüp maliyete ekleyin.</strong>
+
+=== b09-051 · madde
+Fitil altı yapıştırıcı, malzemelerin kargo ücreti.
+
+=== b09-052 · madde
+<strong>İşçiliğiniz:</strong> Saat ücretiniz ÷ bir saatte hazırladığınız mum sayısı. Zamanınız ücretsiz değildir; bu kalemi atlarsanız emeğinizi bedava vermiş olursunuz.
+
+=== b09-053 · ALT BAŞLIK
+Fiyatlama: maliyetten <em>değere</em>
+
+=== b09-054 · paragraf
+Birim maliyetinizi bulduysanız fiyat koymak bir formül meselesidir. Doğru formül, istediğiniz <strong>kâr marjından</strong> yola çıkar:
+
+=== b09-055 · formül
+Fiyat = Maliyet ÷ (1 − <em>marj</em>)
+
+=== b09-056 · formül açıklaması
+250 TL maliyet, %50 marj → 250 ÷ 0,50 = 500 TL. Kısa yol: %50 marj, maliyetin 2 katıdır.
+
+=== b09-057 · kutu etiketi
+Sık yapılan hata
+
+=== b09-058 · paragraf
+Maliyete %40 eklemek (250 → 350 TL) size %40 değil, yalnızca yaklaşık <strong>%29</strong> marj bırakır. Gerçek %40 marj için fiyat 250 ÷ 0,60 = <strong>416,67 TL</strong> olmalıdır.
+
+=== b09-059 · sütun başlığı
+Maliyet
+
+=== b09-060 · sütun başlığı
+%40 marj
+
+=== b09-061 · sütun başlığı
+%50 marj
+
+=== b09-062 · sütun başlığı
+%60 marj
+
+=== b09-063 · hücre · sütun: Maliyet
+200 TL
+
+=== b09-064 · hücre · sütun: %40 marj
+333,33 TL
+
+=== b09-065 · hücre · sütun: %50 marj
+400 TL
+
+=== b09-066 · hücre · sütun: %60 marj / %50 marj / %40 marj · 3 yerde
+500 TL
+
+=== b09-067 · hücre · sütun: Maliyet
+250 TL
+
+=== b09-068 · hücre · sütun: %40 marj
+416,67 TL
+
+=== b09-069 · hücre · sütun: %60 marj
+625 TL
+
+=== b09-070 · hücre · sütun: Maliyet
+300 TL
+
+=== b09-071 · hücre · sütun: %50 marj
+600 TL
+
+=== b09-072 · hücre · sütun: %60 marj
+750 TL
+
+=== b09-073 · tablo yazısı
+<b>Tablo 9.2</b> Marja göre satış fiyatı.
+
+=== b09-074 · ekran okuyucu etiketi
+Fiyat yapısı: maliyet, kâr ve komisyon
+
+=== b09-075 · şema yazısı · Şekil 9.1 · en çok ~94 karakter
+Maliyet 250 TL · hedef marj %50
+
+=== b09-076 · şema yazısı · Şekil 9.1 · en çok ~42 karakter
+Maliyet 250 TL
+
+=== b09-077 · şema yazısı · Şekil 9.1 · en çok ~41 karakter
+Kâr 250 TL
+
+=== b09-078 · şema yazısı · Şekil 9.1 · en çok ~115 karakter
+Fiyat = 250 ÷ (1 − 0,50) = 500 TL
+
+=== b09-079 · şema yazısı · Şekil 9.1 · en çok ~92 karakter
+Pazaryerinde %15 komisyon ile
+
+=== b09-080 · şema yazısı · Şekil 9.1 · en çok ~33 karakter
+Maliyet 250
+
+=== b09-081 · şema yazısı · Şekil 9.1 · en çok ~27 karakter
+Kâr ~222
+
+=== b09-082 · şema yazısı · Şekil 9.1 · en çok ~11 karakter
+%15 · 83
+
+=== b09-083 · şema yazısı · Şekil 9.1 · en çok ~20 karakter
+= 555,56 TL
+
+=== b09-084 · şema yazısı · Şekil 9.1 · en çok ~118 karakter
+Fiyat = 250 ÷ (1 − 0,40 − 0,15) · marj %40
+
+=== b09-085 · şekil yazısı
+<b>Şekil 9.1</b> Fiyatın yapısı: marj ve komisyon fiyatın içinden hesaplanır, maliyetin üstüne yüzde eklenmez.
+
+=== b09-086 · ara başlık
+Komisyonlu kanallarda
+
+=== b09-087 · paragraf
+Pazaryerleri satış başına komisyon alır. Komisyonu fiyata baştan katmazsanız marjınız erir:
+
+=== b09-088 · formül
+Fiyat = Maliyet ÷ (1 − marj − <em>komisyon</em>)
+
+=== b09-089 · formül açıklaması
+250 TL maliyet, %40 marj: kendi sitenizde 416,67 TL · %15 komisyonla 555,56 TL · %25 komisyonla 714,29 TL.
+
+=== b09-090 · paragraf
+Planlarken %15–25 arası bir komisyon payı ayırın ve satacağınız kategorinin güncel oranını kontrol edin.
+
+=== b09-091 · ara başlık
+Kurumsal ve çoklu siparişler
+
+=== b09-092 · paragraf
+Mağaza, kafe ve butiklere ya da şirketlere çok sayıda mum satarken fiyatınız iki katmanlı olur. Yaygın uygulama, satış fiyatını maliyetin <strong>2 katı</strong> olarak belirlemektir (250 TL → 500 TL); mağazanın kampanya yapabilmesi için pay bırakmak isterseniz 2,5–3 katı. Mağazalar ürünü genellikle aldıkları fiyatın en az 2 katına satar (≈1.000 TL). Mağazalarla çalışmayı planlıyorsanız kendi perakende fiyatınızı Tablo 9.2'ye göre değil, mağazanın raf fiyatına yakın belirleyin; aksi hâlde sizden mal alan mağazayla rekabet edersiniz.
+
+=== b09-093 · kutu etiketi
+Piyasaya bakın, sonra karar verin
+
+=== b09-094 · paragraf
+Formülden çıkan fiyat piyasaya göre çok yüksekse fiyatı düşürmek yerine maliyeti düşürün: büyük paketle alın, daha ekonomik bir kap seçin ya da kapsız kalıp mumlarına ağırlık verin. Ucuza satmak tuzaktır: hem zarar ettirir hem ürünü değersiz gösterir.
+
+=== b09-095 · ara başlık
+Maliyet ve <em>fiyat</em>
+
+=== b09-096 · form etiketi
+Wax (g)
+
+=== b09-097 · form etiketi
+Wax fiyatı (TL/kg)
+
+=== b09-098 · form etiketi
+Esans (g)
+
+=== b09-099 · form etiketi
+Esans fiyatı (TL/100 ml)
+
+=== b09-100 · form etiketi
+Kap / kalıp payı (TL)
+
+=== b09-101 · form etiketi
+Fitil, etiket, ambalaj (TL)
+
+=== b09-102 · form etiketi
+İşçilik (TL / mum)
+
+=== b09-103 · form etiketi
+Hedef marj (%)
+
+=== b09-104 · form etiketi
+Komisyon (%)
+
+=== b09-105 · etiket
+Malzeme
+
+=== b09-106 · etiket
+Birim maliyet
+
+=== b09-107 · öne çıkan bilgi
+Satış fiyatı
+
+=== b09-108 · etiket
+Mum başı kâr
+
+=== b09-109 · küçük not
+İşçilik = saat ücretiniz ÷ saatte hazırladığınız mum sayısı. Marj ve komisyonun toplamı %100'ün altında olmalıdır.
+
+=== b09-110 · yalnız baskıda görünen formül notu
+Formül: Birim maliyet = Wax + Esans + Kap + Diğer + İşçilik · Fiyat = Birim maliyet ÷ (1 − marj − komisyon)
+
+=== b09-111 · ALT BAŞLIK
+Kalite kontrol ve <em>parti</em> kaydı
+
+=== b09-112 · paragraf
+Satış yapan bir üreticinin en değerli aracı defteridir. Aynı mumu aylar sonra birebir tekrarlayabilmenin ve bir müşteri şikâyetinde sebebi bulabilmenin tek yolu kayıttır.
+
+=== b09-113 · fotoğraf açıklaması
+Çelik potta wax ve fitilli cam kaplar
+
+=== b09-114 · şekil yazısı
+<b>Şekil 9.2</b> Her partiyi tarifiyle birlikte kaydedin; aynı sonuç ancak aynı ölçüyle tekrar çıkar.
+
+=== b09-115 · madde
+<strong>Her formülü test edin.</strong> Wax, esans ve oranı, boya, fitil ve kap kombinasyonunu tam yanma testinden geçirin (Bölüm 8.7). Bileşenlerden biri değişirse testi tekrarlayın.
+
+=== b09-116 · madde
+<strong>Her partiye numara verin.</strong> Tarifi, tarihi ve gramları parti numarasıyla kaydedin; etiketteki parti numarası bu kayda bağlansın.
+
+=== b09-117 · madde
+<strong>Gramla tartın.</strong> Aynı renk ve koku ancak aynı ölçüyle tekrar çıkar.
+
+=== b09-118 · madde
+<strong>Numune saklayın.</strong> Her partiden bir mumu referans olarak ayırın.
+
+=== b09-119 · madde
+<strong>Ürün gamını dar tutun.</strong> Birkaç kap ve birkaç koku ile başlayın; büyük paket alımı ve stok takibi kolaylaşır.
+
+=== b09-120 · ara başlık
+Gönderim öncesi kontrol listesi
+
+=== b09-121 · kontrol listesi maddesi
+Mum en az 24 saat dinlendi; satış mumlarında tercihen 1–2 hafta.
+
+=== b09-122 · kontrol listesi maddesi
+Yüzey temiz; fitil ortada ve 0,5 cm'ye kesilmiş.
+
+=== b09-123 · kontrol listesi maddesi
+Ön etiket ve alt uyarı etiketi yerinde; parti numarası yazılı.
+
+=== b09-124 · kontrol listesi maddesi
+Bakım kartı pakette (Bölüm 8.8).
+
+=== b09-125 · kontrol listesi maddesi
+Cam tek tek sarıldı; kutuda oynamıyor.
+
+=== b09-126 · kontrol listesi maddesi
+Yanıcı süsler paketin dışında ya da çıkarılması gerektiği yazılı.
+
+=== b09-127 · ALT BAŞLIK
+Etiket ve <em>yasal</em> sorumluluklar
+
+=== b09-128 · paragraf
+Bir mumun etiketi yalnızca marka için değil, güvenlik ve yasal sorumluluk için de vardır. İyi bir etiket iki parçadan oluşur.
+
+=== b09-129 · fotoğraf açıklaması
+Boş etiketli yeşil cam kavanozda mum
+
+=== b09-130 · şekil yazısı
+<b>Şekil 9.3</b> Sade bir ön etiket alanı: ürün adı, net ağırlık ve parti numarası için yeterli boşluk bırakın.
+
+=== b09-131 · kart üst etiketi
+Ön etiket
+
+=== b09-132 · kart başlığı
+Ürünü tanıtır
+
+=== b09-133 · madde
+Ürün adı ve koku adı
+
+=== b09-134 · madde
+<strong>Net ağırlık:</strong> yalnızca wax + esans + boya; kap ve fitil dâhil edilmez
+
+=== b09-135 · madde
+Üretici adı ve adresi
+
+=== b09-136 · madde
+Parti numarası
+
+=== b09-137 · madde
+İsteğe bağlı: wax türü, koku notaları, yaklaşık yanma süresi
+
+=== b09-138 · kart üst etiketi
+Alt etiket
+
+=== b09-139 · kart başlığı
+Uyarıları taşır
+
+=== b09-140 · madde
+"UYARI" kelimesi
+
+=== b09-141 · madde
+"Yanan mumu gözünüzün önünden ayırmayın." (mutlaka yazıyla)
+
+=== b09-142 · madde
+"Yanabilecek eşyalardan uzak tutun." · "Çocuklardan uzak tutun." (yazı ya da simge)
+
+=== b09-143 · madde
+"Fitili 0,5 cm'ye kısaltın, en fazla 4 saat yakın."
+
+=== b09-144 · ekran okuyucu etiketi
+Ön ve alt etiket örneği
+
+=== b09-145 · şema yazısı · Şekil 9.4 · en çok ~33 karakter
+ÖN ETİKET
+
+=== b09-146 · şema yazısı · Şekil 9.4 · en çok ~24 karakter
+Lavanta
+
+=== b09-147 · şema yazısı · Şekil 9.4 · en çok ~44 karakter
+Soya mumu · bergamot notasıyla
+
+=== b09-148 · şema yazısı · Şekil 9.4 · en çok ~52 karakter
+Net ağırlık: 150 g
+
+=== b09-149 · şema yazısı · Şekil 9.4 · en çok ~45 karakter
+Yanma süresi: ~30 saat
+
+=== b09-150 · şema yazısı · Şekil 9.4 · en çok ~51 karakter
+Üretici: Atölye adı, adres
+
+=== b09-151 · şema yazısı · Şekil 9.4 · en çok ~49 karakter
+Parti no: 2611-07
+
+=== b09-152 · şema yazısı · Şekil 9.4 · en çok ~35 karakter
+ALT ETİKET
+
+=== b09-153 · şema yazısı · Şekil 9.4 · en çok ~29 karakter
+UYARI
+
+=== b09-154 · şema yazısı · Şekil 9.4 · en çok ~43 karakter
+Yanan mumu gözünüzün önünden ayırmayın.
+
+=== b09-155 · şema yazısı · Şekil 9.4 · en çok ~48 karakter
+Yanabilecek eşyalardan uzak tutun.
+
+=== b09-156 · şema yazısı · Şekil 9.4 · en çok ~47 karakter
+Çocuklardan uzak tutun.
+
+=== b09-157 · şema yazısı · Şekil 9.4 · en çok ~56 karakter
+Fitili 0,5 cm'ye kısaltın, en fazla 4 saat yakın.
+
+=== b09-158 · şema yazısı · Şekil 9.4 · en çok ~56 karakter
+Gerekirse alerjen uyarısı:
+
+=== b09-159 · şema yazısı · Şekil 9.4 · en çok ~58 karakter
+"… içerir. Alerjik reaksiyona
+
+=== b09-160 · şema yazısı · Şekil 9.4 · en çok ~54 karakter
+yol açabilir." (EUH208)
+
+=== b09-161 · şekil yazısı
+<b>Şekil 9.4</b> Örnek etiket düzeni. Net ağırlığa yalnızca wax, esans ve boya dâhildir; uyarılar kabın altına yapıştırılır.
+
+=== b09-162 · paragraf
+Uyarı etiketini bardağın altına sağlam şekilde yapıştırın; wax melt'te kutu kapağının içine koyun.
+
+=== b09-163 · ara başlık
+Alerjen etiketi: esansın sorumluluğu
+
+=== b09-164 · paragraf
+Wax tehlikeli olarak sınıflandırılmaz. Etiket yükümlülüğünü doğuran, esansın içindeki cilt hassaslaştırıcı bileşenlerdir. Türkiye'de bu konu <strong>SEA Yönetmeliği</strong> ile düzenlenir (Resmî Gazete, 10.12.2020, sayı 31330) ve AB'nin CLP düzenlemesiyle uyumludur. Eşikler <strong>mumun tamamına</strong> göre hesaplanır:
+
+=== b09-165 · sütun başlığı
+Durum (mumun tamamında)
+
+=== b09-166 · sütun başlığı
+Etikette ne olmalı?
+
+=== b09-167 · hücre · sütun: Durum (mumun tamamında)
+Tek bir hassaslaştırıcı bileşen %0,1 veya üzerinde (bazı güçlü bileşenlerde %0,01)
+
+=== b09-168 · hücre · sütun: Etikette ne olmalı?
+Bileşenin adı + alerji uyarısı (EUH208: "… içerir. Alerjik reaksiyona yol açabilir.")
+
+=== b09-169 · hücre · sütun: Durum (mumun tamamında)
+Tek bir hassaslaştırıcı bileşen %1 veya üzerinde (bazı güçlü bileşenlerde %0,1)
+
+=== b09-170 · hücre · sütun: Etikette ne olmalı?
+Ünlem piktogramı, "Dikkat" uyarı kelimesi, H317 ("Alerjik cilt reaksiyonuna yol açabilir") ve ilgili bileşenler
+
+=== b09-171 · tablo yazısı
+<b>Tablo 9.3</b> Alerjen etiketi eşikleri. Örnek: esansta %1 oranında bulunan bir bileşen, wax'a %10 esans eklenmiş mumda yaklaşık %0,09'a iner (1 × 10 ÷ 110). Bileşen oranları esansın güvenlik bilgi formunda (SDS) yazar.
+
+=== b09-172 · kart başlığı
+IFRA sertifikası
+
+=== b09-173 · paragraf
+Her esansın güvenli kullanım sınırını gösterir. Mumlar ve wax melt'ler <strong>Kategori 12</strong>'dedir. Sertifikadaki sınır bir <strong>tavandır, önerilen oran değildir</strong>: wax'ın taşıyabildiği %6–10'un üzerine çıkmayın. Cage Art Studio esanslarının IFRA sertifikaları cagearts.com'da yayımlanır.
+
+=== b09-174 · kart başlığı
+MSDS / SDS
+
+=== b09-175 · paragraf
+Hammaddenin içerik ve güvenlik bilgilerini veren belgedir. Pillar Soy Wax, Golden Soya Wax ve Amerikan Soya Wax'ın MSDS sayfaları cagearts.com'dadır. IFRA belgesi esans içindir; wax'ın saflığını kanıtlamaz.
+
+=== b09-176 · ara başlık
+Vergi ve e-ticaret
+
+=== b09-177 · adım/madde başlığı
+Güncel şartları okuyun
+
+=== b09-178 · paragraf
+Gelir Vergisi Kanunu'nun 9. maddesindeki esnaf muafiyeti bazı ev üreticilerini kapsayabilir; şartlar ve tutar sınırları değişir. Gelir İdaresi Başkanlığı'nın resmî sayfalarını kontrol edin.
+
+=== b09-179 · adım/madde başlığı
+Mali müşavire danışın
+
+=== b09-180 · paragraf
+Satış kanalınız, beklediğiniz tutar ve kurumsal sipariş planınız doğru yapıyı belirler. İnternetten satış yapacaksanız e-ticarete özgü kayıt yükümlülüklerini de birlikte değerlendirin.
+
+=== b09-181 · adım/madde başlığı
+Kayıt tutun
+
+=== b09-182 · paragraf
+Alış faturalarınızı ve satış kayıtlarınızı saklayın.
+
+=== b09-183 · adım/madde başlığı
+Vergiyi fiyata yansıtın
+
+=== b09-184 · paragraf
+KDV ve diğer yükümlülükleri fiyatınıza baştan katın. İnternetten satışta mesafeli satış ve kişisel verilerin korunması kurallarına uyun.
+
+=== b09-185 · paragraf
+Meyve, şeker ya da tatlı görünümlü mumlar çocuklar tarafından yiyecekle karıştırılabilir. Elma temasını şekille değil, kokuyla verin. Yurt dışına satış yapacaksanız alıcı ülkenin kuralları geçerlidir. Bu bölüm genel bilgidir, hukuki ya da mali danışmanlık yerine geçmez.
+
+=== b09-186 · ALT BAŞLIK
+Ürün <em>fotoğrafı</em>
+
+=== b09-187 · paragraf
+Çevrimiçi satışta müşteri ürünü elleyemez, yalnızca fotoğrafını görür. Bu yüzden fotoğraf ürünün kendisi kadar önemlidir. Pahalı ekipman gerekmez: iyi bir telefon ve doğal ışık yeter.
+
+=== b09-188 · fotoğraf açıklaması
+Sade zemin ve yumuşak gün ışığıyla çekilmiş, etiketli cam kavanoz mum
+
+=== b09-189 · şekil yazısı
+<b>Şekil 9.5</b> Sade zemin, yandan gelen doğal ışık, bol boşluk.
+
+=== b09-190 · kart başlığı
+Doğal ışık
+
+=== b09-191 · paragraf
+Pencere kenarı ve yumuşak gün ışığı en iyisidir. Tepeden gelen sarı ev lambasından kaçının.
+
+=== b09-192 · kart başlığı
+Sade zemin
+
+=== b09-193 · paragraf
+Ahşap, keten ya da düz renk. Karmaşık arka plan ürünü boğar.
+
+=== b09-194 · kart başlığı
+Tutarlılık
+
+=== b09-195 · paragraf
+Tüm ürünleri aynı ışık ve zeminle çekin; mağazanız bir albüm gibi bütünlük kazansın.
+
+=== b09-196 · kart başlığı
+Yanış videosu
+
+=== b09-197 · paragraf
+Kısa bir yanış videosu, net fotoğraflar ve açıkça yazılmış fiyat güven verir. Ölçeği göstermek için yanına tanıdık bir obje koyun.
+
+=== b09-198 · fotoğraf açıklaması
+Atölyede el yapımı mumlarını telefonla fotoğraflayan kadın
+
+=== b09-199 · şekil yazısı
+<b>Şekil 9.6</b> İyi bir telefon ve doğal ışık, ürün fotoğrafı için yeterlidir.
+
+=== b09-200 · ALT BAŞLIK
+Ambalaj ve <em>kargo</em>
+
+=== b09-201 · paragraf
+Ambalaj, müşterinin markanızla ilk fiziksel temasıdır ve mumu güvenle ulaştırmanın tek yoludur. İkisini birlikte düşünün: koruma ve deneyim.
+
+=== b09-202 · fotoğraf açıklaması
+Kraft hediye kutusunda kâğıt dolgu içinde üç amber kavanoz mum, teşekkür kartı ve sicim
+
+=== b09-203 · şekil yazısı
+<b>Şekil 9.7</b> Koruyan ve heyecanlandıran bir paket: dolgu, kart, sade bir kurdele.
+
+=== b09-204 · kart başlığı
+Kırılmaya karşı
+
+=== b09-205 · paragraf
+Cam bardakları tek tek sarın; kutuda oynamasınlar. Figür mumlar kolay çizilir: her birini ayrı sarın, kutuyu kâğıt dolguyla destekleyin.
+
+=== b09-206 · kart başlığı
+Sıcağa karşı
+
+=== b09-207 · paragraf
+Figür detayları sıcakta yumuşar. Paketlemeye kadar mumları 18–25 °C'de, güneş ve kalorifer görmeyen yerde saklayın. Yaz aylarında gönderimi sabaha alın.
+
+=== b09-208 · kart başlığı
+Doğru zamanda paketleyin
+
+=== b09-209 · paragraf
+Mum ve wax melt tamamen donup dinlenmeden paketlenmez; ılık mum ambalajda iz alır, sıcaklık dalgalanması terleme yapar.
+
+=== b09-210 · kart başlığı
+Açılış deneyimi
+
+=== b09-211 · paragraf
+İnce bir kâğıt, bir teşekkür kartı, bakım kartı ve sade bir kurdele. Yanıcı süsler (kuru çiçek, tarçın, kurdele) paketin dışında kalsın ve yakmadan önce çıkarılması gerektiği yazılsın.
+
+=== b09-212 · paragraf
+İlk kargonuzu kendinize ya da bir arkadaşınıza gönderin. Paketin yolculuğa nasıl dayandığını ve açılışın nasıl hissettirdiğini bizzat görün.
+
+=== b09-213 · ALT BAŞLIK
+Nerede <em>satılır?</em>
+
+=== b09-214 · paragraf
+Her kanalın kendi avantajı vardır. Genellikle birkaçını birlikte kullanmak en sağlıklısıdır.
+
+=== b09-215 · kart başlığı
+Sosyal medya
+
+=== b09-216 · paragraf
+En düşük giriş engeli. Süreç videoları ve ürün fotoğraflarıyla topluluk kurun, mesajdan satış yapın. Komisyon yoktur; ödeme, kargo ve müşteri bulmak sizdedir.
+
+=== b09-217 · kart başlığı
+Kendi web siteniz
+
+=== b09-218 · paragraf
+Markanızın merkezi. Komisyonsuz satarsınız; güven ve müşteri ilişkisi sizde kalır.
+
+=== b09-219 · kart başlığı
+Pazaryerleri
+
+=== b09-220 · paragraf
+Hazır trafik sunar ama komisyon alır ve rekabet yoğundur. Komisyonlu fiyat formülünü kullanın, kategori kurallarını okuyun.
+
+=== b09-221 · kart başlığı
+Mağaza, butik ve kafeler
+
+=== b09-222 · paragraf
+Düzenli ve çok adetli satış, fiziksel vitrin. Birim fiyat maliyetin 2–3 katıdır.
+
+=== b09-223 · kart başlığı
+Pazarlar ve fuarlar
+
+=== b09-224 · paragraf
+Yüz yüze satış, birebir geri bildirim ve nakit akışı. Yeni başlayanlar için harika bir okul.
+
+=== b09-225 · kart başlığı
+Özel gün ve kurumsal siparişler
+
+=== b09-226 · paragraf
+Nikâh, söz, mevlüt, öğretmen ve şirket hediyeleri tek seferde ciddi adet getirir (Bölüm 9.9).
+
+=== b09-227 · ALT BAŞLIK
+Bir <em>marka</em> olmak
+
+=== b09-228 · paragraf
+Marka, logodan çok daha fazlasıdır: insanların ürününüzü gördüğünde hissettiği şeydir. Küçük bir mum atölyesini akılda kalan bir markaya dönüştüren dört temel vardır:
+
+=== b09-229 · fotoğraf açıklaması
+Önlüklü üretici masasında el yapımı mumlarla
+
+=== b09-230 · şekil yazısı
+<b>Şekil 9.8</b> Marka; ürünün yanında hikâyenin, tutarlılığın ve deneyimin toplamıdır.
+
+=== b09-231 · madde
+<strong>İsim ve kimlik:</strong> Akılda kalan, telaffuzu kolay bir isim; tutarlı bir renk ve yazı dili.
+
+=== b09-232 · madde
+<strong>Hikâye:</strong> Neden mum yapıyorsunuz? İnsanlar ürünü değil, arkasındaki hikâyeyi satın alır.
+
+=== b09-233 · madde
+<strong>Tutarlılık:</strong> Fotoğraflar, ambalaj ve dil aynı "sesi" konuşsun.
+
+=== b09-234 · madde
+<strong>Deneyim:</strong> Paketin açılışı, kokusu, dokusu ve bakım kartı. Marka bu anların toplamıdır.
+
+=== b09-235 · kutu etiketi
+Markanıza özel form
+
+=== b09-236 · paragraf
+Logonuzu, imza bir objeyi ya da kurumsal bir figürü muma dönüştürmek isterseniz Cage Art Studio'nun Özel Silikon Kalıp Hizmeti'ne fotoğraf, ölçü ve kullanım amacını (varsa 3D dosyayı) gönderin; proje incelenip fiyat ve süre size bildirilir.
+
+=== b09-237 · paragraf
+Mükemmel bir kimliği ilk günden kurmanız gerekmez. Basit ama tutarlı bir görünüm, dağınık ama gösterişli bir görünümden her zaman daha güçlüdür.
+
+=== b09-238 · ALT BAŞLIK
+Hediye ve sezon <em>takvimi</em>
+
+=== b09-239 · paragraf
+Özel günler, el yapımı mumun en güçlü satış dönemleridir. Planlama erken başlarsa koku tam oturur, paketleme aceleye gelmez.
+
+=== b09-240 · fotoğraf açıklaması
+Yanan mumların yanına hediye paketleri yerleştiriliyor
+
+=== b09-241 · şekil yazısı
+<b>Şekil 9.9</b> Özel günler el yapımı mumun en güçlü satış dönemleridir.
+
+=== b09-242 · sayı kartı: etiket
+İkramlık
+
+=== b09-243 · sayı kartı: değer
+20–60 <small>g</small>
+
+=== b09-244 · sayı kartı: açıklama
+Nikâh, söz, mevlüt hediyesi.
+
+=== b09-245 · sayı kartı: etiket
+Hediye
+
+=== b09-246 · sayı kartı: değer
+100–200 <small>g</small>
+
+=== b09-247 · sayı kartı: açıklama
+Tek, özenli hediye mumu.
+
+=== b09-248 · sayı kartı: etiket
+Hazırlık
+
+=== b09-249 · sayı kartı: değer
+4 <small>hafta</small>
+
+=== b09-250 · sayı kartı: açıklama
+Malzeme 4 hafta önce; döküm en geç 2–3 hafta önce.
+
+=== b09-251 · sütun başlığı
+Gün
+
+=== b09-252 · sütun başlığı
+Kalıp / kap
+
+=== b09-253 · sütun başlığı
+Koku
+
+=== b09-254 · sütun başlığı
+Renk
+
+=== b09-255 · sütun başlığı
+Son döküm
+
+=== b09-256 · hücre · sütun: Gün
+Söz, nişan
+
+=== b09-257 · hücre · sütun: Kalıp / kap
+Mini Bubble (kurdele + isim kartı), Kalp, Lover
+
+=== b09-258 · hücre · sütun: Koku
+Gül, Yasemin, Leylak
+
+=== b09-259 · hücre · sütun: Renk
+Beyaz, pudra, şampanya
+
+=== b09-260 · hücre · sütun: Son döküm · 4 yerde
+3 hafta önce
+
+=== b09-261 · hücre · sütun: Gün
+Kına
+
+=== b09-262 · hücre · sütun: Kalıp / kap
+Gül kalıbı
+
+=== b09-263 · hücre · sütun: Koku
+Gül, Paçuli
+
+=== b09-264 · hücre · sütun: Renk
+Kırmızı, bordo
+
+=== b09-265 · hücre · sütun: Gün
+Mevlüt, baby shower
+
+=== b09-266 · hücre · sütun: Kalıp / kap
+Mini Ayıcık, Bulut, Ay ve Güneş
+
+=== b09-267 · hücre · sütun: Koku
+Lavanta, Yeşil Çay ya da kokusuz
+
+=== b09-268 · hücre · sütun: Renk
+Pembe, mavi, krem
+
+=== b09-269 · hücre · sütun: Gün
+Öğretmenler Günü · 24 Kasım
+
+=== b09-270 · hücre · sütun: Kalıp / kap
+100 cc kavanoz, Kalp, Bubble, Hediye Paketi
+
+=== b09-271 · hücre · sütun: Koku
+Kahve, Sandal Wood
+
+=== b09-272 · hücre · sütun: Renk
+Kahve, krem
+
+=== b09-273 · hücre · sütun: Son döküm
+10 Kasım
+
+=== b09-274 · hücre · sütun: Gün
+Yılbaşı
+
+=== b09-275 · hücre · sütun: Kalıp / kap
+Küçük Yılbaşı Ağacı, Kozalak, Kızak
+
+=== b09-276 · hücre · sütun: Koku
+Elmalı Tarçın, Bal Kabağı Tarçın, Mandalina, Zencefil
+
+=== b09-277 · hücre · sütun: Renk
+Kırmızı, yeşil, beyaz
+
+=== b09-278 · hücre · sütun: Son döküm
+Aralık 2. hafta
+
+=== b09-279 · hücre · sütun: Gün
+Sevgililer Günü · 14 Şubat
+
+=== b09-280 · hücre · sütun: Kalıp / kap
+Kalp, Lover (iki mum bir kutuda)
+
+=== b09-281 · hücre · sütun: Koku
+Gül, Çilek, Yasemin
+
+=== b09-282 · hücre · sütun: Renk
+Kırmızı, pembe
+
+=== b09-283 · hücre · sütun: Son döküm
+31 Ocak
+
+=== b09-284 · hücre · sütun: Gün
+Anneler Günü · Mayıs 2. pazar
+
+=== b09-285 · hücre · sütun: Kalıp / kap
+150 g bardak ya da Gül + Kadın seti
+
+=== b09-286 · hücre · sütun: Koku
+Leylak, Lavanta, Gül
+
+=== b09-287 · hücre · sütun: Renk
+Mor, lila, beyaz
+
+=== b09-288 · hücre · sütun: Son döküm
+2 hafta önce
+
+=== b09-289 · hücre · sütun: Gün
+Yaz düğünü
+
+=== b09-290 · hücre · sütun: Kalıp / kap
+Mini Bubble, kavanoz
+
+=== b09-291 · hücre · sütun: Koku
+Okyanus, Mango, Limon Otu
+
+=== b09-292 · hücre · sütun: Renk
+Turkuaz, sarı
+
+=== b09-293 · tablo yazısı
+<b>Tablo 9.4</b> Özel günlere göre kalıp, koku, renk ve son döküm tarihi. Misafir ve öğretmen mumlarında %6 esans ya da kokusuz döküm de iyi bir seçenektir.
+
+=== b09-294 · ara başlık
+Geriye doğru plan
+
+=== b09-295 · ekran okuyucu etiketi
+Yılbaşı üretim takvimi
+
+=== b09-296 · şema yazısı · Şekil 9.10 · en çok ~103 karakter
+Yılbaşı için geriye doğru plan
+
+=== b09-297 · şema yazısı · Şekil 9.10 · en çok ~17 karakter
+1–7 Ara
+
+=== b09-298 · şema yazısı · Şekil 9.10 · en çok ~34 karakter
+numune + fitil testi
+
+=== b09-299 · şema yazısı · Şekil 9.10 · en çok ~16 karakter
+8–14 Ara
+
+=== b09-300 · şema yazısı · Şekil 9.10 · en çok ~22 karakter
+ana döküm
+
+=== b09-301 · şema yazısı · Şekil 9.10 · en çok ~31 karakter
+15–28 Ara
+
+=== b09-302 · şema yazısı · Şekil 9.10 · en çok ~50 karakter
+dinlendirme · koku kontrolü
+
+=== b09-303 · şema yazısı · Şekil 9.10 · en çok ~14 karakter
+paket
+
+=== b09-304 · şema yazısı · Şekil 9.10 · en çok ~15 karakter
+hediye
+
+=== b09-305 · şema yazısı · Şekil 9.10 · en çok ~113 karakter
+Öğretmenler Günü (24 Kasım): en geç 10 Kasım'da dökün, 20–23 Kasım'da paketleyin.
+
+=== b09-306 · şekil yazısı
+<b>Şekil 9.10</b> Sezon planı: soya mumunda koku 1–2 haftada oturur; dökümü buna göre öne alın.
+
+=== b09-307 · ara başlık
+Hazır kart metinleri
+
+=== b09-308 · kart üst etiketi
+Öğretmen
+
+=== b09-309 · paragraf
+"Emeğiniz yolumuzu aydınlatıyor. İyi ki varsınız."
+
+=== b09-310 · küçük not
+Sınıftan: "Bizi her gün biraz daha ileri taşıdığınız için teşekkürler."
+
+=== b09-311 · kart üst etiketi
+Söz, nişan
+
+=== b09-312 · paragraf
+"Mutluluğumuza ortak olduğunuz için teşekkür ederiz."
+
+=== b09-313 · kart üst etiketi
+Kına
+
+=== b09-314 · paragraf
+"Bu gece bizimle olduğunuz için teşekkürler."
+
+=== b09-315 · kart üst etiketi
+Mevlüt
+
+=== b09-316 · paragraf
+"Bebeğimiz için ettiğiniz dualara teşekkür ederiz."
+
+=== b09-317 · kart üst etiketi
+Yılbaşı
+
+=== b09-318 · paragraf
+"Yeni yılınız ışıkla dolsun."
+
+=== b09-319 · kart üst etiketi
+Kartın arka yüzü
+
+=== b09-320 · küçük not
+Koku · net ağırlık · "Yanan mumu gözünüzün önünden ayırmayın. Isıya dayanıklı bir zeminde, çocuklardan ve evcil hayvanlardan uzakta yakın. Fitili her yakıştan önce 0,5 cm'ye kısaltın."
+
+=== b09-321 · kutu etiketi
+Çocuklarla birlikte
+
+=== b09-322 · paragraf
+Okul ya da aile etkinliklerinde görevleri paylaştırın: kalıp ve renk seçimi, etiket ve paket çocuklarda; eritme, esans ve döküm yetişkinde. Mum yapım setleri oyuncak değildir.
+
+=== b09-323 · ALT BAŞLIK
+İlk 10 satış <em>planı</em>
+
+=== b09-324 · paragraf
+En zor satış ilk satıştır. Onu aştığınızda gerisi gelir. İşte gerçekçi bir başlangıç planı:
+
+=== b09-325 · adım/madde başlığı
+Küçük bir seri üretin
+
+=== b09-326 · paragraf
+Birkaç koku ve renkte 5–10 adet. Stok riskini düşük tutun.
+
+=== b09-327 · adım/madde başlığı
+Test edin
+
+=== b09-328 · paragraf
+Her tarifin yanma testini tamamlayın; numune saklayın.
+
+=== b09-329 · adım/madde başlığı
+İyi fotoğraflayın
+
+=== b09-330 · paragraf
+Her ürünü sade ve tutarlı biçimde çekin; küçük bir katalog oluşturun.
+
+=== b09-331 · adım/madde başlığı
+Yakın çevrenizle başlayın
+
+=== b09-332 · paragraf
+İlk müşterileriniz arkadaşlarınız ve tanıdıklarınız olacak. Onlardan dürüst geri bildirim isteyin.
+
+=== b09-333 · adım/madde başlığı
+Düzenli paylaşın
+
+=== b09-334 · paragraf
+Süreç videolarını ve bitmiş ürünleri düzenli paylaşın; mesajları satışa açın.
+
+=== b09-335 · adım/madde başlığı
+Ön sipariş alın
+
+=== b09-336 · paragraf
+Talebi görmek için önce sipariş toplayın, sonra üretin. Sıfır stok riski.
+
+=== b09-337 · adım/madde başlığı
+Geri bildirimi dinleyin
+
+=== b09-338 · paragraf
+İlk 10 müşterinin söyledikleri, bir sonraki serinin yol haritasıdır.
+
+=== b09-339 · kutu etiketi
+Son söz
+
+=== b09-340 · paragraf
+Mükemmeli beklemeyin. İlk serinizi üretin, ilk fotoğrafınızı çekin, ilk satışınızı yapın. Ustalık yolda öğrenilir ve o yol bugün attığınız adımla başlar.

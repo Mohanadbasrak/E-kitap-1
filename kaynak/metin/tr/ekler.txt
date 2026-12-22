@@ -1,0 +1,452 @@
+=== ekler-001 · üst çubukta kısa bölüm adı
+Ekler
+
+=== ekler-002 · üst etiket
+Ek
+
+=== ekler-003 · üst etiket
+Ekler
+
+=== ekler-004 · BÖLÜM BAŞLIĞI
+Atölye <em>defteri</em>
+
+=== ekler-005 · bölüm girişi
+Yazdırıp çoğaltabileceğiniz atölye formları ve kitap boyunca geçen terimlerin sözlüğü.
+
+=== ekler-006 · madde
+Dört yazdırılabilir atölye formu.
+
+=== ekler-007 · madde
+37 terimlik mum yapımı sözlüğü.
+
+=== ekler-008 · numara
+Ek 1
+
+=== ekler-009 · numara
+Ek 2
+
+=== ekler-010 · numara
+Ek 1
+
+=== ekler-011 · ALT BAŞLIK
+Atölye <em>formları</em>
+
+=== ekler-012 · paragraf
+Bugün işe yarayan tarifi altı ay sonra hatırlamanın tek yolu onu yazmış olmaktır. Bu formları A4 olarak yazdırın (üstteki İçindekiler menüsünden "A4 yazdır / PDF") ve her dökümde doldurun.
+
+=== ekler-013 · form başlığı
+Form 1 · Kendi tarifim
+
+=== ekler-014 · kısa metin
+Tarif adı
+
+=== ekler-015 · kısa metin
+Tarih
+
+=== ekler-016 · kısa metin
+Wax türü ve miktarı (g)
+
+=== ekler-017 · kısa metin
+Kap / kalıp ve kapasite (g)
+
+=== ekler-018 · kısa metin
+Esans(lar) ve oran (g / %)
+
+=== ekler-019 · kısa metin
+Boya (renk / g)
+
+=== ekler-020 · kısa metin
+Fitil türü / boyu
+
+=== ekler-021 · kısa metin
+Isıtma / döküm sıcaklığı (°C)
+
+=== ekler-022 · kısa metin
+Oda sıcaklığı (°C)
+
+=== ekler-023 · kısa metin
+Kalıptan çıkarma süresi
+
+=== ekler-024 · kısa metin
+Gözlem ve notlar
+
+=== ekler-025 · form başlığı
+Form 2 · Parti kaydı
+
+=== ekler-026 · sütun başlığı
+Parti no
+
+=== ekler-027 · sütun başlığı
+Tarih
+
+=== ekler-028 · sütun başlığı
+Tarif
+
+=== ekler-029 · sütun başlığı
+Adet
+
+=== ekler-030 · sütun başlığı
+Wax g
+
+=== ekler-031 · sütun başlığı
+Esans g
+
+=== ekler-032 · sütun başlığı
+Boya g
+
+=== ekler-033 · sütun başlığı
+Döküm °C
+
+=== ekler-034 · sütun başlığı · 2 yerde
+Not
+
+=== ekler-035 · form başlığı
+Form 3 · Yanma testi günlüğü
+
+=== ekler-036 · kısa metin
+Tarih / döküm tarihi
+
+=== ekler-037 · kısa metin
+Wax · esans · oran
+
+=== ekler-038 · kısa metin
+Kap iç çapı
+
+=== ekler-039 · kısa metin
+Fitil (A / B / C)
+
+=== ekler-040 · sütun başlığı
+Döngü / saat
+
+=== ekler-041 · sütun başlığı
+Alev (cm)
+
+=== ekler-042 · sütun başlığı
+Havuz çapı
+
+=== ekler-043 · sütun başlığı
+Havuz derinliği
+
+=== ekler-044 · sütun başlığı
+İs / mantar
+
+=== ekler-045 · hücre · sütun: Döngü / saat
+1 · 1. saat
+
+=== ekler-046 · hücre · sütun: Döngü / saat
+1 · 2. saat
+
+=== ekler-047 · hücre · sütun: Döngü / saat
+1 · 3. saat
+
+=== ekler-048 · hücre · sütun: Döngü / saat
+1 · 4. saat
+
+=== ekler-049 · hücre · sütun: Döngü / saat
+2. döngü
+
+=== ekler-050 · hücre · sütun: Döngü / saat
+3. döngü
+
+=== ekler-051 · hücre · sütun: Döngü / saat
+4. döngü
+
+=== ekler-052 · kısa metin
+Sonuç: Fitil uygun mu? Bir sonraki denemede ne değişecek?
+
+=== ekler-053 · form başlığı
+Form 4 · Birim maliyet
+
+=== ekler-054 · sütun başlığı
+Kalem
+
+=== ekler-055 · sütun başlığı
+Neyi kapsar?
+
+=== ekler-056 · sütun başlığı
+Mum başına
+
+=== ekler-057 · hücre · sütun: Kalem
+Wax
+
+=== ekler-058 · hücre · sütun: Neyi kapsar?
+Kullanılan gram × kg fiyatı
+
+=== ekler-059 · hücre · sütun: Kalem
+Esans
+
+=== ekler-060 · hücre · sütun: Neyi kapsar?
+Kullanılan gram × birim fiyat
+
+=== ekler-061 · hücre · sütun: Kalem
+Fitil
+
+=== ekler-062 · hücre · sütun: Neyi kapsar?
+Fitil + yapıştırıcı
+
+=== ekler-063 · hücre · sütun: Kalem
+Kap / kalıp payı
+
+=== ekler-064 · hücre · sütun: Neyi kapsar?
+Kavanoz ya da kalıp fiyatı ÷ döküm sayısı
+
+=== ekler-065 · hücre · sütun: Kalem
+Boya, etiket
+
+=== ekler-066 · hücre · sütun: Neyi kapsar?
+Boya payı, ön ve alt etiket
+
+=== ekler-067 · hücre · sütun: Kalem
+Ambalaj
+
+=== ekler-068 · hücre · sütun: Neyi kapsar?
+Kutu, dolgu, kart
+
+=== ekler-069 · hücre · sütun: Kalem
+Enerji ve ekipman
+
+=== ekler-070 · hücre · sütun: Neyi kapsar?
+Elektrik, termometre, kazan payı
+
+=== ekler-071 · hücre · sütun: Kalem
+İşçilik
+
+=== ekler-072 · hücre · sütun: Neyi kapsar?
+Saat ücreti ÷ saatte yapılan mum
+
+=== ekler-073 · hücre · sütun: Kalem
+Birim maliyet
+
+=== ekler-074 · numara
+Ek 2
+
+=== ekler-075 · ALT BAŞLIK
+Terimler <em>sözlüğü</em>
+
+=== ekler-076 · terim
+Benmari
+
+=== ekler-077 · terim açıklaması
+Wax'ı doğrudan ateş yerine sıcak su üzerinde, dolaylı ısıyla eriten güvenli yöntem.
+
+=== ekler-078 · terim
+Buhurdanlık
+
+=== ekler-079 · terim açıklaması
+Wax melt'i tealight ya da elektrikli ısıtıcıyla eriterek koku yayan kap.
+
+=== ekler-080 · terim
+Çıtçıt
+
+=== ekler-081 · terim açıklaması
+Fitilin altındaki metal taban; fitili kabın dibinde sabit tutar.
+
+=== ekler-082 · terim
+CLP / SEA Yönetmeliği
+
+=== ekler-083 · terim açıklaması
+Kimyasalların sınıflandırma ve etiketlemesini düzenleyen AB mevzuatı ve Türkiye'deki uyumlu yönetmelik; kokulu mumlarda alerjen etiketini belirler.
+
+=== ekler-084 · terim
+Dinlendirme (kürlenme)
+
+=== ekler-085 · terim açıklaması
+Dökülen mumun yapısını ve kokusunu oturtması için beklenen süre. En az 24 saat; soyada en güçlü koku 1–2 hafta.
+
+=== ekler-086 · terim
+Döküm sıcaklığı
+
+=== ekler-087 · terim açıklaması
+Wax'ın kaba ya da kalıba döküldüğü sıcaklık; ısıtma sıcaklığından farklıdır.
+
+=== ekler-088 · terim
+Erime havuzu
+
+=== ekler-089 · terim açıklaması
+Yanan mumun yüzeyindeki sıvı wax tabakası. Sağlıklı mumda kenara ulaşır.
+
+=== ekler-090 · terim
+Esans doyum oranı
+
+=== ekler-091 · terim açıklaması
+Bir wax'ın terlemeden taşıyabildiği en yüksek esans oranı; Golden Soya Wax'ta ortalama %8.
+
+=== ekler-092 · terim
+EUH208 · H317
+
+=== ekler-093 · terim açıklaması
+Alerjen etiketinde kullanılan standart uyarı ifadeleri.
+
+=== ekler-094 · terim
+Fitil tutucu
+
+=== ekler-095 · terim açıklaması
+Fitili kabın ya da kalıbın ağzında ortalayan ve dik tutan ahşap aparat.
+
+=== ekler-096 · terim
+Frosting
+
+=== ekler-097 · terim açıklaması
+Soya wax yüzeyinde oluşan doğal beyaz kristaller. Yanışı etkilemez.
+
+=== ekler-098 · terim
+Granül boya
+
+=== ekler-099 · terim açıklaması
+Wax'ta çözünen yağ bazlı mum boyası. 10 g, 10–15 kg wax'ı renklendirir.
+
+=== ekler-100 · terim
+Havalandırma deliği
+
+=== ekler-101 · terim açıklaması
+Kalın mumlarda, hapsolan boşluğu açığa çıkarmak için fitil çevresine açılan delik.
+
+=== ekler-102 · terim
+IFRA
+
+=== ekler-103 · terim açıklaması
+Esansların güvenli kullanım sınırlarını belirleyen uluslararası standart. Mumlar Kategori 12'dedir.
+
+=== ekler-104 · terim
+Islak leke
+
+=== ekler-105 · terim açıklaması
+Cam kapta wax'ın camdan ayrıldığı, ıslak görünümlü bölgeler. Görseldir.
+
+=== ekler-106 · terim
+İkinci döküm
+
+=== ekler-107 · terim açıklaması
+Soğuma çukurunu doldurmak için, ilk dökümden ~3 °C sıcak wax'la yalnızca ilk seviyeye kadar yapılan tamamlama dökümü.
+
+=== ekler-108 · terim
+Jel mum
+
+=== ekler-109 · terim açıklaması
+Mineral yağ ve polimerden oluşan şeffaf mum malzemesi; kalın camda kullanılır.
+
+=== ekler-110 · terim
+Kesik kalıp
+
+=== ekler-111 · terim açıklaması
+Mumun kolay çıkması için yandan ya da arkadan kesilmiş silikon kalıp. Dökümden önce lastik ya da bantla sarılır.
+
+=== ekler-112 · terim
+Maça
+
+=== ekler-113 · terim açıklaması
+Bazı kalıplarla gelen plastik destek aparatı; sıcağa dayanıklı değildir.
+
+=== ekler-114 · terim
+Mantarlaşma
+
+=== ekler-115 · terim açıklaması
+Fitil ucunda biriken karbon topağı; fazla yakıtın işaretidir.
+
+=== ekler-116 · terim
+Mika, sedef
+
+=== ekler-117 · terim açıklaması
+Parıltı veren, wax'ta çözünmeyen toz; yalnızca dekoratif mumların dış yüzeyinde kullanılır.
+
+=== ekler-118 · terim
+MSDS / SDS
+
+=== ekler-119 · terim açıklaması
+Hammaddenin içerik ve güvenlik bilgilerini veren belge.
+
+=== ekler-120 · terim
+Net ağırlık
+
+=== ekler-121 · terim açıklaması
+Etikette yazılan mum miktarı: yalnızca wax + esans + boya; kap ve fitil hariç.
+
+=== ekler-122 · terim
+Ombre
+
+=== ekler-123 · terim açıklaması
+Aynı rengin tonlarının ya da komşu renklerin yumuşak geçişle katman katman dökülmesi.
+
+=== ekler-124 · terim
+Parafin
+
+=== ekler-125 · terim açıklaması
+Petrol kökenli wax. Parlak yüzey ve canlı renk verir; kalıpta %10 stearik asitle kullanılır.
+
+=== ekler-126 · terim
+Parlama noktası
+
+=== ekler-127 · terim açıklaması
+Esans buharının açık alevle tutuşabildiği sıcaklık. Jel mumda en az 77 °C olmalıdır.
+
+=== ekler-128 · terim
+Parti numarası
+
+=== ekler-129 · terim açıklaması
+Aynı seferde dökülen mumları tarif kaydına bağlayan numara; etikette yer alır.
+
+=== ekler-130 · terim
+Pillar (sütun)
+
+=== ekler-131 · terim açıklaması
+Kaba ihtiyaç duymadan kendi başına duran, sert wax'tan kalıp mumu.
+
+=== ekler-132 · terim
+Sıcak koku
+
+=== ekler-133 · terim açıklaması
+Yanan mumun erime havuzundan odaya yayılan koku.
+
+=== ekler-134 · terim
+Soğuk koku
+
+=== ekler-135 · terim açıklaması
+Yakılmamış mumun yakından hissedilen kokusu.
+
+=== ekler-136 · terim
+Stearik asit (starin)
+
+=== ekler-137 · terim açıklaması
+Parafini sertleştiren, opaklaştıran ve kalıptan çıkışı kolaylaştıran katkı.
+
+=== ekler-138 · terim
+Terleme
+
+=== ekler-139 · terim açıklaması
+Esansın yüzeye yağ damlacıkları olarak çıkması.
+
+=== ekler-140 · terim
+Ters döküm
+
+=== ekler-141 · terim açıklaması
+Silikon kalıpta kalıbın ağzının mumun tabanı, dipteki fitil deliğinin mumun tepesi olması.
+
+=== ekler-142 · terim
+Tünelleşme
+
+=== ekler-143 · terim açıklaması
+Mumun kenarları erimeden ortadan aşağı yanması.
+
+=== ekler-144 · terim
+Wax
+
+=== ekler-145 · terim açıklaması
+Mumun hem gövdesi hem yakıtı olan malzeme: soya, parafin, jel ve diğerleri.
+
+=== ekler-146 · terim
+Wax melt
+
+=== ekler-147 · terim açıklaması
+Buhurdanlıkta eritilerek koku yayan fitilsiz wax tableti.
+
+=== ekler-148 · terim
+Yanma testi
+
+=== ekler-149 · terim açıklaması
+Fitilin doğruluğunu ölçen, 4 saatlik döngülerle yapılan kontrollü yakma.
+
+=== ekler-150 · etiket
+Son
+
+=== ekler-151 · başlık
+Kapanış

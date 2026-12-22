@@ -1,0 +1,476 @@
+=== b06-001 · üst çubukta kısa bölüm adı
+Teknikler
+
+=== b06-002 · üst etiket
+Dekoratif Teknikler & Özel Mumlar
+
+=== b06-003 · BÖLÜM BAŞLIĞI
+Wax'a <em>biçim</em> vermek
+
+=== b06-004 · bölüm girişi
+Temeli kurdunuz; şimdi sıra mumu bir tasarım nesnesine dönüştürmekte. Katman, ombre, mermer, bubble ve şamdan mumlarından parafin sütuna, wax melt ve jel muma kadar atölyenin tüm özel tekniklerini bu bölümde bulacaksınız.
+
+=== b06-005 · madde
+Katmanlarda bir sonraki rengi, önceki katman tutunca ama hâlâ ılıkken dökün.
+
+=== b06-006 · madde
+Silikon kalıpta ilk dökülen renk, mum çıkınca en üstte görünür.
+
+=== b06-007 · madde
+Yakılacak mumda yanıcı süsler paketin dışında kalır; süs gömülen mum dekoratiftir.
+
+=== b06-008 · madde
+Wax melt'te %9–10, jel mumda %3–5 jele uygun esans kullanılır.
+
+=== b06-009 · ALT BAŞLIK
+Katmanlı <em>mum</em>
+
+=== b06-010 · paragraf
+Katmanlı mum, farklı renkleri üst üste dökerek oluşturulan çizgili bir efekttir. Sırrı zamanlamadadır: her katman, bir öncekinin yüzeyi taşıyacak kadar sertleştiğinde ama hâlâ ılıkken dökülür.
+
+=== b06-011 · adım/madde başlığı
+Renkleri ayrı hazırlayın
+
+=== b06-012 · paragraf
+Her renk için wax'ı ayrı potta eritip boyayın. Esansı her pota aynı oranda ekleyin.
+
+=== b06-013 · adım/madde başlığı
+İlk katmanı dökün
+
+=== b06-014 · paragraf
+İlk rengi kalıba dökün. Yüzeyin parmak izi bırakmayacak ama hâlâ yumuşak ve ılık kıvama gelmesini bekleyin.
+
+=== b06-015 · adım/madde başlığı
+İkinci katmanı ekleyin
+
+=== b06-016 · paragraf
+İkinci rengi ilkinden birkaç derece daha düşük sıcaklıkta, yavaşça dökün. Çok sıcak dökerseniz alttaki katmanı eritir ve renkler karışır.
+
+=== b06-017 · adım/madde başlığı
+Ritmi sürdürün
+
+=== b06-018 · paragraf
+İstediğiniz katman sayısına ulaşana kadar aynı ritimle devam edin.
+
+=== b06-019 · kutu etiketi
+Silikon kalıpta katman
+
+=== b06-020 · paragraf
+Mum kalıpta ters döküldüğü için <strong>ilk dökülen renk, mum kalıptan çıkınca en üstte görünür.</strong> Renk sırasını buna göre planlayın.
+
+=== b06-021 · kutu etiketi
+Katmanlar ayrılıyorsa
+
+=== b06-022 · paragraf
+Katmanlar birbirine tutunmuyor, aralarında çizgi ya da çatlak oluşuyorsa alttaki katmanı fazla soğutuyorsunuz demektir. Bir sonraki katmanı biraz daha erken dökün.
+
+=== b06-023 · ara başlık
+Eğik katman
+
+=== b06-024 · paragraf
+Düz katmanlar için kalıbı düz tutun. Diyagonal, hareketli katmanlar istiyorsanız kalıbı bir kutunun kenarına yaslayıp eğik konumda dökün ve her renkte açıyı değiştirin. Eğik dökümde kalıbın devrilmemesi için sağlam bir destek kullanın.
+
+=== b06-025 · ALT BAŞLIK
+Ombre: yumuşak <em>geçiş</em>
+
+=== b06-026 · paragraf
+Ombre, aynı rengin açıktan koyuya tonlarının (ya da gün batımı gibi komşu renklerin) katman katman, yumuşak geçişle dökülmesidir. Katmanlı mumla aynı tekniktir; fark, tonların birbirine yakın seçilmesidir.
+
+=== b06-027 · ekran okuyucu etiketi
+Ombre: üç ton turuncu katmanlar
+
+=== b06-028 · şema yazısı · Şekil 6.1 · en çok ~41 karakter
+1. dökülen = en açık
+
+=== b06-029 · şema yazısı · Şekil 6.1 · en çok ~74 karakter
+Kalıptan çıkınca en üstte
+
+=== b06-030 · şema yazısı · Şekil 6.1 · en çok ~43 karakter
+2. ara ton
+
+=== b06-031 · şema yazısı · Şekil 6.1 · en çok ~42 karakter
+İlk katman jel kıvamındayken
+
+=== b06-032 · şema yazısı · Şekil 6.1 · en çok ~67 karakter
+3. en koyu
+
+=== b06-033 · şema yazısı · Şekil 6.1 · en çok ~65 karakter
+Mumun tabanı olur
+
+=== b06-034 · şema yazısı · Şekil 6.1 · en çok ~18 karakter
+Ton hazırlama
+
+=== b06-035 · şema yazısı · Şekil 6.1 · en çok ~21 karakter
+Wax'ı üçe bölün.
+
+=== b06-036 · şema yazısı · Şekil 6.1 · en çok ~22 karakter
+Açık: birkaç tane
+
+=== b06-037 · şema yazısı · Şekil 6.1 · en çok ~22 karakter
+Orta: 2 katı boya
+
+=== b06-038 · şema yazısı · Şekil 6.1 · en çok ~21 karakter
+Koyu: 3–4 katı
+
+=== b06-039 · şekil yazısı
+<b>Şekil 6.1</b> Silikon kalıpta ombre planı. Kavanozda sıra terstir: ilk dökülen en altta kalır.
+
+=== b06-040 · ALT BAŞLIK
+Mermer ve <em>ebru</em>
+
+=== b06-041 · paragraf
+Mermer efekti, iki rengin birbirine tam karışmadan damarlar oluşturmasıyla elde edilir. Her mum benzersiz çıkar ve tam da bu yüzden değerlidir.
+
+=== b06-042 · adım/madde başlığı
+Ana rengi hazırlayın
+
+=== b06-043 · paragraf
+Açık ana rengi (genelde krem ya da beyaz) potta hazırlayın.
+
+=== b06-044 · adım/madde başlığı
+İkinci rengi damlatın
+
+=== b06-045 · paragraf
+Koyu ikinci rengi ayrı bir kapta eritin ve ana rengin üzerine birkaç noktadan damlalar hâlinde ekleyin. Az miktar yeterlidir.
+
+=== b06-046 · adım/madde başlığı
+Hafifçe çevirin
+
+=== b06-047 · paragraf
+Bir şişle wax'ı bir iki kez, nazikçe çevirin. Fazla karıştırırsanız mermer değil, damarsız düz bir renk elde edersiniz.
+
+=== b06-048 · adım/madde başlığı
+Hemen dökün
+
+=== b06-049 · paragraf
+Damarlar kaybolmadan kalıba dökün.
+
+=== b06-050 · kutu etiketi
+Az, çoktan iyidir
+
+=== b06-051 · paragraf
+İki dönüş genelde en doğal damarı verir. Emin değilseniz durun. Parafinde %2–3 stearik asit ile benekli, alacalı bir desen de elde edilebilir; %10 stearik ise deseni bastırır.
+
+=== b06-052 · ALT BAŞLIK
+Süsleme ve <em>gömme</em> objeler
+
+=== b06-053 · paragraf
+Kuru çiçekler, kurutulmuş narenciye dilimleri ya da renkli wax parçaları mumunuza karakter katar. Ama burada güvenlik teknikten önce gelir.
+
+=== b06-054 · fotoğraf açıklaması
+Mutfak tezgâhında kuru çiçeklerle mum hazırlayan kişi
+
+=== b06-055 · şekil yazısı
+<b>Şekil 6.2</b> Kuru çiçek ve botanikler yanıcıdır: yakılacak mumda paketin dışında kalır; muma gömülürse ürün dekoratif olarak sunulur.
+
+=== b06-056 · kutu etiketi
+Dikkat · Yanıcı süslemeler
+
+=== b06-057 · paragraf
+Kuru çiçek, kahve çekirdeği, tarçın, kuru portakal, ahşap, kurdele, sim ve yaldızlı kâğıt yanıcıdır. Erime havuzuna giren her yanıcı obje alevi kontrolsüz büyütebilir. Yakılacak bir mumun içine ya da yüzeyine bu süsleri gömmeyin: kap mumunda erime havuzu kenara kadar ulaşır, kalıp mumunda kalıbın dibi mumun tepesi olur. Yanıcı süsleri <strong>paketin dışında</strong>, kurdelede ya da kapakta kullanın ve yakmadan önce çıkarılması gerektiğini yazın.
+
+=== b06-058 · ara başlık
+Yalnızca yakılmayacak dekoratif mumlar için
+
+=== b06-059 · paragraf
+Süsü muma gömmek isterseniz ürünü <strong>"Dekoratif ürün, yakmayın"</strong> notuyla sunun.
+
+=== b06-060 · adım/madde başlığı
+İnce taban
+
+=== b06-061 · paragraf
+Kabın ya da kalıbın dibine ince bir wax katmanı dökün ve hafifçe tutmasını bekleyin.
+
+=== b06-062 · adım/madde başlığı
+Objeleri kenara yerleştirin
+
+=== b06-063 · paragraf
+Süsleri dış yüzeye yakın konumlandırın; asla fitilin çevresine koymayın. Önce eriyik wax'a batırmak hava kabarcığını azaltır.
+
+=== b06-064 · adım/madde başlığı
+Tamamlayın
+
+=== b06-065 · paragraf
+Kalan wax'ı dikkatle dökün ve objeleri yerinde sabitleyin.
+
+=== b06-066 · paragraf
+Kuru narenciye ve kalın botanikleri dekoratif mumda kalıcı yapmanın yolu: süsü, kalıptan çıkmış mumun dış yüzeyine bastırıp üzerini ince bir wax katıyla mühürlemek. Süs böylece dış "gömlek" içinde kalır; bu mum da yakılmaz.
+
+=== b06-067 · ALT BAŞLIK
+Bubble <em>mum</em>
+
+=== b06-068 · paragraf
+Bubble mumlar, birbirine kenetlenmiş küplerden oluşan sevilen formlarıyla hem ilk deneme hem hediye için idealdir. Mini Bubble (yaklaşık 47 g) küçük kutulu setlerde ve ikramlıkta, Büyük Bubble (yaklaşık 135 g) tek hediyede öne çıkar. Bubble Kabak (146 g) ve Silindir Bubble (190 g) aileyi tamamlar.
+
+=== b06-069 · fotoğraf açıklaması
+Mermer zemin üzerinde beyaz bubble mum
+
+=== b06-070 · şekil yazısı
+<b>Şekil 6.3</b> Bubble mumun gücü formundadır; sade renk ve temiz yüzey en şık sonucu verir.
+
+=== b06-071 · paragraf
+Döküm akışı Proje A (Bölüm 2.3) ile aynıdır. Bubble'a özel noktalar:
+
+=== b06-072 · madde
+<strong>Sade tutun.</strong> Bubble'ın gücü formundadır. İçine sim ya da kuru çiçek eklemeyin; renkle ve kokuyla oynayın.
+
+=== b06-073 · madde
+<strong>Çıkıntıları çekmeyin.</strong> Kalıbı sıyırırken küplerin köşelerini destekleyin; fitili kulp gibi kullanmayın.
+
+=== b06-074 · madde
+<strong>Tam soğumadan paketlemeyin.</strong> Ilık mum ambalajda iz alır.
+
+=== b06-075 · madde
+<strong>Doğru yaktırın.</strong> Kurdele ve kâğıt süsler yakmadan önce çıkarılmalı; mum ısıya dayanıklı bir tabakta yakılmalıdır.
+
+=== b06-076 · ALT BAŞLIK
+Şamdan <em>mumları</em>
+
+=== b06-077 · paragraf
+İnce, uzun şamdan mumları masaya zarif bir dikeylik katar. Şamdan Mum Silikon Kalıbı serisi (M1–M11) yaklaşık 21–22 cm boyunda, 1,9–2,6 cm çapında mumlar verir ve kalıp başına yaklaşık 41–71 g mum alır. Hayalet Şamdan (22 × 3,8 cm, yaklaşık 95 g) daha belirgin, heykelsi bir form sunar.
+
+=== b06-078 · paragraf
+Şamdan M1–M11 ve Hayalet Şamdan kalıplarımız, ince ve uzun mumu rahat çıkarmanız için <strong>kesik gönderilir</strong>. Bunları kesmeyin; her dökümden önce kalıbın çevresini kesik boyunca para lastiği ya da koli bandıyla sıkıca sarın. Sarmazsanız wax kesikten sızar.
+
+=== b06-079 · adım/madde başlığı
+Sarın ve dik tutun
+
+=== b06-080 · paragraf
+Kalıbı lastik ya da bantla sarın; uzun kalıbı bir bardak ya da kutu içinde dik ve sabit tutun.
+
+=== b06-081 · adım/madde başlığı · 2 yerde
+Fitil
+
+=== b06-082 · paragraf
+Mumlanmış ince fitili kalıp boyundan birkaç santim uzun kesip geçirin, tutucuyla ortalayın ve gerin. İnce mumda fitilin ortada olması daha da kritiktir.
+
+=== b06-083 · adım/madde başlığı · 2 yerde
+Döküm
+
+=== b06-084 · paragraf
+Pillar Soy Wax genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. İnce bir akışla dökün; ince ve uzun kalıpta kabarcıkların yükselmesi için kalıba hafifçe vurun.
+
+=== b06-085 · adım/madde başlığı · 2 yerde
+Çıkarma
+
+=== b06-086 · paragraf
+Lastiği ya da bandı açın, kesiği iki yana aralayın ve kalıbı mumdan sıyırın. İnce uçlar ılıkken kopar: üç işareti (Bölüm 3.7) mutlaka bekleyin.
+
+=== b06-087 · kutu etiketi
+Şamdana oturtmak
+
+=== b06-088 · paragraf
+Mumu şamdana dik ve sağlam oturtun; sallanan mumu yakmayın. Şamdan mumlarını cereyansız ortamda yakın; ince mum hava akımına daha duyarlıdır.
+
+=== b06-089 · ALT BAŞLIK
+Parafin sütun <em>mumu</em>
+
+=== b06-090 · paragraf
+Parlak yüzey, canlı renk ve keskin detay istiyorsanız parafin iyi bir seçimdir. Parafin kalıp mumunda büzülme belirgindir; bu yüzden ikinci döküm yöntemin doğal bir parçasıdır.
+
+=== b06-091 · adım/madde başlığı
+Hazırlık
+
+=== b06-092 · paragraf
+Kalıbı temizleyip kurulayın, fitili geçirip ortalayın. Yeni bir kalıpta önce birkaç santim wax dökerek sızıntıyı kontrol edin.
+
+=== b06-093 · adım/madde başlığı
+Eritme
+
+=== b06-094 · paragraf
+Parafini ve %10 stearik asidi birlikte tartıp eritin (1 kg parafine 100 g). 85–88 °C'ye ısıtın; <strong>93 °C'yi asla aşmayın.</strong>
+
+=== b06-095 · adım/madde başlığı · 2 yerde
+Renk ve koku
+
+=== b06-096 · paragraf
+Boyayı ekleyin; ocaktan alınca esansı ekleyip 1–2 dakika karıştırın. Sütun mumlarında esansı %4–6'da tutun; fazlası yüzeye terler. İkinci döküm için wax'ın bir kısmını ayırın.
+
+=== b06-097 · paragraf
+Boncuk parafin yaklaşık 70 °C'de, sütun mumları 77–82 °C'de dökülür. Düz zeminde yavaşça dökün. Yüzeyde katman çizgisi görürseniz bir sonraki dökümde sıcaklığı birkaç derece artırın.
+
+=== b06-098 · adım/madde başlığı
+Havalandırma
+
+=== b06-099 · paragraf
+Yüzeyde kabuk oluşunca fitil çevresine, kenarlardan uzak, mumun yaklaşık ¾ derinliğine kadar birkaç delik açın. Soğudukça tekrarlayın.
+
+=== b06-100 · adım/madde başlığı
+İkinci döküm
+
+=== b06-101 · paragraf
+Ayırdığınız wax'ı ilk dökümden yaklaşık 3 °C sıcak ısıtın (en fazla 88 °C) ve çukuru yalnızca ilk döküm seviyesine kadar doldurun.
+
+=== b06-102 · paragraf
+Tamamen soğuyunca çıkarın. Alttaki fitili dip hizasında, üstteki fitili 0,5 cm bırakarak kesin.
+
+=== b06-103 · kutu etiketi
+Parafin mi, soya mı?
+
+=== b06-104 · paragraf
+Parafin daha parlak, daha canlı renkli ve daha keskin detaylıdır; soya wax ise kremsi, mat ve pastel bir görünüm verir. Parafin isi siyah, soya isi beyazımsıdır; ikisi de doğru fitille temiz yanar. Parafin eritirken ortamı mutlaka havalandırın.
+
+=== b06-105 · ALT BAŞLIK
+Wax <em>melt</em>
+
+=== b06-106 · paragraf
+Wax melt, fitilsiz kokulu wax tabletidir. Buhurdanlıkta (tealight ya da elektrikli ısıtıcıyla) eritilerek odaya koku yayar; alev wax'a değmediği için kokuyu güçlü ve temiz verir. Küçük silikon kalıplarla kolayca hazırlanır: Mini Puffy Bulut (~38 g), Mini Bubble (~47 g), Bulut (~47 g), Gül (~46 g), Ay ve Güneş (~58 g), Noel Baba'nın Kızağı (~33 g).
+
+=== b06-107 · adım/madde başlığı
+Kalıbı hazırlayın
+
+=== b06-108 · paragraf
+Yıkayıp kurulayın ve düz bir tepsiye koyun. Ayırıcı gerekmez.
+
+=== b06-109 · adım/madde başlığı
+Wax'ı tartın
+
+=== b06-110 · paragraf
+Toplam = kapasite × göz sayısı; wax = toplam ÷ 1,10 (%10 esans için). Pot payı için wax'a %5–10 ekleyin. Wax olarak Pillar Soy Wax kullanın.
+
+=== b06-111 · adım/madde başlığı
+Eritin ve renklendirin
+
+=== b06-112 · paragraf
+80–85 °C'ye ısıtın; isteğe bağlı olarak boyayı ekleyin (1 kg'a 0,7–1 g).
+
+=== b06-113 · adım/madde başlığı
+Esans
+
+=== b06-114 · paragraf
+Ocaktan alın, <strong>%9–10</strong> esans ekleyip 1–2 dakika karıştırın. İki kokuyu karıştırırsanız toplam %10'u geçmesin.
+
+=== b06-115 · adım/madde başlığı
+Dökün ve çıkarın
+
+=== b06-116 · paragraf
+Pillar Soy Wax genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. İnce bir akışla dökün; tamamen donunca kenardan esneterek çıkarın.
+
+=== b06-117 · adım/madde başlığı
+Dinlendirin
+
+=== b06-118 · paragraf
+Kapalı kutuda, serin ve karanlıkta kullanmadan önce en az 24 saat; en güçlü koku için 1–2 hafta bekletin.
+
+=== b06-119 · kutu etiketi
+Buhurdanlık kullanımı
+
+=== b06-120 · paragraf
+Hazne temiz olsun, içine bir tablet koyun; tealight'ı yakın ya da elektrikli ısıtıcıyı açın. Tealight'lı buhurdanlıkta açık alev vardır: gözünüzün önünden ayırmayın, yanıcı eşyalardan en az 30 cm uzak tutun. Koku azalınca kapatın; wax donunca çıkarın (zorlanırsanız soğumuş hazneyi birkaç dakika buzdolabına koyun). Sıvı wax'ı lavaboya dökmeyin.
+
+=== b06-121 · paragraf
+Şeker, çikolata ya da kek görünümlü wax melt yapmayın; çocuklar yiyecekle karıştırabilir. Uyarı etiketini kutu kapağının içine koyun: ürün adı, net ağırlık, kullanım ve güvenlik uyarıları, üretici bilgisi.
+
+=== b06-122 · ALT BAŞLIK
+Jel <em>mum</em>
+
+=== b06-123 · paragraf
+Jel mum, şeffaflığıyla içine yerleştirilen süsleri bir vitrin gibi gösterir. Mineral yağ ve polimerden oluşur; davranışı wax'tan farklıdır ve kendi kuralları vardır.
+
+=== b06-124 · adım/madde başlığı
+Kabı hazırlayın
+
+=== b06-125 · paragraf
+Kalın, ısıya dayanıklı bir camı yıkayın, kurulayın ve hafifçe ılıtın. Tek bir su damlası jeli bulanıklaştırır.
+
+=== b06-126 · paragraf
+Çıtçıtlı fitili yapıştırıcıyla tam ortaya sabitleyin; normalden bir boy güçlü fitil seçin. Üstte ahşap tutucuyla ortalayın.
+
+=== b06-127 · adım/madde başlığı
+Süsler
+
+=== b06-128 · paragraf
+Yalnızca yanmayan süsler kullanın: cam taş, deniz kabuğu, seramik. Kuru çiçek ve ahşap tutuşur. Süsleri fitilden uzak, dibe ve kenarlara dizin; önce eriyik jele batırın.
+
+=== b06-129 · adım/madde başlığı
+Eritin
+
+=== b06-130 · paragraf
+Jeli küçük parçalar hâlinde, benmaride metal kaşıkla yavaşça karıştırarak 90–95 °C'ye ısıtın. Ahşap çubuk ve hızlı karıştırma köpük yapar.
+
+=== b06-131 · paragraf
+Çok az boya ve %3 ile başlayan (en fazla %5) jele uygun esans ekleyin. Esansın parlama noktası en az 77 °C olmalıdır. Cage Art Studio esanslarının jel uyumluluğu ürün sayfasında yazmaz; jelde kullanmadan önce bize sorun ya da kokusuz çalışın. Jelde damla damla koku cepleri oluşursa o mumu yakmayın.
+
+=== b06-132 · adım/madde başlığı
+Dökün
+
+=== b06-133 · paragraf
+Camın iç kenarından, alçaktan ve yavaşça dökün. Süslüyse önce yarıya kadar dökün, jel tutunca kalanı ekleyin.
+
+=== b06-134 · adım/madde başlığı
+Kabarcıklar ve bitiş
+
+=== b06-135 · paragraf
+Yüzeydeki kabarcıkları ısı tabancasıyla patlatın (çakmak ya da alev kullanmayın). Cereyansız ortamda soğutun; fitili 5–6 mm'ye kesin.
+
+=== b06-136 · kutu etiketi
+Jel mum güvenliği
+
+=== b06-137 · paragraf
+Jel mumdaki asıl risk, ısınan camın zorlanmasıdır: yalnızca kalın, ısıya dayanıklı cam kullanın ve fitili tam ortada tutun. Jeli normal wax'la karıştırmayın. İçecek görünümlü jel mumları çocuklardan uzak tutun ve etikette açıkça "mum" olduğunu yazın.
+
+=== b06-138 · ALT BAŞLIK
+Eski mumları <em>yeniden</em> değerlendirmek
+
+=== b06-139 · paragraf
+Kavanozun dibinde kalan wax'lar ya da başarısız denemeler çöpe gitmek zorunda değil.
+
+=== b06-140 · adım/madde başlığı
+Ayırın
+
+=== b06-141 · paragraf
+Artıkları türe (soya, parafin, jel) ve renge göre ayırın. Jeli wax'la asla karıştırmayın.
+
+=== b06-142 · adım/madde başlığı
+Kavanozdan alın
+
+=== b06-143 · paragraf
+Kavanozu ılık sudan başlayan bir benmariye oturtun (ani ısı camı çatlatır); kenarlar eriyince wax'ı kaşıkla pota alın.
+
+=== b06-144 · adım/madde başlığı
+Ayıklayın
+
+=== b06-145 · paragraf
+Eski fitili, çıtçıtı, kibrit artıklarını ve kararmış parçaları çıkarın.
+
+=== b06-146 · adım/madde başlığı
+Eritin ve süzün
+
+=== b06-147 · paragraf
+Wax'ı eritip ince bir süzgeçten geçirin.
+
+=== b06-148 · adım/madde başlığı
+Yeni fitille dökün
+
+=== b06-149 · paragraf
+Her zaman yeni fitil kullanın. Ek esansı az tutun; toplam %10'u geçmesin. Koku ilk mum kadar güçlü olmayabilir.
+
+=== b06-150 · küçük not
+Kalıpta kalan mumu kalıbın içinde eritmeyin; çıkarıp potta eritin.
+
+=== b06-151 · ALT BAŞLIK
+Son <em>dokunuşlar</em>
+
+=== b06-152 · kart başlığı
+Pürüzsüz yüzey
+
+=== b06-153 · paragraf
+Küçük pürüzleri ve yüzey kabarcıklarını ısı tabancası ya da saç kurutma makinesiyle kısa, dairesel hareketlerle eritin.
+
+=== b06-154 · kart başlığı
+Düz taban
+
+=== b06-155 · paragraf
+Kalıp mumunun tabanı eğriyse, ılık ve düz bir tavada birkaç saniye döndürerek eritin; mum dengeli durur.
+
+=== b06-156 · kart başlığı
+Fitil bitişi
+
+=== b06-157 · paragraf
+Kalıptan çıkan mumda fitili tepeden 0,5 cm, tabandan sıfır kesin. Temiz bir fitil ucu profesyonel görünür.
+
+=== b06-158 · kart başlığı
+Parlak yüzey
+
+=== b06-159 · paragraf
+Figürlü mumlarda mum cilasıyla (Bölüm 5.8) parlak, korunaklı bir yüzey elde edin.
