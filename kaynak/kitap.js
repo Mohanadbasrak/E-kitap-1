@@ -89,7 +89,7 @@
     dil = yeni;
     belgeyiAyarla();
     eski.el.parentNode.replaceChild(k.el, eski.el);
-    if (!k.kurulu) kur(k);
+    if (k.kurulu) k.tabloIpucu(); else kur(k);
     durumTasi(eski.el, k.el);
     k.hesapla();
     yereGit(k.el, yer);
@@ -133,7 +133,7 @@
     var boylar = ['s', 'm', 'l'];
     $('fsBtn').addEventListener('click', function(){
       var y = boylar[(boylar.indexOf(html.getAttribute('data-fs')) + 1) % boylar.length];
-      html.setAttribute('data-fs', y); depo.koy('cas-fs', y);
+      html.setAttribute('data-fs', y); depo.koy('cas-fs', y); k.tabloIpucu();
     });
 
     /* ---------- Dil menüsü ---------- */
@@ -321,6 +321,15 @@
 
     k.hesapla = function(){ calcKalip(); calcTers(); calcMalzeme(); calcMaliyet(); };
     k.hesapla();
+
+    /* ---------- Ekrana sığmayan tabloların altında "yana kaydırın" yazar ---------- */
+    var tablolar = hepsi('.tbl > .scroll');
+    k.tabloIpucu = function(){
+      var tasan = tablolar.map(function(t){ return t.scrollWidth > t.clientWidth + 2; });
+      tablolar.forEach(function(t, i){ t.parentNode.classList.toggle('kayar', tasan[i]); });
+    };
+    k.tabloIpucu();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(k.tabloIpucu);
   }
 
   /* =========================================================
@@ -337,6 +346,7 @@
     });
   }
   window.addEventListener('scroll', kaydirildi, { passive: true });
+  window.addEventListener('resize', function(){ kokler[dil].tabloIpucu(); });
   document.addEventListener('keydown', function(e){
     if (e.key !== 'Escape') return;
     var k = kokler[dil]; if (k.menuAcik()) k.menuKapat(true); else k.cekmeceKapat();

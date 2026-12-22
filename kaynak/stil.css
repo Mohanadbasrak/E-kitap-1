@@ -232,7 +232,7 @@ tr.hl td{background:var(--cream)}
 .tbl .cap{font-size:.82rem;color:var(--muted);margin-top:10px;line-height:1.55}
 .tbl .cap b,figcaption b{color:var(--ink);font-weight:600;margin-inline-end:4px}
 .swipe-hint{display:none;font-size:.75rem;color:var(--soft);margin:6px 2px 0}
-@media (max-width:600px){.swipe-hint{display:block}}
+.tbl.kayar .swipe-hint{display:block}
 
 /* ---------- ŞEKİL ---------- */
 figure{margin:26px 0;break-inside:avoid;background:var(--panel);border-radius:22px;padding:12px}
