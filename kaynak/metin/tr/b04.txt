@@ -428,7 +428,7 @@ Kabı ılıtma
 &lt; 38 <small>°C</small>
 
 === b04-144 · sayı kartı: açıklama
-Soğuk camda ıslak leke ve frosting azalır.
+Ilık camda ıslak leke ve frosting azalır.
 
 === b04-145 · kutu etiketi
 Parlama noktası efsanesi
@@ -536,10 +536,10 @@ Kullanılan wax
 Artan wax
 
 === b04-180 · küçük not
-Pot payı dâhil edilmemiştir; çok sayıda dökümde 1 adet eksik planlayın.
+Pot payı ve ikinci döküm dâhil değildir; sayıyı %5–10, en az 1 adet eksik planlayın.
 
 === b04-181 · yalnız baskıda görünen formül notu
-Formül: Adet = Wax × (1 + oran) ÷ Kapasite (aşağı yuvarlanır) · Gereken esans = Adet × Kapasite − Kullanılan wax
+Formül: Adet = Wax × (1 + oran) ÷ Kapasite (aşağı yuvarlanır) · Kullanılan wax = Adet × Kapasite ÷ (1 + oran) · Gereken esans = Kullanılan wax × oran
 
 === b04-182 · ALT BAŞLIK
 Çoklu sipariş ve <em>ölçekleme</em>
@@ -704,7 +704,7 @@ Döküm
 Pillar Soy Wax genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. Kalıptan çıkarma genellikle 3–5 saat (kalıbın boyutuna göre).
 
 === b04-236 · yalnız baskıda görünen formül notu
-Formül: Wax = Kapasite × Adet ÷ (1 + oran) × (1 + pay) · Esans = Wax × oran · Boya = Wax (kg) × 0,7–1 g · Parafinde stearik = Wax × 0,10
+Formül: Wax = Kapasite × Adet ÷ (1 + oran) × (1 + pay) · Esans = Wax × oran · Boya = Wax (kg) × 0,7–1 g · Parafinde stearik = Wax ÷ 11 (parafinin %10'u)
 
 === b04-237 · ALT BAŞLIK
 Mum kaç saat <em>yanar?</em>

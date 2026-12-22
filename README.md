@@ -1,12 +1,20 @@
 # Mum Yapımı — Sıfırdan Sanata
 
-**Cage Art Studio** tarafından hazırlanan *Sıfırdan Mum Yapımı ve Satış Rehberi* e-kitabı.
+**Cage Art Studio** tarafından hazırlanan *Sıfırdan Mum Yapımı ve Satış Rehberi* e-kitabı. Türkçe, İngilizce ve Arapça, aynı bağlantıda.
 
-- **Canlı sürüm:** https://mohanadbasrak.github.io/E-kitap-1/ (GitHub Pages, `main` dalından yayınlanır)
-- **Güncel sürüm:** 2.0.0 · Kasım 2026
-- **Biçim:** Tek dosya `index.html` (fotoğraflar dosyanın içine gömülüdür, ek dosya gerekmez)
+- **Canlı sürüm** (GitHub Pages, `main` dalından yayınlanır):
+
+  | Dil | Bağlantı |
+  |---|---|
+  | Türkçe | https://mohanadbasrak.github.io/E-kitap-1/ |
+  | İngilizce | https://mohanadbasrak.github.io/E-kitap-1/?lang=en |
+  | Arapça | https://mohanadbasrak.github.io/E-kitap-1/?lang=ar |
+
+- **Güncel sürüm:** 2.0.0 (Türkçe Kasım 2026, İngilizce ve Arapça Aralık 2026)
+- **Biçim:** Tek dosya `index.html`. Üç dilin metni ve fotoğraflar dosyanın içindedir, ek dosya gerekmez.
 
 > `main` dalına yapılan her push canlı kitabı değiştirir. Değişiklikleri önce ayrı bir dalda hazırlayın.
+> `index.html` dosyasını elle değiştirmeyin; `kaynak/` klasöründeki metinlerden kurulur (aşağıda "Kitabı düzenleme").
 
 ---
 
@@ -14,13 +22,61 @@
 
 | Ortam | Nasıl? |
 |---|---|
+| Dil değiştirme | Üst çubuktaki dil düğmesi (TR / EN / AR). Okuduğunuz yer, hesaplayıcılara yazdığınız sayılar ve işaretlediğiniz listeler korunur. Seçiminiz hatırlanır. Dil bağlantıları kapakta ve İçindekiler menüsünde de vardır. |
 | Telefon / tablet | Bağlantıyı açın. Üstteki **İçindekiler** düğmesi tüm bölümlere götürür. **Aa** yazı boyutunu değiştirir. Kitap, kaldığınız bölümü hatırlar. |
 | Bilgisayar | Aynı bağlantı. Hesaplayıcılar sayfanın içinde çalışır. |
-| A4 baskı / PDF | İçindekiler menüsündeki **A4 yazdır / PDF** düğmesi ya da tarayıcının Yazdır komutu. Chrome ile 111 sayfa çıkar. İçindekiler sayfa numaralıdır; her sayfada üst bilgi ve sayfa numarası bulunur. Hesaplayıcılar baskıda formül kutusuna dönüşür. |
+| A4 baskı / PDF | İçindekiler menüsündeki **A4 yazdır / PDF** düğmesi ya da tarayıcının Yazdır komutu. Açık olan dilde basılır. Chrome ile Türkçe 111, İngilizce 114, Arapça 112 sayfa çıkar. İçindekiler sayfa numaralıdır; her sayfada üst bilgi ve sayfa numarası bulunur. Hesaplayıcılar baskıda formül kutusuna dönüşür. |
+
+---
+
+## Kitabı düzenleme
+
+Kitabın metni, tasarımı ve fotoğrafları `kaynak/` klasöründedir. Bir cümleyi değiştirmek için ilgili dosyayı düzenleyip kitabı yeniden kurun:
+
+```
+kaynak/metin/tr|en|ar/*.txt   üç dilin metni; bölüm bölüm, her paragraf ayrı girdi
+kaynak/gorsel/                fotoğraflar
+kaynak/iskelet.html           sayfa düzeni ve şemalar (üç dilde ortak)
+kaynak/stil.css, kitap.js     tasarım, dil seçimi ve hesaplayıcılar
+kaynak/SOZLUK.md, CEVIRI.md   terimler ve çeviri kuralları
+```
+
+1. Metni değiştirin. Aynı girdiyi (örneğin `b03-222`) üç dilde de güncelleyin.
+2. Çeviriyi denetleyin: `python3 kaynak/denetle.py en` ve `python3 kaynak/denetle.py ar`.
+3. Kitabı kurun: `python3 kaynak/derle.py`.
+4. Baskı sayfalarını ölçüp yeniden kurun: `python3 kaynak/pdf.py tr --olc` (sonra `en` ve `ar`), ardından yine `python3 kaynak/derle.py`.
+5. PDF almak için: `python3 kaynak/pdf.py en --cikti kitap-en.pdf`.
+
+Ölçüm ve PDF için Node.js, Playwright ve Python'da `pypdf` ile `Pillow` gerekir.
 
 ---
 
 ## Sürüm geçmişi
+
+### [2.0.0 · İngilizce ve Arapça] — 2026-12-22
+
+Kitabın tamamı İngilizceye ve Arapçaya çevrildi. Türkçe metinde yalnız aşağıdaki 11 küçük düzeltme var; ölçüler ve anlatım aynı.
+
+- **Aynı bağlantıda üç dil.** Üst çubuğa dil düğmesi eklendi. Dil değişince okunan yer korunur; hesaplayıcılara girilen sayılar, işaretlenen listeler ve açık kartlar taşınır. Her dilin kendi bağlantısı da var (`?lang=en`, `?lang=ar`).
+- **Eksiksiz çeviri.** Metin, 34 fotoğrafın açıklaması, 22 şemanın yazıları, tablolar, hesaplayıcılar, sorun arama kutusu, formlar ve sözlük üç dilde. Sözlük her dilde kendi alfabesine göre sıralı.
+- **Arapça sağdan sola.** Sayfa düzeni, menü ve şemaların okuma yönü Arapçaya göre çevrildi.
+- **Yazı tipleri cagearts.com ile aynı:** Türkçe ve İngilizcede Manrope ve Inter Tight; Arapçada sitenin Arapça sayfalarındaki El Messiri ve IBM Plex Sans Arabic.
+- **Türkiye'ye özgü bilgiler** (etiket mevzuatı, vergi, TL fiyatları, özel günler) çeviride Türkiye'ye ait olduğu belirtilerek verildi.
+- **Baskı:** Her dil A4 olarak basılabilir; içindekiler numaraları her dil için ayrı ölçüldü.
+- **Kaynak dosyalar:** Kitap artık `kaynak/` klasöründeki metin dosyalarından kuruluyor.
+- **Küçük düzeltmeler (üç dilde):** Sayfa kenarında beliren ince gri çizgi giderildi. Bölüm bağlantıları doğru başlığa iniyor. Dik fotoğraflar yüklenirken sayfa kaymıyor. Önsözdeki alt başlığın sözcük aralığı ve etiket şemasındaki boş çubuk düzeltildi.
+
+#### Türkçe metindeki düzeltmeler
+
+Çeviri sırasında bulunan eksik ya da çelişkili ifadeler üç dilde de düzeltildi:
+
+- **Stearik hesabı (Bölüm 04, baskıdaki formül):** "Wax × 0,10" yerine "Wax ÷ 11 (parafinin %10'u)". Ekrandaki hesaplayıcı zaten doğruydu.
+- **"Elimdeki wax" formülü (Bölüm 04):** Kullanılan wax'ın nasıl bulunduğu yazıldı; not, ikinci döküm payını da anıyor.
+- **Kesim (Bölüm 03, Şekil 3.2 ve soru tablosu):** "İlk dökümden önce" yerine "dökümden önce, kalıp boşken". Sonradan kesilen kalıplar için de geçerli olduğu artık açık.
+- **Fitil takma (Bölüm 02 ve Şekil 3.3):** Şema yazısı adımlarla aynı: kancalı iğne dipteki delikten girer, fitili takıp geri çeker.
+- **Döküm sıcaklığı (Bölüm 02):** Özet kutusunda 55–60 °C'nin Golden Soya Wax için olduğu yazıldı. "Eridiği anda dökmeyin" uyarısındaki 45–50 °C kaldırıldı; asıl hata, wax'ı ısıtmadan dökmek.
+- **Dinlendirme (Bölüm 02, Şekil 2.7):** Kapağın mum donduktan sonra kapatılacağı eklendi.
+- **Kabı ılıtma (Bölüm 04):** Not, ılık camın yararını söyleyecek biçimde düzeltildi.
 
 ### [2.0.0] — 2026-11-19
 
@@ -223,7 +279,7 @@ Kitapta değişiklik yaparken şu kurallara uyun:
 **Kitapta yer almayacaklar**
 - Jesmonite ve "vakumlu döküm" vurgusu.
 - Fitil yapımı ve silikon kalıp yapımı (öğretilmez).
-- Etsy ve "toptan" kelimesi.
+- Etsy ve "toptan" kelimesi (çevirilerde "wholesale" ve "بالجملة").
 - Taş tozu, beton ve alçı karışım oranları.
 
 **Kaynaklar**
@@ -240,4 +296,4 @@ Kitapta değişiklik yaparken şu kurallara uyun:
 - Bazı blog yazıları e-kitabı "12 reçete" ile tanıtıyor. 2.0.0 sürümünde 16 reçete var; ilgili yazılar güncellenebilir.
 - "Evde mum yapıp satmak" yazısındaki alerjen tablosu "hassaslaştırıcıların toplamı %1" diyor. Kitapta eşikler tek bileşen için verildi; blogdaki satır da buna göre güncellenebilir.
 - Maliyet örneğindeki fiyatlar Ekim 2026 tarihlidir. Fiyatlar değiştikçe Tablo 9.1'in güncellenmesi gerekir.
-- Baskıdaki içindekiler sayfa numaraları Chrome'un A4 çıktısına göre hesaplanmıştır. İçerik değişirse bu numaraları yeniden hesaplayın.
+- Baskıdaki içindekiler sayfa numaraları Chrome'un A4 çıktısına göre ölçülmüştür. İçerik değişirse `pdf.py --olc` ile yeniden ölçün.

@@ -17,7 +17,7 @@ Erime, ısıtma ve döküm üç ayrı aşamadır: soya wax <strong>80–85 °C</
 Pillar Soy Wax genellikle <strong>55–65 °C</strong>'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz.
 
 === b02-007 · madde
-Kavanoz mumu 55–60 °C'de dökülür; kabın kapasitesi wax + esans toplamıdır.
+Kavanoz mumu (Golden Soya Wax) 55–60 °C'de dökülür; kabın kapasitesi wax + esans toplamıdır.
 
 === b02-008 · madde
 Yakmadan önce <strong>en az 24 saat</strong> bekleyin; ilk yakışta erime havuzu kenara ulaşmalı.
@@ -146,7 +146,7 @@ Mum Eritme Kazanı'nı soya için 80–85 °C'ye, parafin için 85–88 °C'ye a
 Yaygın bir hata
 
 === b02-050 · paragraf
-"Soya wax 42 °C'de erir, 47 °C'de dökülür" bilgisi yanlıştır. Wax'ı eridiği anda, 45–50 °C'de dökmek en sık yapılan hatadır: yüzey pürüzlü, katmanlı ve lekeli çıkar, esans da wax'a bağlanamaz.
+"Soya wax 42 °C'de erir, 47 °C'de dökülür" bilgisi yanlıştır. Wax'ı eridiği anda, ısıtmadan dökmek en sık yapılan hatadır: yüzey pürüzlü, katmanlı ve lekeli çıkar, esans da wax'a bağlanamaz.
 
 === b02-051 · ALT BAŞLIK
 Proje A: silikon kalıpta <em>bubble</em> mum
@@ -212,7 +212,7 @@ Ilık sabunlu suyla yıkayın ve iç kısmı dâhil tamamen kurulayın. Kalıbı
 Fitili geçirin
 
 === b02-072 · paragraf
-Fitil deliği kapalıysa kalın bir iğneyle yavaşça açın. Fitili kalıp boyundan birkaç santim uzun kesin ve iğneyle dipteki delikten içeri geçirin. Dışarıda kalan ucu küçük bir bant parçasıyla sabitleyin; bu sızıntıyı da önler.
+Fitil deliği kapalıysa kalın bir iğneyle yavaşça açın. Fitili kalıp boyundan birkaç santim uzun kesin ve iğneyle dipteki delikten geçirin. Dışarıda kalan ucu küçük bir bant parçasıyla sabitleyin; bu sızıntıyı da önler.
 
 === b02-073 · adım/madde başlığı
 Fitili ortalayın ve gerin
@@ -401,7 +401,7 @@ Parafin kokuyu daha çabuk oturtur.
 Keten örtü üzerinde dinlenen cam kavanoz mumlar
 
 === b02-135 · şekil yazısı
-<b>Şekil 2.7</b> Dinlendirme: mumlar kapaklı, serin ve güneş görmeyen bir yerde bekletilir.
+<b>Şekil 2.7</b> Dinlendirme: donan mumların kapağını kapatın; serin ve güneş görmeyen bir yerde bekletin.
 
 === b02-136 · paragraf
 Dinlendirme boyunca mumları kapakları kapalı, 18–25 °C'de, güneş görmeyen serin bir yerde tutun. Birden fazla mum döküyorsanız eşit soğumaları için aralarında boşluk bırakın.

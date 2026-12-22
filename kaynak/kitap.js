@@ -244,7 +244,7 @@
     if (arama){
       var sorunlar = hepsi('details.prob');
       var sade = function(s){
-        s = (s || '').replace(/\u2060/g, '').toLocaleLowerCase(k.dil === 'tr' ? 'tr-TR' : k.dil);
+        s = (s || '').replace(/[\u2060'\u2018\u2019\u02bc\u0060\u00b4]/g, '').toLocaleLowerCase(k.dil === 'tr' ? 'tr-TR' : k.dil);
         if (k.dil === 'ar') s = s.replace(/[\u061c\u200e\u200f\u2066-\u2069\u064b-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
         return s;
       };

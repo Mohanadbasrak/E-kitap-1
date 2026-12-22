@@ -149,7 +149,7 @@ Kesim: arka ya da yan yüzden, döküm ağzından başlayan düz kesik; ardında
 2 · SARMA
 
 === b03-051 · şekil yazısı
-<b>Şekil 3.2</b> <strong>1 · Kesim:</strong> arka ya da yan yüzden, kalın bir bölgeden; döküm ağzından başlayıp maket bıçağıyla düz kesin. <strong>2 · Sarma:</strong> dökmeden önce kalıbı kesik boyunca para lastiği ya da koli bandıyla sarın. Kesim her zaman kalıp boşken, ilk dökümden önce yapılır; ön yüz temiz kalır.
+<b>Şekil 3.2</b> <strong>1 · Kesim:</strong> arka ya da yan yüzden, kalın bir bölgeden; döküm ağzından başlayıp maket bıçağıyla düz kesin; böylece ön yüz temiz kalır. <strong>2 · Sarma:</strong> dökmeden önce kalıbı kesik boyunca para lastiği ya da koli bandıyla sarın. Kesim her zaman kalıp boşken, dökümden önce yapılır.
 
 === b03-052 · ara başlık
 Adım adım kesim
@@ -206,7 +206,7 @@ Kalıbım kesik geldi, normal mi?
 Kalıbı kesmem şart mı?
 
 === b03-070 · hücre · sütun: Cevap
-Hayır. Birçok model kesmeden çıkar. Kesmeye karar verirseniz kesimi ilk dökümden önce yapın.
+Hayır. Birçok model kesmeden çıkar. Kesmeye karar verirseniz kesimi dökümden önce, kalıp boşken yapın.
 
 === b03-071 · hücre · sütun: Soru
 Kesik kalıptan mum akar mı?
@@ -266,10 +266,10 @@ Kalın iğneyle yavaşça açılır.
 2 · Fitili geçirme
 
 === b03-090 · şema yazısı · Şekil 3.3 · en çok ~63 karakter
-Kancalı iğne fitili dipteki delikten
+Kancalı iğne dipteki delikten girer,
 
 === b03-091 · şema yazısı · Şekil 3.3 · en çok ~61 karakter
-kalıbın içine çeker.
+fitili takıp geri çeker.
 
 === b03-092 · şema yazısı · Şekil 3.3 · en çok ~47 karakter
 3 · Sabitleme
