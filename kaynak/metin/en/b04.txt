@@ -425,7 +425,7 @@ Out of the sun, lid on. Temperature swings cause sweating.
 Warming the container
 
 === b04-143 · sayı kartı: değer
-&lt; 38 <small>°C</small>
+~38 <small>°C</small>
 
 === b04-144 · sayı kartı: açıklama
 Cuts down on the wet spots and frosting that cold glass causes.
@@ -497,7 +497,7 @@ Heart (96 g)
 11 × 96 = 1,056 g
 
 === b04-167 · küçük not
-The math: Candles = (Wax × 1.08) ÷ Capacity, rounded down. To allow for the pot and the second pour, it's safer to plan on 1 fewer candle. Capacities of popular molds are in Table 3.2; for molds not listed there, use the water method (Section 3.5).
+The math: Candles = (Wax × 1.08) ÷ Capacity, rounded down. To allow for the pot and the second pour, it's safer to plan on 1–2 fewer candles. Capacities of popular molds are in Table 3.2; for molds not listed there, use the water method (Section 3.5).
 
 === b04-168 · ara başlık
 How many candles from <em>the wax I have?</em>
@@ -536,10 +536,10 @@ Wax used
 Wax left over
 
 === b04-180 · küçük not
-Wax left in the pot isn't included; for large runs, plan on 1 fewer candle.
+Wax left in the pot and the second pour aren't included; plan on 5–10% fewer candles, and at least 1 fewer.
 
 === b04-181 · yalnız baskıda görünen formül notu
-Formula: Candles = Wax × (1 + load) ÷ Capacity (rounded down) · Fragrance oil needed = Candles × Capacity − Wax used
+Formula: Candles = Wax × (1 + load) ÷ Capacity (rounded down) · Wax used = Candles × Capacity ÷ (1 + load) · Fragrance oil needed = Wax used × load
 
 === b04-182 · ALT BAŞLIK
 Larger orders and <em>scaling up</em>
@@ -704,7 +704,7 @@ Pouring
 Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. Candles are usually ready to demold in 3–5 hours (depending on the mold's size).
 
 === b04-236 · yalnız baskıda görünen formül notu
-Formula: Wax = Capacity × Quantity ÷ (1 + load) × (1 + extra) · Fragrance oil = Wax × load · Dye = Wax (kg) × 0.7–1 g · Stearic acid (paraffin only) = Paraffin × 0.10
+Formula: Wax = Capacity × Quantity ÷ (1 + load) × (1 + extra) · Fragrance oil = Wax × load · Dye = Wax (kg) × 0.7–1 g · Stearic acid (paraffin only) = Wax ÷ 11 (10% of the paraffin)
 
 === b04-237 · ALT BAŞLIK
 How long does a candle <em>burn?</em>

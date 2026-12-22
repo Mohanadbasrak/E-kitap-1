@@ -17,7 +17,7 @@ Dye first, then fragrance oil off the heat: stir for a full 2 minutes.
 Cold throw gets stronger with curing; hot throw, with a wider melt pool.
 
 === b05-007 · madde
-The same limit applies to blends: all the fragrance oils together stay within 6–10%.
+The same limit applies to blends: all the fragrance oils together stay within 6–10% in most candles, and lower in gel candles and paraffin pillars (Table 4.2).
 
 === b05-008 · madde
 Judge color with the white plate test. Yellowing from vanillin can't be undone.
@@ -134,7 +134,7 @@ Green Apple · Strawberry · Mango
 A good blend usually pairs the staying power of a base note with the brightness of a top or middle note. Blending has three rules:
 
 === b05-046 · madde
-<strong>The total load doesn't change.</strong> Even in a blend, the fragrance oils together stay within 6–10% of the wax weight. Example: 8% for 500 g wax = 40 g → 24 g Lavender + 16 g Bergamot (60/40).
+<strong>The total load doesn't change.</strong> Even in a blend, the fragrance oils together stay within 6–10% of the wax weight (less in gel candles and paraffin pillars; see Table 4.2). Example: 8% for 500 g wax = 40 g → 24 g Lavender + 16 g Bergamot (60/40).
 
 === b05-047 · madde
 <strong>Try it in a small batch.</strong> Before you pour a big run, make a few test candles and judge the scent after they've cured.
@@ -296,7 +296,7 @@ No scent at all
 Too little fragrance oil, or measured by the spoonful or in milliliters
 
 === b05-100 · hücre · sütun: Çözüm
-Weigh in grams; start at 8%.
+Weigh in grams; test your way up to 8%.
 
 === b05-101 · hücre · sütun: Belirti
 Freshly poured candle smells weak

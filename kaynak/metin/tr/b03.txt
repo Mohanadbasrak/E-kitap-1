@@ -338,7 +338,7 @@ kalıp + su
 ~451 g
 
 === b03-114 · şema yazısı · Şekil 3.4 · en çok ~22 karakter
-eritilecek toplam
+toplam (wax + esans)
 
 === b03-115 · şekil yazısı
 <b>Şekil 3.4</b> Su yöntemi: kalıbın aldığı suyu tartın, 0,82 ile çarpın, ikinci döküm için %10 ekleyin.
@@ -617,7 +617,7 @@ Aynı
 Esans
 
 === b03-207 · hücre · sütun: Pillar Soy Wax
-Ocaktan alınca · %6–8 · 1–2 dk
+Ocaktan alınca · %6–8 · 2 dk
 
 === b03-208 · hücre · sütun: Parafin + %10 stearik
 Ocaktan alınca · sütunda %4–6

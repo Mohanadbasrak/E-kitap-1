@@ -47,7 +47,7 @@ Mushrooming · soot
 Change one variable at a time, note the result, and only then go on to the next. Change the wick, the fragrance oil, and the temperature all at once, and you'll never know which one worked.
 
 === b07-017 · arama kutusu ipucu
-Type a symptom: sinkhole, soot, no scent, stuck…
+Type a symptom: sinkhole, soot…
 
 === b07-018 · ekran okuyucu etiketi
 Search problems
@@ -80,7 +80,7 @@ Wax shrinks as it cools, and the area around the wick sets last. Pouring too hot
 How do you fix it?
 
 === b07-028 · paragraf
-In a mold: poke relief holes in thick candles, heat the wax you kept back to ~3 °C hotter than the first pour, and do a second pour up to the first level only. In a jar: pierce the sinkhole with a skewer and pour a thin layer of hot wax, about 3 mm.
+In a mold: poke relief holes in thick candles, heat the wax you kept back to ~3 °C hotter than the first pour, and do a second pour, only up to the level of the first. In a jar: pierce the sinkhole with a skewer and pour a thin layer of hot wax, about 3 mm.
 
 === b07-029 · sorun kartı etiketi · 22 yerde
 To prevent it
@@ -122,7 +122,7 @@ The natural crystallization of soy wax. Hard stirring, fast cooling, temperature
 It's cosmetic and doesn't affect scent or burn. Warming the surface briefly with a heat gun can improve the look.
 
 === b07-042 · paragraf
-Stir slowly, warm the container (but keep it below 38 °C), try lowering the pouring temperature in 3 °C steps, and cool at 21–24 °C. In 100% soy you can't prevent it completely, and it isn't proof of purity either.
+Stir slowly, warm the container to about 38 °C, try lowering the pouring temperature in 3 °C steps, and cool at 20–24 °C. In 100% soy you can't prevent it completely, and it isn't proof of purity either.
 
 === b07-043 · arama sözcükleri
 my candle wet spots wet spot wet look patches glass jar pulling pulled away from glass separating adhesion not sticking won't stick won&apos;t stick wont stick air pocket
@@ -158,7 +158,7 @@ Pouring too cold (the wax was poured the moment it melted), or a cold room.
 Melt the surface with a heat gun, or pour a thin top layer, about 3 mm.
 
 === b07-054 · paragraf
-Raise the pouring temperature by 3–6 °C and work in a room at 20–22 °C.
+Raise the pouring temperature by 3–6 °C and work in a room at 20–24 °C.
 
 === b07-055 · arama sözcükleri
 my candle crack cracks cracked cracking split splitting freezer fridge refrigerator
@@ -380,7 +380,7 @@ Flame shrinks, drowns, or goes out
 The wick is too thin or was cut too short, there's too much fragrance oil or dye, or mica or a decoration has gotten into the pool.
 
 === b07-128 · paragraf
-Clear any debris out of the pool, and don't cut the wick shorter than 5 mm. If the flame is very small, leave the wick a little longer before lighting it.
+Clear any debris out of the pool, and don't cut a cotton wick shorter than 5 mm. If the flame is very small, leave the wick a little longer before lighting it.
 
 === b07-129 · paragraf
 Use a wick one size stronger, keep fragrance oil under 10%, and don't put mica or glitter inside the candle.
@@ -422,7 +422,7 @@ Secure the wick in the exact center with a holder when you pour, and leave the h
 my candle smoke smoking when blown out black smoke white smoke after blowing out extinguish snuff ember smolder smell
 
 === b07-142 · sorun kartı başlığı
-Black smoke when put out
+Heavy smoke when put out
 
 === b07-143 · paragraf
 When you blow out a wick, its ember goes on smoldering.

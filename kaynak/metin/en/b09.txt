@@ -131,10 +131,10 @@ In this example, almost half the cost is the glass. No decision affects your cos
 Buying in large packs makes the same candle about 13% cheaper.
 
 === b09-045 · kart başlığı
-~34 TL
+~37 TL
 
 === b09-046 · paragraf
-A molded candle has no container: one Mini Bubble (43.5 g wax + 3.5 g fragrance oil + wick) costs about 34 TL.
+A molded candle has no container: one Mini Bubble (43.5 g Pillar Soy Wax + 3.5 g fragrance oil + pre-waxed thin wick) costs about 37 TL.
 
 === b09-047 · ara başlık
 Costs the table leaves out
@@ -401,7 +401,7 @@ Product name and scent name
 <strong>Net weight:</strong> wax + fragrance oil + dye only; not the container or wick
 
 === b09-135 · madde
-Maker's name and address
+Maker's name, address, and phone number
 
 === b09-136 · madde
 Batch number
@@ -443,10 +443,10 @@ Soy candle · with a note of bergamot
 Net weight: 150 g
 
 === b09-149 · şema yazısı · Şekil 9.4 · en çok ~45 karakter
-Burn time: ~30 hours
+Burn time: ~20 hours
 
 === b09-150 · şema yazısı · Şekil 9.4 · en çok ~51 karakter
-Made by: Workshop name, address
+Made by: Workshop name, address, phone
 
 === b09-151 · şema yazısı · Şekil 9.4 · en çok ~49 karakter
 Batch no.: 2611-07
@@ -488,7 +488,7 @@ Stick the warning label firmly to the base of the glass; for wax melts, put it i
 Allergen labels: it's the fragrance oil that counts
 
 === b09-164 · paragraf
-Wax isn't classified as hazardous. What triggers the labeling rules is any skin sensitizer in the fragrance oil. This is governed by <strong>Türkiye's SEA Regulation</strong> (as amended in the Official Gazette, December 10, 2020, No. 31330), which is aligned with the EU's CLP. The thresholds are calculated on <strong>the whole candle</strong>:
+Wax isn't classified as hazardous. What triggers the labeling rules is any skin sensitizer in the fragrance oil. This is governed by <strong>Türkiye's SEA Regulation</strong> (Official Gazette, December 11, 2013, No. 28848, as amended December 10, 2020, No. 31330), which is aligned with the EU's CLP. The thresholds are calculated on <strong>the whole candle</strong>:
 
 === b09-165 · sütun başlığı
 Situation (in the whole candle)
@@ -509,7 +509,7 @@ A single sensitizing ingredient at 1% or more (0.1% for some strong ones)
 Exclamation mark pictogram, the signal word (in English: "Warning"), H317 (in English: "May cause an allergic skin reaction"), and the ingredients concerned
 
 === b09-171 · tablo yazısı
-<b>Table 9.3</b> Allergen label thresholds. Example: an ingredient that makes up 1% of a fragrance oil drops to about 0.09% in a candle with 10% fragrance oil added to the wax (1 × 10 ÷ 110). You'll find ingredient percentages in the fragrance oil's safety data sheet (SDS).
+<b>Table 9.3</b> Allergen label thresholds. On candles sold in Türkiye, these statements must be in Turkish. Example: an ingredient that makes up 1% of a fragrance oil drops to about 0.09% in a candle with 10% fragrance oil added to the wax (1 × 10 ÷ 110). You'll find ingredient percentages in the fragrance oil's safety data sheet (SDS).
 
 === b09-172 · kart başlığı
 IFRA certificate
@@ -605,7 +605,7 @@ Packaging is the first time a customer physically touches your brand, and it's t
 Three amber jar candles in a kraft gift box with paper filler, a thank-you card, and twine
 
 === b09-203 · şekil yazısı
-<b>Figure 9.7</b> A package that protects and delights: filler, a card, a simple ribbon.
+<b>Figure 9.7</b> A package that protects and delights: filler, a card, and simple twine.
 
 === b09-204 · kart başlığı
 Against breakage
@@ -719,7 +719,7 @@ Handmade candles sell best around special occasions. If you plan early, the scen
 Gift packages being placed next to burning candles
 
 === b09-241 · şekil yazısı
-<b>Figure 9.9</b> Special occasions are peak season for handmade candles.
+<b>Figure 9.9</b> Special occasions are peak season for handmade candles. Keep wrapped gifts at least 30 cm away from a burning candle.
 
 === b09-242 · sayı kartı: etiket
 Favors

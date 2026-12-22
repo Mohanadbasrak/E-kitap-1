@@ -20,13 +20,13 @@ Weights are calculated from the total capacity for the quantity given in the Con
 For molded candles, melt 10% extra wax for the second pour.
 
 === b10-008 · numara
-Read first
+First
 
 === b10-009 · numara
-Jar
+1–7
 
 === b10-010 · numara
-Mold
+8–16
 
 === b10-011 · numara
 Read first
@@ -431,7 +431,7 @@ Mango 9.7 g · Vanilla 9.7 g
 Pre-waxed thin wick · yellow → orange → red
 
 === b10-145 · madde
-Melt the wax (+10%) and add the fragrance oil, then divide it among three pots: color one yellow, one orange, and one red.
+Melt the wax (+10%) and divide it equally among three pots: color one yellow, one orange, and one red. Then split the fragrance oil equally among them too.
 
 === b10-146 · madde
 The color you pour into the mold first ends up at the top of the candle: start with <strong>yellow</strong>.
@@ -572,7 +572,7 @@ Christmas Tree M1 · ~157 g
 Pillar Soy Wax 145 g (+10%: 160 g)
 
 === b10-192 · başlık
-Mandarin 7 g · Ginger 5 g (with 10% extra: 7.7 + 5.1 g)
+Mandarin 7.0 g · Ginger 4.6 g (with 10% extra: 7.7 + 5.1 g)
 
 === b10-193 · başlık
 Thin wick · green + one granule of brown
@@ -590,7 +590,7 @@ Pour, usually at 55–65 °C (up to 70 °C if the room is cold), and tap the mol
 Support the branches as you peel the mold outward.
 
 === b10-198 · reçete püf noktası
-<b>The secret:</b> Make a set of three (about 204 g) with the Small Christmas Tree (~59 g), Pine Cone, and Sleigh. You can also use Apple Cinnamon in place of this blend.
+<b>The secret:</b> Make a set of three (about 200 g) with the Small Christmas Tree (~59 g), Pine Cone, and Sleigh. You can also use Apple Cinnamon in place of this blend.
 
 === b10-199 · reçete numarası
 Recipe 15 / 16
@@ -665,7 +665,7 @@ No wick · purple, a few granules (pastel lilac)
 6 × 47 g = 282 g in total; for 10%, 282 ÷ 1.10 = 256.4 g wax, 25.6 g fragrance oil.
 
 === b10-223 · madde
-Heat to 80–85 °C and add the dye. Take it off the heat and stir in the fragrance oil for 1–2 minutes. Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold).
+Heat to 80–85 °C and add the dye. Take it off the heat and stir in the fragrance oil for 2 minutes. Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold).
 
 === b10-224 · madde
 Once they've set, flex the mold from the edge and take them out. Cure in a closed box for at least 24 hours, or 1–2 weeks for the best scent.

@@ -200,7 +200,7 @@ Kuru narenciye ve kalın botanikleri dekoratif mumda kalıcı yapmanın yolu: s�
 Bubble <em>mum</em>
 
 === b06-068 · paragraf
-Bubble mumlar, birbirine kenetlenmiş küplerden oluşan sevilen formlarıyla hem ilk deneme hem hediye için idealdir. Mini Bubble (yaklaşık 47 g) küçük kutulu setlerde ve ikramlıkta, Büyük Bubble (yaklaşık 135 g) tek hediyede öne çıkar. Bubble Kabak (146 g) ve Silindir Bubble (190 g) aileyi tamamlar.
+Bubble mumlar, birbirine kenetlenmiş kürelerden oluşan sevilen küp formlarıyla hem ilk deneme hem hediye için idealdir. Mini Bubble (yaklaşık 47 g) küçük kutulu setlerde ve ikramlıkta, Büyük Bubble (yaklaşık 135 g) tek hediyede öne çıkar. Bubble Kabak (146 g) ve Silindir Bubble (190 g) aileyi tamamlar.
 
 === b06-069 · fotoğraf açıklaması
 Mermer zemin üzerinde beyaz bubble mum
@@ -215,7 +215,7 @@ Döküm akışı Proje A (Bölüm 2.3) ile aynıdır. Bubble'a özel noktalar:
 <strong>Sade tutun.</strong> Bubble'ın gücü formundadır. İçine sim ya da kuru çiçek eklemeyin; renkle ve kokuyla oynayın.
 
 === b06-073 · madde
-<strong>Çıkıntıları çekmeyin.</strong> Kalıbı sıyırırken küplerin köşelerini destekleyin; fitili kulp gibi kullanmayın.
+<strong>Çıkıntıları çekmeyin.</strong> Kalıbı sıyırırken küpün köşelerini destekleyin; fitili kulp gibi kullanmayın.
 
 === b06-074 · madde
 <strong>Tam soğumadan paketlemeyin.</strong> Ilık mum ambalajda iz alır.
@@ -278,13 +278,13 @@ Kalıbı temizleyip kurulayın, fitili geçirip ortalayın. Yeni bir kalıpta ö
 Eritme
 
 === b06-094 · paragraf
-Parafini ve %10 stearik asidi birlikte tartıp eritin (1 kg parafine 100 g). 85–88 °C'ye ısıtın; <strong>93 °C'yi asla aşmayın.</strong>
+Parafini ve %10 stearik asidi ayrı ayrı tartıp birlikte eritin (1 kg parafine 100 g). 85–88 °C'ye ısıtın; <strong>93 °C'yi asla aşmayın.</strong>
 
 === b06-095 · adım/madde başlığı · 2 yerde
 Renk ve koku
 
 === b06-096 · paragraf
-Boyayı ekleyin; ocaktan alınca esansı ekleyip 1–2 dakika karıştırın. Sütun mumlarında esansı %4–6'da tutun; fazlası yüzeye terler. İkinci döküm için wax'ın bir kısmını ayırın.
+Boyayı ekleyin; ocaktan alınca esansı ekleyip 2 dakika karıştırın. Sütun mumlarında esansı %4–6'da tutun; fazlası yüzeye terler. İkinci döküm için wax'ın bir kısmını ayırın.
 
 === b06-097 · paragraf
 Boncuk parafin yaklaşık 70 °C'de, sütun mumları 77–82 °C'de dökülür. Düz zeminde yavaşça dökün. Yüzeyde katman çizgisi görürseniz bir sonraki dökümde sıcaklığı birkaç derece artırın.
@@ -338,7 +338,7 @@ Eritin ve renklendirin
 Esans
 
 === b06-114 · paragraf
-Ocaktan alın, <strong>%9–10</strong> esans ekleyip 1–2 dakika karıştırın. İki kokuyu karıştırırsanız toplam %10'u geçmesin.
+Ocaktan alın, <strong>%9–10</strong> esans ekleyip 2 dakika karıştırın. İki kokuyu karıştırırsanız toplam %10'u geçmesin.
 
 === b06-115 · adım/madde başlığı
 Dökün ve çıkarın

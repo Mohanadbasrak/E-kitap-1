@@ -317,7 +317,7 @@ An area in a glass container that looks wet because the wax has pulled away from
 Second pour
 
 === ekler-107 · terim açıklaması
-A top-up pour to fill the sinkhole, with wax ~3 °C hotter than the first pour, up to the first level only.
+A top-up pour to fill the sinkhole, with wax ~3 °C hotter than the first pour, only up to the level of the first pour.
 
 === ekler-108 · terim
 Gel candle wax

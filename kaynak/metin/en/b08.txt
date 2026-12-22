@@ -131,7 +131,7 @@ On the first burn, the pool can take 2–3 hours to reach the edge. A gentle cra
 The wick of a jar candle being trimmed with scissors
 
 === b08-045 · şekil yazısı
-<b>Figure 8.2</b> Before every burn, trim the wick to 0.5 cm while the candle is cold.
+<b>Figure 8.2</b> Before every burn, trim the wick while the candle is cold: a cotton wick to 0.5 cm, a wooden wick to 3–5 mm.
 
 === b08-046 · kart başlığı
 1 · Trim the wick
@@ -155,7 +155,7 @@ Never leave a burning candle unattended. Put it out before you leave the room an
 4 · At a safe distance
 
 === b08-053 · paragraf
-Keep it at least 30 cm from curtains, books, and anything flammable; leave about 8 cm between two candles.
+Keep it at least 30 cm from curtains, books, and anything flammable; leave at least 8 cm between two candles.
 
 === b08-054 · kart başlığı
 5 · Away from drafts
@@ -191,7 +191,7 @@ curtain
 at least 30 cm
 
 === b08-065 · şema yazısı · Şekil 8.3 · en çok ~38 karakter
-~8 cm
+at least 8 cm
 
 === b08-066 · şema yazısı · Şekil 8.3 · en çok ~108 karakter
 level, heat-resistant surface · away from drafts
@@ -203,16 +203,16 @@ level, heat-resistant surface · away from drafts
 then 2 hours to cool
 
 === b08-069 · şekil yazısı
-<b>Figure 8.3</b> Safe burning: at least 30 cm from anything flammable, about 8 cm between two candles, and no more than 4 hours per burn.
+<b>Figure 8.3</b> Safe burning: at least 30 cm from anything flammable, at least 8 cm between two candles, and no more than 4 hours per burn.
 
 === b08-070 · ALT BAŞLIK
 Putting a candle <em>out</em>
 
 === b08-071 · fotoğraf açıklaması
-Candle being put out with a bell-shaped snuffer
+Smoke rising from the wick as a cone-shaped snuffer is lifted away
 
 === b08-072 · şekil yazısı
-<b>Figure 8.4</b> A snuffer is the cleanest way to put out a candle, with no splashes and no smoke.
+<b>Figure 8.4</b> A snuffer doesn't splash hot wax. Lift it too soon and the wick smokes like this, so hold it over the flame for a few seconds.
 
 === b08-073 · kart üst etiketi
 Cleanest
@@ -407,7 +407,7 @@ three wick sizes.
 Burn 4 hours, cool 5
 
 === b08-137 · şema yazısı · Şekil 8.5 · en çok ~21 karakter
-hours, for 4 cycles.
+hours; 4+ cycles.
 
 === b08-138 · şekil yazısı
 <b>Figure 8.5</b> The burn test: pour three samples of the same recipe. The right wick is the one whose flame and pool match the measurements.
@@ -464,16 +464,16 @@ Flame
 Calm, 1–2.5 cm
 
 === b08-156 · hücre · sütun: Kalır ✘
-Over 5 cm, flickering, or drowning
+Over 2.5 cm, flickering, or drowning
 
 === b08-157 · hücre · sütun: Kontrol
 Melt pool
 
 === b08-158 · hücre · sütun: Geçer ✔
-Within ~6 mm of the edge in 3–4 hours
+At the edge or within ~6 mm of it in 3–4 hours
 
 === b08-159 · hücre · sütun: Kalır ✘
-Doesn't reach the edge; tunnels
+Far from the edge; tunnels
 
 === b08-160 · hücre · sütun: Kontrol
 Pool depth

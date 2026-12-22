@@ -149,13 +149,13 @@ Making candles means working with hot wax. Handled with care, it isn't dangerous
 A safe candle-pouring station set up with a thermometer, heat-resistant gloves, and a fire blanket
 
 === b00-051 · şekil yazısı
-<b>Figure 0.2</b> A safe setup: the temperature under control with a thermometer, heat-resistant gloves and a fire blanket within reach.
+<b>Figure 0.2</b> A safe setup: the temperature under control with a thermometer, a fire blanket within reach. Put your heat-resistant gloves on before you pour, and don't leave a candle burning near fragrance oil.
 
 === b00-052 · kart başlığı
 Never melt wax over direct heat
 
 === b00-053 · paragraf
-Always melt it in a double boiler (over hot water) or in a Wax Melting Pot with a thermostat. The water in a double boiler never goes above 100 °C, so the wax can't overheat out of control.
+Always melt it in a double boiler (over hot water) or in a Wax Melting Pot with a thermostat. The water in a double boiler never goes above 100 °C, so the wax can't overheat out of control. Even so, keep an eye on the thermometer.
 
 === b00-054 · kart başlığı
 Measure the temperature, don't guess

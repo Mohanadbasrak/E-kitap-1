@@ -92,7 +92,7 @@ A
 Amerikan Soya Wax
 
 === b01-032 · küçük not
-%100 natural · bitki bazlı
+%100 doğal · bitki bazlı
 
 === b01-033 · paragraf
 Kremsi, pürüzsüz yüzey verir ve kokuyu iyi taşır. Hem <strong>kap içi</strong> hem <strong>sütun</strong> mumlarında kullanılabilir. Kapta 55–60 °C dökümle başlayıp deneme dökümüyle doğrulayın.
@@ -359,7 +359,7 @@ Bir boy kalın çıtçıtlı
 Stearik asit: parafinin <em>sırrı</em>
 
 === b01-121 · paragraf
-<strong>Stearik Asit (Starin)</strong>, parafini sertleştiren, opaklaştıran ve kalıptan çıkışını kolaylaştıran katkıdır. Mağazamızın önerisi <strong>parafin ağırlığının %10'u</strong>dur: 1 kg parafine 100 g stearik asit eklenir ve toplam karışım 1.100 g olur.
+<strong>Stearik Asit (Stearin)</strong>, parafini sertleştiren, opaklaştıran ve kalıptan çıkışını kolaylaştıran katkıdır. Mağazamızın önerisi <strong>parafin ağırlığının %10'u</strong>dur: 1 kg parafine 100 g stearik asit eklenir ve toplam karışım 1.100 g olur.
 
 === b01-122 · sütun başlığı
 Parafin
@@ -425,10 +425,10 @@ Fitil: mumun <em>motoru</em>
 Fitil, eriyen wax'ı kılcal etkiyle yukarı, aleve taşır. Ne kadar wax'ın ne hızla yanacağını fitil belirler. Bu yüzden fitil seçimi mum yapımında en çok göz ardı edilen ama en belirleyici adımdır. Fitilleri hazır alın: bu kitap fitil yapımını değil, doğru fitili seçmeyi ve kullanmayı öğretir.
 
 === b01-143 · fotoğraf açıklaması
-Farklı kalınlıklarda çıtçıtlı pamuk fitiller, ahşap fitiller ve mumlanmış fitil makarası
+Farklı kalınlıklarda çıtçıtlı pamuk fitiller, ahşap fitiller ve mumlanmış ince fitil demeti
 
 === b01-144 · şekil yazısı
-<b>Şekil 1.4</b> Soldan sağa: çıtçıtlı pamuk fitiller, ahşap fitiller ve mumlanmış ince fitil makarası.
+<b>Şekil 1.4</b> Soldan sağa: çıtçıtlı pamuk fitiller, ahşap fitiller ve mumlanmış ince fitil demeti.
 
 === b01-145 · kart başlığı
 Hazır Çıtçıtlı Mum Fitili (8 cm / 12 cm)
@@ -524,7 +524,7 @@ Doğru fitili <em>seçmek</em>
 Fitil seçiminin altın kuralı: <strong>fitilin gücünü mumun çapı belirler.</strong> Kalıp mumlarında bu, mumun en geniş yeridir. Fitil çok inceyse alev wax'ın tamamını eritemez ve ortada tünel açılır. Çok kalınsa alev büyür, is yapar ve mum hızlı tükenir.
 
 === b01-176 · sütun başlığı
-Mumun / kabın iç çapı
+Mumun çapı / kabın iç çapı
 
 === b01-177 · sütun başlığı
 Başlangıç önerisi
@@ -629,7 +629,7 @@ Esans: kokunun <em>kaynağı</em>
 Mum esansı, ısıya ve yanmaya uygun olarak üretilmiş koku yağıdır. Miktarı her zaman <strong>wax ağırlığının yüzdesi</strong> olarak hesaplanır. Genel aralık <strong>%6–10</strong>'dur: 1 kg wax için 60–100 g esans.
 
 === b01-211 · fotoğraf açıklaması
-Amber şişelerde mum esansları, granül mum boyaları ve sedef tozu
+Amber şişelerde mum esansları, granül mum boyaları ve altın renkli sedef tozu
 
 === b01-212 · şekil yazısı
 <b>Şekil 1.6</b> Esanslar gramla tartılır; granül boya ise çok az miktarda kullanılır.
@@ -728,7 +728,7 @@ Damlayla dozlanır, güçlüdür; damla sayısını not edin.
 Mika, sedef, sim
 
 === b01-244 · hücre · sütun: Durum
-Yalnızca dış yüzeyde
+Yalnızca dekoratif mumun dış yüzeyinde
 
 === b01-245 · hücre · sütun: Neden?
 Wax'ta çözünmez; mumun içinde fitili tıkar.
@@ -890,7 +890,7 @@ Ekipman: atölyenizi <em>kurun</em>
 İyi haber: mum yapımı pahalı ekipman gerektirmez. Aşağıdaki yedi parça ilk mumlarınız için fazlasıyla yeterlidir; gerisini ihtiyaç duydukça eklersiniz.
 
 === b01-298 · fotoğraf açıklaması
-Hassas terazi üzerinde çelik kapta wax
+Terazinin üzerinde, cam kapta beyaz wax parçaları
 
 === b01-299 · şekil yazısı
 <b>Şekil 1.8</b> Wax, esans ve boya her zaman gramla tartılır. Teraziyi darasını alarak kullanın.

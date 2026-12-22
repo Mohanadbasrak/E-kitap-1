@@ -170,7 +170,7 @@ Mum başına
 Wax
 
 === ekler-058 · hücre · sütun: Neyi kapsar?
-Kullanılan gram × kg fiyatı
+Kullanılan gram ÷ 1.000 × kg fiyatı
 
 === ekler-059 · hücre · sütun: Kalem
 Esans
@@ -188,7 +188,7 @@ Fitil + yapıştırıcı
 Kap / kalıp payı
 
 === ekler-064 · hücre · sütun: Neyi kapsar?
-Kavanoz ya da kalıp fiyatı ÷ döküm sayısı
+Kavanoz fiyatı; kalıpta: kalıp fiyatı ÷ döküm sayısı
 
 === ekler-065 · hücre · sütun: Kalem
 Boya, etiket
@@ -404,7 +404,7 @@ Soğuk koku
 Yakılmamış mumun yakından hissedilen kokusu.
 
 === ekler-136 · terim
-Stearik asit (starin)
+Stearik asit (stearin)
 
 === ekler-137 · terim açıklaması
 Parafini sertleştiren, opaklaştıran ve kalıptan çıkışı kolaylaştıran katkı.

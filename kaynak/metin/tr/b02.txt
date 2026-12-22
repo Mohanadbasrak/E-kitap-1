@@ -68,7 +68,7 @@ Sıcaklık merdiveni: 80-85 derece eritme, boya ve esans; 55-65 derece kalıba d
 80–85 °C
 
 === b02-024 · şema yazısı · Şekil 2.2 · en çok ~79 karakter
-Isıtma · önce boya, sonra ocaktan alınca esans · 1–2 dk karıştır
+Isıtma · önce boya, sonra ocaktan alınca esans · 2 dk karıştır
 
 === b02-025 · şema yazısı · Şekil 2.2 · en çok ~42 karakter
 55–65 °C
@@ -92,7 +92,7 @@ Oda: cereyansız, düz zeminde yavaş soğuma
 <b>Şekil 2.2</b> Soya wax için sıcaklık merdiveni. Parafin ve jel değerleri Bölüm 4.4'tedir.
 
 === b02-032 · fotoğraf açıklaması
-Ocak başında çelik potta eriyen wax'ın sıcaklığı dijital termometreyle ölçülüyor
+Ocağın yanında, çelik pottaki wax'ın sıcaklığı dijital termometreyle ölçülüyor
 
 === b02-033 · şekil yazısı
 <b>Şekil 2.3</b> Sıcaklık tahmin edilmez, ölçülür: termometrenin ucu wax'ın ortasında, kabın dibine değmeden.
@@ -128,7 +128,7 @@ Ucu wax'ın ortasında, dibe değmeden tutun. Hedef 80–85 °C. "Sıcak görün
 Boya, sonra esans
 
 === b02-044 · paragraf
-Hedef sıcaklıkta granül boyayı ekleyip tamamen eritin. Potu ocaktan alın, <strong>dibini kurulayın</strong> (damlayan su mumu lekeler), esansı ekleyip 1–2 dakika yavaşça karıştırın.
+Hedef sıcaklıkta granül boyayı ekleyip tamamen eritin. Potu ocaktan alın, <strong>dibini kurulayın</strong> (damlayan su mumu lekeler), esansı ekleyip 2 dakika yavaşça karıştırın.
 
 === b02-045 · adım/madde başlığı
 Döküm sıcaklığını bekleyin
@@ -200,7 +200,7 @@ Kalıp yaklaşık 135 g alır: 135 ÷ 1,08 ≈ 125 g wax + 10 g esans. İkinci d
 Fitili ahşap çubukla ortalanmış silikon kalıba sıcak wax dökülüyor
 
 === b02-068 · şekil yazısı
-<b>Şekil 2.4</b> Fitil ağızda ortalanmış ve gergin; wax kalıbın kenarından ince bir akışla dökülüyor.
+<b>Şekil 2.4</b> Fitil ağızda ortalanmış ve gergin; wax yavaşça, ince bir akışla dökülüyor.
 
 === b02-069 · adım/madde başlığı
 Kalıbı hazırlayın
@@ -230,7 +230,7 @@ Wax'ı eritin
 Esansı ekleyin
 
 === b02-078 · paragraf
-Potu ocaktan alın, 11 g esansı ekleyin ve 1–2 dakika köpürtmeden, dibi sıyırarak karıştırın.
+Potu ocaktan alın, 11 g esansı ekleyin ve 2 dakika köpürtmeden, dibi sıyırarak karıştırın.
 
 === b02-079 · adım/madde başlığı · 2 yerde
 Dökün
@@ -299,7 +299,7 @@ Bardağın toplam kapasitesi 150 g: 150 ÷ 1,08 ≈ 139 g wax + 11 g esans. Pott
 Çelik potla cam bardağa krem rengi soya wax dökülüyor, fitil ahşap tutucuyla ortada
 
 === b02-101 · şekil yazısı
-<b>Şekil 2.5</b> Kap mumunda döküm: fitil ortada, wax kenardan yavaşça akıyor.
+<b>Şekil 2.5</b> Kap mumunda döküm: fitil ortada, wax ince bir akışla yavaşça doluyor.
 
 === b02-102 · adım/madde başlığı
 Kabı ve fitili hazırlayın
@@ -332,7 +332,7 @@ Wax 55–60 °C'ye inince kısaca karıştırın ve bardağın kenarından yava�
 Bitirin
 
 === b02-112 · paragraf
-Mum donunca fitili 0,5 cm'ye kesin. Yüzey pürüzlüyse saç kurutma makinesiyle birkaç saniye ısıtıp düzeltin. Kapağını kapatıp serin ve karanlık bir yerde dinlendirin.
+Mum donunca fitili 0,5 cm'ye kesin. Yüzey pürüzlüyse saç kurutma makinesiyle birkaç saniye ısıtıp düzeltin. 24 saat dolunca kapağını kapatıp serin ve karanlık bir yerde dinlendirin.
 
 === b02-113 · ekran okuyucu etiketi
 Kapasite çubuğu: 150 g bardakta 139 g wax ve 11 g esans

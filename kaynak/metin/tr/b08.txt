@@ -131,7 +131,7 @@ Her yakışta <em>yedi</em> kural
 Kavanoz mumun fitili makasla kısaltılıyor
 
 === b08-045 · şekil yazısı
-<b>Şekil 8.2</b> Her yakıştan önce, mum soğukken fitili 0,5 cm'ye kısaltın.
+<b>Şekil 8.2</b> Her yakıştan önce, mum soğukken fitili kısaltın: pamuk fitilde 0,5 cm, ahşap fitilde 3–5 mm.
 
 === b08-046 · kart başlığı
 1 · Fitili kesin
@@ -155,7 +155,7 @@ Yanan mumu gözetimsiz bırakmayın. Odadan çıkarken ve uyumadan önce söndü
 4 · Güvenli mesafe
 
 === b08-053 · paragraf
-Perde, kitap ve yanıcı eşyalardan en az 30 cm uzakta; iki mumun arasında yaklaşık 8 cm bırakın.
+Perde, kitap ve yanıcı eşyalardan en az 30 cm uzakta; iki mumun arasında en az 8 cm bırakın.
 
 === b08-054 · kart başlığı
 5 · Cereyandan uzak
@@ -191,7 +191,7 @@ perde
 en az 30 cm
 
 === b08-065 · şema yazısı · Şekil 8.3 · en çok ~38 karakter
-~8 cm
+en az 8 cm
 
 === b08-066 · şema yazısı · Şekil 8.3 · en çok ~108 karakter
 düz, ısıya dayanıklı zemin · cereyandan uzak
@@ -203,16 +203,16 @@ düz, ısıya dayanıklı zemin · cereyandan uzak
 sonra 2 saat soğuma
 
 === b08-069 · şekil yazısı
-<b>Şekil 8.3</b> Güvenli yakma: yanıcı eşyalardan en az 30 cm, iki mum arasında yaklaşık 8 cm; tek yakış en fazla 4 saat.
+<b>Şekil 8.3</b> Güvenli yakma: yanıcı eşyalardan en az 30 cm, iki mum arasında en az 8 cm; tek yakış en fazla 4 saat.
 
 === b08-070 · ALT BAŞLIK
 Söndürmenin <em>doğru</em> yolu
 
 === b08-071 · fotoğraf açıklaması
-Çan biçimli söndürücüyle mum söndürülüyor
+Koni biçimli söndürücü kaldırılırken fitilden duman yükseliyor
 
 === b08-072 · şekil yazısı
-<b>Şekil 8.4</b> Söndürücü, sıçrama ve duman olmadan söndürmenin en temiz yoludur.
+<b>Şekil 8.4</b> Söndürücü sıcak wax'ı sıçratmaz. Erken kaldırılırsa fitil böyle tüter; alevin üstünde birkaç saniye tutun.
 
 === b08-073 · kart üst etiketi
 En temiz
@@ -407,7 +407,7 @@ Aynı tarif,
 4 saat yak, 5 saat
 
 === b08-137 · şema yazısı · Şekil 8.5 · en çok ~21 karakter
-soğut, 4 döngü.
+soğut; en az 4 döngü.
 
 === b08-138 · şekil yazısı
 <b>Şekil 8.5</b> Yanma testi: aynı tarifle üç numune dökülür; doğru fitil, alevin ve havuzun ölçülere uyduğu numunedir.
@@ -464,16 +464,16 @@ Alev
 Sakin, 1–2,5 cm
 
 === b08-156 · hücre · sütun: Kalır ✘
-5 cm'den büyük, titrek ya da boğuk
+2,5 cm'den uzun, titrek ya da boğuk
 
 === b08-157 · hücre · sütun: Kontrol
 Erime havuzu
 
 === b08-158 · hücre · sütun: Geçer ✔
-3–4 saatte kenara ~6 mm yakın
+3–4 saatte kenarda ya da ~6 mm yakınında
 
 === b08-159 · hücre · sütun: Kalır ✘
-Kenara ulaşmıyor, tünel
+Kenardan uzak, tünel açıyor
 
 === b08-160 · hücre · sütun: Kontrol
 Havuz derinliği

@@ -17,7 +17,7 @@ Müşteri bir mumu önce rengine bakarak seçer, sonra kokusunu hatırlar. Bu b�
 Soğuk koku dinlendirmeyle, sıcak koku erime havuzunun genişliğiyle güçlenir.
 
 === b05-007 · madde
-Harmanlarda da esansların toplamı %6–10 aralığında kalır.
+Harmanlarda da sınır aynıdır: esansların toplamı çoğu mumda %6–10, jel mumda ve parafin sütunda daha azdır (Tablo 4.2).
 
 === b05-008 · madde
 Rengi beyaz tabak testine göre ayarlayın; vanilin sararması geri dönmez.
@@ -80,7 +80,7 @@ Yanan mumun odaya yaydığı koku
 Erime havuzundan yükselen koku. Havuzun genişliği, yani fitil belirler. <strong>Müşteriyi geri getiren sıcak kokudur.</strong>
 
 === b05-028 · fotoğraf açıklaması
-Yanan ahşap fitilli mum ve yanında esans şişesi
+Amber bardakta ahşap fitilli mum ve yanında esans şişesi
 
 === b05-029 · şekil yazısı
 <b>Şekil 5.1</b> Sıcak koku, erime havuzundan yükselir; havuz ne kadar genişse koku o kadar iyi yayılır.
@@ -134,7 +134,7 @@ Yeşil Elma · Çilek · Mango
 İyi bir harman genellikle bir alt notanın kalıcılığını, bir üst ya da orta notanın canlılığıyla birleştirir. Harmanlamanın üç kuralı vardır:
 
 === b05-046 · madde
-<strong>Toplam oran değişmez.</strong> Harman da olsa esansların toplamı wax'ın %6–10'u aralığında kalır. Örnek: 500 g wax'a %8 = 40 g → 24 g Lavanta + 16 g Bergamot (60/40).
+<strong>Toplam oran değişmez.</strong> Harman da olsa esansların toplamı wax'ın %6–10'u aralığında kalır (jel mumda ve parafin sütunda daha az, Tablo 4.2). Örnek: 500 g wax'a %8 = 40 g → 24 g Lavanta + 16 g Bergamot (60/40).
 
 === b05-047 · madde
 <strong>Küçük partide deneyin.</strong> Büyük seri dökmeden önce birkaç mumluk bir deneme yapın ve dinlendirdikten sonra değerlendirin.
@@ -296,7 +296,7 @@ Hiç koku yok
 Esans az ya da kaşıkla, mililitreyle ölçülmüş
 
 === b05-100 · hücre · sütun: Çözüm
-Gramla tartın; %8 ile başlayın.
+Gramla tartın; testle %8'e çıkın.
 
 === b05-101 · hücre · sütun: Belirti
 Yeni dökülmüş mum zayıf kokuyor
@@ -596,7 +596,7 @@ Beyaz ya da açık renkli bir mumun zamanla sararması çoğu zaman bir üretim 
 <strong>Güneş ve ışık:</strong> Açık tonlar en hızlı solar. Amber cam ışığı azaltır ama garanti vermez.
 
 === b05-200 · fotoğraf açıklaması
-Kahverengi zeminde beyaz kavanoz mum ve kuru gül
+Kahverengi zeminde, amber kavanozda beyaz mum ve kuru gül
 
 === b05-201 · şekil yazısı
 <b>Şekil 5.4</b> Açık renkli mumlarda vanilinli kokular zamanla sararmaya yol açabilir; sıcak tonlar bu değişimi doğal gösterir.
@@ -662,7 +662,7 @@ Vernik, oje, saç spreyi ya da mobilya cilası mum için uygun değildir.
 İnci Tozu Mum
 
 === b05-222 · paragraf
-Adına rağmen bir pigment değil, vanilya kokulu <strong>granül bir mumdur</strong>. Bir kaba dökülür, 20 mini fitilden biri yerleştirilir (fitil yüzeyden yaklaşık 0,5 cm dışarıda kalır) ve yakılır. Eritmeye ya da katkıya gerek yoktur; başka bir wax'a karıştırılmaz.
+Adına rağmen bir pigment değil, vanilya kokulu <strong>granül bir mumdur</strong>. Bir kaba dökülür, paketten çıkan 20 mini fitilden biri yerleştirilir (fitil yüzeyden yaklaşık 0,5 cm dışarıda kalır) ve yakılır. Eritmeye ya da katkıya gerek yoktur; başka bir wax'a karıştırılmaz.
 
 === b05-223 · kart başlığı
 Mika ve sedef tozu

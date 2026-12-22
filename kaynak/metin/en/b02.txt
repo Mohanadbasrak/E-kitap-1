@@ -17,7 +17,7 @@ Melting, heating, and pouring are three separate stages. Soy wax is heated to <s
 Pillar Soy Wax is usually poured at <strong>55–65 °C</strong>; if the room is cold, you can go up to 70 °C.
 
 === b02-007 · madde
-Jar candles are poured at 55–60 °C. A container's capacity means wax and fragrance oil together.
+Golden Soya Wax is poured into jars at 55–60 °C. A container's capacity means wax and fragrance oil together.
 
 === b02-008 · madde
 Wait <strong>at least 24 hours</strong> before burning, and on the first burn let the melt pool reach the edge.
@@ -68,7 +68,7 @@ Temperature ladder: 80–85 degrees for heating, dye, and fragrance oil; 55–65
 80–85 °C
 
 === b02-024 · şema yazısı · Şekil 2.2 · en çok ~79 karakter
-Heating · dye first, then fragrance oil off the heat · stir 1–2 min
+Heating · dye first, then fragrance oil off the heat · stir 2 min
 
 === b02-025 · şema yazısı · Şekil 2.2 · en çok ~42 karakter
 55–65 °C
@@ -128,7 +128,7 @@ Keep the tip in the middle of the wax, off the bottom. You're aiming for 80–85
 Dye first, then fragrance oil
 
 === b02-044 · paragraf
-At the target temperature, add the dye granules and melt them completely. Take the pot off the heat, <strong>dry the bottom</strong> (dripping water spots the candle), add the fragrance oil, and stir slowly for 1–2 minutes.
+At the target temperature, add the dye granules and melt them completely. Take the pot off the heat, <strong>dry the bottom</strong> (dripping water spots the candle), add the fragrance oil, and stir slowly for 2 minutes.
 
 === b02-045 · adım/madde başlığı
 Wait for the pouring temperature
@@ -146,7 +146,7 @@ Set your Wax Melting Pot to 80–85 °C for soy and 85–88 °C for paraffin. Fo
 A common mistake
 
 === b02-050 · paragraf
-You may hear that "soy wax melts at 42 °C and pours at 47 °C." That's wrong. Pouring wax the moment it melts, at 45–50 °C, is the mistake we see most often. The surface comes out rough, layered, and blotchy, and the fragrance oil can't bind with the wax.
+You may hear that "soy wax melts at 42 °C and pours at 47 °C." That's wrong. Pouring wax the moment it melts, without heating it any further, is the mistake we see most often. The surface comes out rough, layered, and blotchy, and the fragrance oil can't bind with the wax.
 
 === b02-051 · ALT BAŞLIK
 Project A: a <em>bubble</em> candle in a silicone mold
@@ -200,7 +200,7 @@ The mold holds about 135 g: 135 ÷ 1.08 ≈ 125 g wax + 10 g fragrance oil. We m
 Hot wax being poured into a silicone mold with its wick centered by a wooden stick
 
 === b02-068 · şekil yazısı
-<b>Figure 2.4</b> The wick is centered at the mouth and taut; the wax goes down the side of the mold in a thin stream.
+<b>Figure 2.4</b> The wick is centered at the mouth and taut; the wax goes in slowly, in a thin stream.
 
 === b02-069 · adım/madde başlığı
 Prepare the mold
@@ -230,7 +230,7 @@ Heat 138 g of Pillar Soy Wax to 80–85 °C in a double boiler. Melt in a few dy
 Add the fragrance oil
 
 === b02-078 · paragraf
-Take the pot off the heat, add 11 g of fragrance oil, and stir for 1–2 minutes, scraping the bottom and keeping the foam down.
+Take the pot off the heat, add 11 g of fragrance oil, and stir for 2 minutes, scraping the bottom and keeping the foam down.
 
 === b02-079 · adım/madde başlığı · 2 yerde
 Pour
@@ -299,7 +299,7 @@ The glass holds 150 g in total: 150 ÷ 1.08 ≈ 139 g wax + 11 g fragrance oil. 
 Cream-colored soy wax being poured from a steel pot into a candle glass, the wick centered with a wooden holder
 
 === b02-101 · şekil yazısı
-<b>Figure 2.5</b> Pouring a container candle: the wick is centered, and the wax runs slowly down the side.
+<b>Figure 2.5</b> Pouring a container candle: the wick is centered, and the wax goes in slowly, in a thin stream.
 
 === b02-102 · adım/madde başlığı
 Prepare the glass and wick
@@ -332,7 +332,7 @@ Leave it to cool on a level surface in a draft-free room at 20–24 °C. For the
 Finish
 
 === b02-112 · paragraf
-Once the candle has set, trim the wick to 0.5 cm. If the surface is rough, warm it with a hair dryer for a few seconds to smooth it out. After that first day, put the lid on and let the candle cure somewhere cool and dark.
+Once the candle has set, trim the wick to 0.5 cm. If the surface is rough, warm it with a hair dryer for a few seconds to smooth it out. After 24 hours, put the lid on and let the candle cure somewhere cool and dark.
 
 === b02-113 · ekran okuyucu etiketi
 Capacity bar: 139 g of wax and 11 g of fragrance oil in a 150 g glass
@@ -401,7 +401,7 @@ In paraffin, the scent settles sooner.
 Glass jar candles curing on a linen cloth
 
 === b02-135 · şekil yazısı
-<b>Figure 2.7</b> Curing: candles wait with their lids on, somewhere cool and out of the sun.
+<b>Figure 2.7</b> Curing: once the candles have set, put the lids on and keep them somewhere cool and out of the sun.
 
 === b02-136 · paragraf
 While your candles cure, keep their lids on and store them at 18–25 °C, somewhere cool and out of the sun. If you're pouring more than one, leave space between them so they cool evenly.

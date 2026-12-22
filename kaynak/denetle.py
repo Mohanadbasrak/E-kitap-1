@@ -37,7 +37,7 @@ YASAK = {
     ],
     'en': [
         (r'(?i)\bwholesal', 'wholesale kullanılmaz; "larger orders", "corporate orders" yazın'),
-        (r'(?i)\bplatinum|\bplatin\b', 'silikon "platin" değil: "first-grade, soft, clear silicone"'),
+        (r'(?i)\bplatinum|\bplatin\b', 'silikon "platin" değil: "premium, soft, clear silicone"'),
         (r'(?i)vacuum', 'vakumlu döküm vurgusu yapılmaz'),
         (r'(?i)\bmould', 'Amerikan yazımı: mold'),
         (r'(?i)\bcolour|\bflavour|\bcentre\b|\bfibre\b|\bgrey\b|\bjewell', 'Amerikan yazımı kullanın'),

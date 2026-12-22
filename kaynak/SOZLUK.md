@@ -41,7 +41,8 @@
 | Pillar Soy Wax | Pillar Soy Wax | Pillar Soy Wax |
 | Silikon Kalıp İçin Soya Wax | Pillar Soy Wax for Silicone Molds | شمع الصويا Pillar لقوالب السيليكون |
 | Golden Soya Wax | Golden Soya Wax | Golden Soya Wax |
-| yaprak şeklinde | leaf shape | على شكل أوراق |
+| yaprak şeklinde (ürün adı) | leaf shape | على شكل أوراق |
+| wax biçimleri: yaprak · boncuk · blok | flakes · pellets · block | أوراق · حبيبات · كتلة |
 | Doğal Soya Wax (blok) | Natural Soy Wax (block shape) | شمع الصويا الطبيعي (على شكل كتلة) |
 | Amerikan Soya Wax | American Soy Wax | شمع الصويا الأمريكي |
 | Boncuk Parafin | Paraffin Wax Pellets | حبيبات شمع البارافين |
@@ -57,7 +58,9 @@
 | Türkçe | English | العربية |
 |---|---|---|
 | silikon kalıp | silicone mold | قالب سيليكون |
-| birinci kalite, yumuşak ve şeffaf silikon | first-grade, soft, clear silicone | سيليكون عالي الجودة، ناعم وشفاف |
+| birinci kalite, yumuşak ve şeffaf silikon | premium, soft, clear silicone ("first-grade" ABD'de ilkokul 1. sınıf demektir) | سيليكون عالي الجودة، ناعم وشفاف |
+| kalıp mumu | molded candle | شمعة القالب (ج. شموع القوالب) |
+| kesik · kesik kalıp | slit · slit mold | الشقّ · قالب مشقوق |
 | Şamdan (kalıbı) · Şamdan M1–M11 | taper candle (mold) · Taper Candle Mold M1–M11 | شمعة رفيعة / شمعة شمعدان · قالب الشمعة الرفيعة M1–M11 |
 | Hayalet Şamdan | Ghost Taper Candle Mold | قالب الشمعة الرفيعة على شكل شبح |
 | Zigzag Şamdan | Zigzag Taper Candle Mold | قالب الشمعة الرفيعة المتعرجة (Zigzag) |
@@ -101,6 +104,7 @@
 | dijital termometre | digital thermometer | ميزان حرارة رقمي |
 | hassas terazi | digital precision scale | ميزان رقمي دقيق |
 | Mum Eritme Kazanı (karıştırıcılı) | Wax Melting Pot (with Stirrer) | قدر إذابة الشمع (مع خلّاط) |
+| (ağızlı çelik) pot | pouring pot | إبريق الإذابة |
 | Mum Cilası | Candle Polish | ملمّع الشموع |
 | maket bıçağı | craft knife | قاطع ورق (كتر) |
 | para lastiği · koli bandı | rubber band · packing tape | رباط مطاطي (ج. أربطة مطاطية) · شريط تغليف لاصق |
@@ -144,17 +148,17 @@
 | ısıtma sıcaklığı · döküm sıcaklığı | heating temperature · pouring temperature | درجة حرارة التسخين · درجة حرارة الصب |
 | ikinci döküm (tamamlama) | second pour | الصبة الثانية |
 | ters döküm | upside-down pour | الصب المقلوب |
-| soğuma çukuru · çökme | sinkhole · sinking | التجويف حول الفتيل · هبوط السطح |
+| soğuma çukuru · iç boşluk · çökme | sinkhole · hollow · sinking | التجويف حول الفتيل · فراغ في الداخل · هبوط السطح |
 | havalandırma deliği | relief hole | ثقب تنفيس |
 | kalıptan çıkarma | demolding · to demold | إخراج الشمعة من القالب |
 | dinlendirme (kürlenme) | curing · cure time | فترة الراحة (التعتيق) |
 | erime havuzu | melt pool | بركة الذوبان |
 | tünelleşme | tunneling | النفق · تكوّن النفق |
-| mantarlaşma | mushrooming · mushroomed wick | تفطّر الفتيل (كرة الكربون) |
+| mantarlaşma | mushrooming · mushroomed wick | كرة الكربون على رأس الفتيل ("تفطّر" harekesiz yazılınca "çatlama" diye okunur) |
 | is · islenme | soot · sooting | السخام |
 | fitili kısaltmak | to trim the wick | قصّ الفتيل |
 | hava akımı, cereyan | draft | تيار هواء |
-| yanma testi | burn test | اختبار الإشعال |
+| yanma testi · yanma testi günlüğü | burn test · burn test log | اختبار الإشعال · سجل اختبار الإشعال |
 | esans oranı · esans doyum oranı | fragrance load · maximum fragrance load | نسبة الزيت العطري · أقصى نسبة زيت عطري |
 | sıcak koku · soğuk koku | hot throw · cold throw | الرائحة عند الإشعال · الرائحة قبل الإشعال |
 | frosting | frosting | البياض (Frosting) |
@@ -176,7 +180,8 @@
 | Türkçe | English | العربية |
 |---|---|---|
 | SEA Yönetmeliği | Türkiye's SEA Regulation (aligned with the EU's CLP) | لائحة SEA التركية (المتوافقة مع CLP الأوروبية) |
-| Resmî Gazete, 10.12.2020, sayı 31330 | Official Gazette, December 10, 2020, No. 31330 | الجريدة الرسمية التركية، 10.12.2020، العدد 31330 |
+| Resmî Gazete, 11.12.2013, sayı 28848 mükerrer (yönetmelik) | Official Gazette, December 11, 2013, No. 28848 | الجريدة الرسمية التركية، 11.12.2013، العدد 28848 مكرر |
+| Resmî Gazete, 10.12.2020, sayı 31330 mükerrer (değişiklik) | Official Gazette, December 10, 2020, No. 31330 | الجريدة الرسمية التركية، 10.12.2020، العدد 31330 مكرر |
 | Gelir İdaresi Başkanlığı | Turkish Revenue Administration | إدارة الإيرادات التركية |
 | esnaf muafiyeti | tradesperson (small-producer) income tax exemption | إعفاء صغار الحرفيين من ضريبة الدخل |
 | KDV | VAT | ضريبة القيمة المضافة |

@@ -219,7 +219,8 @@
       var son = depo.al('cas-last'), hedef = son && !window.location.hash && /^[\w-]+$/.test(son) && $(son);
       if (!hedef) return;
       var h = hedef.querySelector(hedef.matches('article') ? 'h2' : 'h3'), ad = h ? h.textContent.replace(/\s+/g, ' ').trim() : '';
-      if (ad.length > 46) ad = ad.slice(0, 44) + '…';
+      ad = ad.replace(/^(\d+(?:\.\d+)?)\s*(?=[^\d\s])/, '$1 · ');     // rozet numarası ile başlık arasına ayraç
+      if (ad.length > 60) ad = ad.slice(0, 58) + '…';
       $('toastTxt').textContent = yaz(M.kaldiginiz, {bolum: ad});
       $('toastLink').setAttribute('href', '#' + son);
       setTimeout(function(){ if (window.scrollY < 400) toast.classList.add('show'); }, 900);

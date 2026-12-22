@@ -20,13 +20,13 @@ Gramajlar, Kap / Kalıp satırında yazan adet için toplam kapasiteden hesaplan
 Kalıp mumlarında ikinci döküm için %10 fazla wax eritin.
 
 === b10-008 · numara
-B
+Önce
 
 === b10-009 · numara
-K
+1–7
 
 === b10-010 · numara
-Kalıp
+8–16
 
 === b10-011 · numara
 Başlamadan
@@ -431,7 +431,7 @@ Mango 9,7 g · Vanilya 9,7 g
 Mumlanmış ince fitil · sarı → turuncu → kırmızı
 
 === b10-145 · madde
-Wax'ı (+%10) eritip esansı ekleyin, sonra üç pota bölün: birini sarı, birini turuncu, birini kırmızı boyayın.
+Wax'ı (+%10) eritip üç pota eşit bölün: birini sarı, birini turuncu, birini kırmızı boyayın. Sonra esansı da üç pota eşit paylaştırın.
 
 === b10-146 · madde
 Kalıpta ilk dökülen renk mumun tepesinde görünür: önce <strong>sarıyı</strong> dökün.
@@ -572,7 +572,7 @@ Yılbaşı Ağacı M1 · ~157 g
 Pillar Soy Wax 145 g (+%10: 160 g)
 
 === b10-192 · başlık
-Mandalina 7 g · Zencefil 5 g (+%10 payla 7,7 + 5,1 g)
+Mandalina 7,0 g · Zencefil 4,6 g (+%10 payla 7,7 + 5,1 g)
 
 === b10-193 · başlık
 İnce fitil · yeşil + bir tane kahverengi
@@ -590,7 +590,7 @@ Genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) dökün, kalıba vurun;
 Dalları destekleyerek kalıbı dışa sıyırın.
 
 === b10-198 · reçete püf noktası
-<b>Sırrı:</b> Küçük Yılbaşı Ağacı (~59 g), Kozalak ve Kızak ile üçlü bir set (yaklaşık 204 g) yapın. Bu harman yerine Elmalı Tarçın da kullanabilirsiniz.
+<b>Sırrı:</b> Küçük Yılbaşı Ağacı (~59 g), Kozalak ve Kızak ile üçlü bir set (yaklaşık 200 g) yapın. Bu harman yerine Elmalı Tarçın da kullanabilirsiniz.
 
 === b10-199 · reçete numarası
 Reçete 15 / 16
@@ -665,7 +665,7 @@ Fitil yok · mor, birkaç tane (pastel lila)
 6 × 47 g = 282 g toplam; %10 için 282 ÷ 1,10 = 256,4 g wax, 25,6 g esans.
 
 === b10-223 · madde
-80–85 °C'ye ısıtın, boyayı ekleyin, ocaktan alıp esansı 1–2 dk karıştırın; genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) ince akışla dökün.
+80–85 °C'ye ısıtın, boyayı ekleyin, ocaktan alıp esansı ekleyin, 2 dk karıştırın; genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) ince akışla dökün.
 
 === b10-224 · madde
 Donunca kenardan esneterek çıkarın; kapalı kutuda en az 24 saat, en iyi koku için 1–2 hafta dinlendirin.

@@ -1,7 +1,5 @@
 # Bilinçli tercihler: denetleyicinin uyarısına bakıldı, metin böyle kalacak. Gerekçelerin ayrıntısı notlar.md içinde.
 on-042 · kılavuz bölüm 5: "Önceki sürüm: 1.0.0" yerine "Original edition: Turkish, November 2026"
-on-060 · "first-grade" ABD'de "ilkokul 1. sınıf" anlamına gelir; sitenin İngilizce ürün sayfalarındaki sözcük: premium
-b03-011 · on-060 ile aynı: premium, soft, clear silicone
 b01-028 · blok wax: "kalıp" burada döküm kalıbı değil, blok biçimi
 b01-090 · 11 karakter ama sema.js ölçümünde sığıyor
 b04-063 · ürün adı İngilizcede de "Wax melt"
@@ -12,4 +10,4 @@ b07-043 · arama sözcükleri bilerek zengin tutuldu
 b09-164 · tarih sözlükteki gibi yazıldı: December 10, 2020
 b09-284 · sözlükteki karşılık: "second Sunday in May"
 b10-172 · yabancı okur için günün tarihi eklendi: Teachers' Day in Türkiye (November 24)
-ekler-058 · gram × kg fiyatı 1.000 kat fazla çıkar; form doğru sonuç versin diye ÷ 1,000 yazıldı
+b03-091 · cümle iki satıra bölünüyor; "wick" ilk satırda (b03-090)

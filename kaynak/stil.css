@@ -311,6 +311,8 @@ figcaption{font-size:.84rem;color:var(--muted);margin:12px 6px 4px;line-height:1
 .finder{position:relative;margin:22px 0 8px}
 .finder input{width:100%;height:50px;border:1px solid var(--ink);border-radius:14px;padding:0 16px;padding-inline-start:46px;font:500 1rem var(--sans);background:#fff}
 .finder::before{content:"";position:absolute;inset-inline-start:16px;top:15px;width:20px;height:20px;background:var(--muted);-webkit-mask:var(--i-search) center/contain no-repeat;mask:var(--i-search) center/contain no-repeat}
+.finder input{text-overflow:ellipsis}
+.finder input::placeholder{font-size:.94rem;text-overflow:ellipsis}
 .finder input:focus{outline:none;box-shadow:0 0 0 3px rgba(227,78,5,.18)}
 .finder-empty{display:none;font-size:.92rem;color:var(--muted);padding:8px 4px}
 details.prob{border:1px solid var(--line-2);border-radius:16px;margin:0 0 12px;background:#fff;break-inside:avoid}
@@ -405,8 +407,9 @@ details.prob.hide{display:none}
 /* ---------- YÜZEN ---------- */
 .totop{position:fixed;inset-inline-end:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 6px 20px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center}
 .totop.show{opacity:1;pointer-events:auto}
-.toast{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:50;background:var(--ink);color:#fff;border-radius:999px;padding:8px;padding-inline-start:18px;display:flex;align-items:center;gap:12px;font-size:.86rem;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .3s ease;max-width:calc(100vw - 32px)}
-.toast.show{transform:translate(-50%,0)}
+.toast{position:fixed;left:16px;right:16px;margin:0 auto;width:-moz-fit-content;width:fit-content;max-width:560px;bottom:max(18px,env(safe-area-inset-bottom));transform:translateY(calc(100% + 60px));z-index:50;background:var(--ink);color:#fff;border-radius:18px;padding:10px;padding-inline-start:18px;display:flex;align-items:center;gap:12px;font-size:.88rem;line-height:1.35;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .3s ease}
+.toast.show{transform:none}
+#toastTxt{flex:1 1 auto;min-width:0}
 .toast a{background:var(--orange);color:#fff;text-decoration:none;border-radius:999px;padding:8px 14px;font-weight:600;white-space:nowrap}
 .toast button{background:none;border:0;color:rgba(255,255,255,.7);font-size:20px;cursor:pointer;padding:0 6px}
 

@@ -149,13 +149,13 @@ Mum yapımı sıcak wax ile çalışmaktır. Tehlikeli değildir ama dikkatsizli
 Termometre, ısı eldiveni ve yangın örtüsüyle hazırlanmış güvenli mum dökme tezgâhı
 
 === b00-051 · şekil yazısı
-<b>Şekil 0.2</b> Güvenli çalışma düzeni: termometreyle sıcaklık kontrolü, ısı eldiveni ve yangın örtüsü el altında.
+<b>Şekil 0.2</b> Güvenli çalışma düzeni: termometreyle sıcaklık kontrolü, yangın örtüsü el altında. Dökmeden önce ısı eldivenini takın; esansın yakınında yanan mum bırakmayın.
 
 === b00-052 · kart başlığı
 Wax doğrudan ateşe konmaz
 
 === b00-053 · paragraf
-Her zaman benmari usulü (sıcak su üzerinde) ya da termostatlı eritme kazanında eritin. Benmarideki su 100 °C'yi geçmediği için wax kontrolsüz ısınmaz.
+Her zaman benmari usulü (sıcak su üzerinde) ya da termostatlı eritme kazanında eritin. Benmarideki su 100 °C'yi geçmediği için wax kontrolsüz ısınmaz. Yine de sıcaklığı termometreyle izleyin.
 
 === b00-054 · kart başlığı
 Sıcaklık ölçülür, tahmin edilmez
@@ -185,7 +185,7 @@ Ortamı havalandırın
 Ellerinizi ve gözünüzü koruyun
 
 === b00-063 · paragraf
-Isı eldiveni, önlük, kapalı ayakkabı ve sıçramaya karşı koruyucu gözlük kullanın. Esansı ve boyayı ayrı bir kapta, eldivenle tartın.
+Isı eldiveni, önlük, kapalı ayakkabı ve sıçramaya karşı koruyucu gözlük kullanın. Esansı ve boyayı ayrı kaplarda, eldivenle tartın.
 
 === b00-064 · kart başlığı
 Çocuklar ve evcil hayvanlar uzakta
@@ -251,7 +251,7 @@ Bölüm 06, 09 ve 10
 Cage Art Studio notu · Hazır setler
 
 === b00-085 · paragraf
-Tek tek malzeme seçmek istemezseniz, ilk mumunuz için gereken her şeyi içeren setlerle başlayabilirsiniz. Üç setimizde de 1 kg wax, dijital termometre, metal karıştırma çubuğu ve 10 ahşap fitil tutucu bulunur.
+Tek tek malzeme seçmek istemezseniz, ilk mumunuzun malzemelerini bir araya getiren setlerle başlayabilirsiniz. Üç setimizde de 1 kg wax, dijital termometre, metal karıştırma çubuğu ve 10 ahşap fitil tutucu bulunur.
 
 === b00-086 · madde
 <strong>İlk Mumum Başlangıç Seti</strong>: Mini Puffy Bulut silikon kalıbı, 1 kg Pillar Soy Wax, 10 m mumlanmış ince fitil, pembe granül boya, 50 ml Lavanta esansı. Tek kalıpla ardışık dökümlerle yaklaşık 25 mum çıkar.

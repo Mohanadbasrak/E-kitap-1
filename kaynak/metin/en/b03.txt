@@ -149,7 +149,7 @@ Cutting: a straight slit from the back or side, starting at the pouring mouth; t
 2 · WRAP
 
 === b03-051 · şekil yazısı
-<b>Figure 3.2</b> <strong>1 · Cut:</strong> from the back or side, through a thick area, so the front stays clean; start at the pouring mouth and cut straight with a craft knife. <strong>2 · Wrap:</strong> before pouring, wrap rubber bands or packing tape around the mold along the full length of the slit. Always make the cut while the mold is empty, before its first pour.
+<b>Figure 3.2</b> <strong>1 · Cut:</strong> from the back or side, through a thick area, so the front stays clean; start at the pouring mouth and cut straight with a craft knife. <strong>2 · Wrap:</strong> before pouring, wrap rubber bands or packing tape around the mold along the full length of the slit. Always make the cut before you pour, while the mold is empty.
 
 === b03-052 · ara başlık
 Cutting, step by step
@@ -206,7 +206,7 @@ Yes, for Taper Candle Molds M1–M11 and the Ghost Taper Candle Mold: they're sh
 Do I have to cut my mold?
 
 === b03-070 · hücre · sütun: Cevap
-No. Many shapes come out without a slit. If you do decide to cut, do it before the first pour.
+No. Many shapes come out without a slit. If you do decide to cut, do it before you pour, while the mold is empty.
 
 === b03-071 · hücre · sütun: Soru
 Will a slit mold leak?
@@ -338,7 +338,7 @@ mold + water
 ~451 g
 
 === b03-114 · şema yazısı · Şekil 3.4 · en çok ~22 karakter
-total to melt
+wax + fragrance oil
 
 === b03-115 · şekil yazısı
 <b>Figure 3.4</b> The water method: weigh the water the mold holds, multiply by 0.82, and add 10% for the second pour.
@@ -617,7 +617,7 @@ Same
 Fragrance oil
 
 === b03-207 · hücre · sütun: Pillar Soy Wax
-Off the heat · 6–8% · 1–2 min
+Off the heat · 6–8% · 2 min
 
 === b03-208 · hücre · sütun: Parafin + %10 stearik
 Off the heat · 4–6% for pillars
@@ -635,7 +635,7 @@ Pellets ~70 °C · pillars 77–82 °C
 Second pour
 
 === b03-213 · hücre · sütun: Pillar Soy Wax / Parafin + %10 stearik · 2 yerde
-~3 °C hotter than the first, up to the first level
+~3 °C hotter than the first, up to the level of the first pour
 
 === b03-214 · hücre · sütun: Aşama
 Demolding

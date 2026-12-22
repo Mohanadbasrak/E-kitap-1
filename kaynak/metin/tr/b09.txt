@@ -131,10 +131,10 @@ Bu örnekte maliyetin neredeyse yarısı cam bardaktır. Kap seçimi, maliyeti e
 Büyük paketle alım, aynı mumu yaklaşık %13 daha ucuza mal eder.
 
 === b09-045 · kart başlığı
-~34 TL
+~37 TL
 
 === b09-046 · paragraf
-Kalıp mumunda kap yoktur: bir Mini Bubble (43,5 g wax + 3,5 g esans + fitil) yaklaşık 34 TL'ye mal olur.
+Kalıp mumunda kap yoktur: bir Mini Bubble (43,5 g Pillar Soy Wax + 3,5 g esans + mumlanmış ince fitil) yaklaşık 37 TL'ye mal olur.
 
 === b09-047 · ara başlık
 Tabloda olmayan, ama maliyet olan kalemler
@@ -374,7 +374,7 @@ Bakım kartı pakette (Bölüm 8.8).
 Cam tek tek sarıldı; kutuda oynamıyor.
 
 === b09-126 · kontrol listesi maddesi
-Yanıcı süsler paketin dışında ya da çıkarılması gerektiği yazılı.
+Yanıcı süsler paketin dışında ve yakmadan önce çıkarılması gerektiği yazılı.
 
 === b09-127 · ALT BAŞLIK
 Etiket ve <em>yasal</em> sorumluluklar
@@ -401,7 +401,7 @@ Boş etiketli yeşil cam kavanozda mum
 <strong>Net ağırlık:</strong> yalnızca wax + esans + boya; kap ve fitil dâhil edilmez
 
 === b09-135 · madde
-Üretici adı ve adresi
+Üretici adı, adresi ve telefon numarası
 
 === b09-136 · madde
 Parti numarası
@@ -443,10 +443,10 @@ Soya mumu · bergamot notasıyla
 Net ağırlık: 150 g
 
 === b09-149 · şema yazısı · Şekil 9.4 · en çok ~45 karakter
-Yanma süresi: ~30 saat
+Yanma süresi: ~20 saat
 
 === b09-150 · şema yazısı · Şekil 9.4 · en çok ~51 karakter
-Üretici: Atölye adı, adres
+Üretici: Atölye adı, adres, tel.
 
 === b09-151 · şema yazısı · Şekil 9.4 · en çok ~49 karakter
 Parti no: 2611-07
@@ -488,7 +488,7 @@ Uyarı etiketini bardağın altına sağlam şekilde yapıştırın; wax melt'te
 Alerjen etiketi: esansın sorumluluğu
 
 === b09-164 · paragraf
-Wax tehlikeli olarak sınıflandırılmaz. Etiket yükümlülüğünü doğuran, esansın içindeki cilt hassaslaştırıcı bileşenlerdir. Türkiye'de bu konu <strong>SEA Yönetmeliği</strong> ile düzenlenir (Resmî Gazete, 10.12.2020, sayı 31330) ve AB'nin CLP düzenlemesiyle uyumludur. Eşikler <strong>mumun tamamına</strong> göre hesaplanır:
+Wax tehlikeli olarak sınıflandırılmaz. Etiket yükümlülüğünü doğuran, esansın içindeki cilt hassaslaştırıcı bileşenlerdir. Türkiye'de bu konu <strong>SEA Yönetmeliği</strong> ile düzenlenir (Resmî Gazete, 11.12.2013, sayı 28848 mükerrer; 10.12.2020 tarihli ve 31330 mükerrer sayılı değişiklikle) ve AB'nin CLP düzenlemesiyle uyumludur. Eşikler <strong>mumun tamamına</strong> göre hesaplanır:
 
 === b09-165 · sütun başlığı
 Durum (mumun tamamında)
@@ -506,10 +506,10 @@ Bileşenin adı + alerji uyarısı (EUH208: "… içerir. Alerjik reaksiyona yol
 Tek bir hassaslaştırıcı bileşen %1 veya üzerinde (bazı güçlü bileşenlerde %0,1)
 
 === b09-170 · hücre · sütun: Etikette ne olmalı?
-Ünlem piktogramı, "Dikkat" uyarı kelimesi, H317 ("Alerjik cilt reaksiyonuna yol açabilir") ve ilgili bileşenler
+Ünlem piktogramı, "Dikkat" uyarı kelimesi, H317 ("Alerjik cilt reaksiyonlarına yol açabilir") ve ilgili bileşenler
 
 === b09-171 · tablo yazısı
-<b>Tablo 9.3</b> Alerjen etiketi eşikleri. Örnek: esansta %1 oranında bulunan bir bileşen, wax'a %10 esans eklenmiş mumda yaklaşık %0,09'a iner (1 × 10 ÷ 110). Bileşen oranları esansın güvenlik bilgi formunda (SDS) yazar.
+<b>Tablo 9.3</b> Alerjen etiketi eşikleri. Türkiye'de satılan mumda bu ifadeler Türkçe yazılır. Örnek: esansta %1 oranında bulunan bir bileşen, wax'a %10 esans eklenmiş mumda yaklaşık %0,09'a iner (1 × 10 ÷ 110). Bileşen oranları esansın güvenlik bilgi formunda (SDS) yazar.
 
 === b09-172 · kart başlığı
 IFRA sertifikası
@@ -605,7 +605,7 @@ Ambalaj, müşterinin markanızla ilk fiziksel temasıdır ve mumu güvenle ula�
 Kraft hediye kutusunda kâğıt dolgu içinde üç amber kavanoz mum, teşekkür kartı ve sicim
 
 === b09-203 · şekil yazısı
-<b>Şekil 9.7</b> Koruyan ve heyecanlandıran bir paket: dolgu, kart, sade bir kurdele.
+<b>Şekil 9.7</b> Koruyan ve heyecanlandıran bir paket: dolgu, kart ve sade bir sicim.
 
 === b09-204 · kart başlığı
 Kırılmaya karşı
@@ -719,7 +719,7 @@ Hediye ve sezon <em>takvimi</em>
 Yanan mumların yanına hediye paketleri yerleştiriliyor
 
 === b09-241 · şekil yazısı
-<b>Şekil 9.9</b> Özel günler el yapımı mumun en güçlü satış dönemleridir.
+<b>Şekil 9.9</b> Özel günler el yapımı mumun en güçlü satış dönemleridir. Hediye paketlerini yanan mumdan en az 30 cm uzak tutun.
 
 === b09-242 · sayı kartı: etiket
 İkramlık

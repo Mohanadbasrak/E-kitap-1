@@ -47,7 +47,7 @@ Mantar · is
 Bir seferde tek bir değişkeni değiştirin. Sonucu not edin, sonra bir sonraki adıma geçin. Aynı anda fitili, esansı ve sıcaklığı değiştirirseniz hangisinin işe yaradığını bilemezsiniz.
 
 === b07-017 · arama kutusu ipucu
-Belirti yazın: çukur, is, kokmuyor, yapışıyor…
+Belirti yazın: çukur, is, kokmuyor…
 
 === b07-018 · ekran okuyucu etiketi
 Sorun ara
@@ -122,7 +122,7 @@ Soya wax'ın doğal kristalleşmesi. Sert karıştırma, hızlı soğuma, sıcak
 Görseldir; kokuyu ve yanışı etkilemez. Yüzeyi ısı tabancasıyla kısaca ısıtmak görünümü düzeltebilir.
 
 === b07-042 · paragraf
-Yavaş karıştırın, kabı 38 °C'nin altında ılıtın, döküm sıcaklığını 3 °C'lik adımlarla düşürüp deneyin, 21–24 °C'de soğutun. %100 soyada tamamen önlenemez; saflığın kanıtı da değildir.
+Yavaş karıştırın, kabı yaklaşık 38 °C'ye ılıtın, döküm sıcaklığını 3 °C'lik adımlarla düşürüp deneyin, 20–24 °C'de soğutun. %100 soyada tamamen önlenemez; saflığın kanıtı da değildir.
 
 === b07-043 · arama sözcükleri
 ıslak leke cam kenarı wet spot hava boşluğu camdan ayrılma yapışmıyor
@@ -158,7 +158,7 @@ Pürüzlü, engebeli yüzey
 Yüzeyi ısı tabancasıyla eritin ya da yaklaşık 3 mm'lik ince bir üst kat dökün.
 
 === b07-054 · paragraf
-Döküm sıcaklığını 3–6 °C artırın; 20–22 °C'lik bir odada çalışın.
+Döküm sıcaklığını 3–6 °C artırın; 20–24 °C'lik bir odada çalışın.
 
 === b07-055 · arama sözcükleri
 çatlak çatladı yarık dondurucu buzdolabı
@@ -248,7 +248,7 @@ Mum tam soğumamış; kavanoz wax'ı (yumuşak) ya da jel kullanılmış; esans 
 Biraz daha bekleyin, kalıbın ağzını esnetip hava girmesini sağlayın. Bırakmıyorsa kalıbı buzdolabında yaklaşık 5 dakika bekletin. Dondurucu asla.
 
 === b07-084 · paragraf
-Pillar Soy Wax ya da %10 stearik asitli parafin kullanın; kalıpta esansı %6–8'de tutun; genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) dökün; kalıbı her dökümden sonra temizleyip kurulayın. Çok zorlayan kesiksiz kalıbı bir sonraki dökümden önce, boşken arka ya da yan yüzünden maket bıçağıyla kesebilir, dökümden önce kesik boyunca para lastiği ya da koli bandıyla sarabilirsiniz (Bölüm 3.3).
+Pillar Soy Wax ya da %10 stearik asitli parafin kullanın; kalıpta esansı %6–8'de tutun; Pillar Soy Wax'ı genellikle 55–65 °C'de (oda soğuksa 70 °C'ye kadar) dökün; kalıbı her dökümden sonra temizleyip kurulayın. Çok zorlayan kesiksiz kalıbı bir sonraki dökümden önce, boşken arka ya da yan yüzünden maket bıçağıyla kesebilir, dökümden önce kesik boyunca para lastiği ya da koli bandıyla sarabilirsiniz (Bölüm 3.3).
 
 === b07-085 · arama sözcükleri
 kırıldı kopan uç kırılma ince parça
@@ -380,7 +380,7 @@ Alev küçülüyor, boğuluyor ya da sönüyor
 Fitil çok ince; esans ya da boya yükü fazla; havuza mika veya süs karışmış; fitil çok kısa kesilmiş.
 
 === b07-128 · paragraf
-Havuzdaki yabancı maddeyi alın; fitili 5 mm'den kısa kesmeyin. Alev çok küçükse yakmadan önce fitili biraz uzun bırakın.
+Havuzdaki yabancı maddeyi alın; pamuk fitili 5 mm'den kısa kesmeyin. Alev çok küçükse yakmadan önce fitili biraz uzun bırakın.
 
 === b07-129 · paragraf
 Bir boy güçlü fitil; esansı %10'un altında tutun; mumun içine mika ya da sim koymayın.
@@ -422,7 +422,7 @@ Fitili dökümde tutucuyla tam ortada sabitleyin; tutucuyu wax tamamen donana ka
 söndürünce duman siyah duman üfleme köz
 
 === b07-142 · sorun kartı başlığı
-Söndürünce siyah duman
+Söndürünce yoğun duman
 
 === b07-143 · paragraf
 Üflenen fitilin közü tütmeye devam eder.
