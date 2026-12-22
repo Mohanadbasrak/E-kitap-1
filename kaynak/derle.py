@@ -111,8 +111,8 @@ def kur(diller=DILLER, eksik_tr=False, uyar=lambda s: print(s, file=sys.stderr))
         raise SystemExit('iskeletteki fotoğraf numaraları gorsel/ klasörüyle uyuşmuyor')
 
     parca = [yerlestir(al('bas.html'), metinler['tr']).rstrip(),
+             '<style id="baski">\n' + baski.strip() + '\n</style>',      # kapak ve kapanış kuralları stil.css'te; o yüzden önce gelir
              '<style>\n' + al('stil.css').strip() + '\n</style>',
-             '<style id="baski">\n' + baski.strip() + '\n</style>',
              '<noscript><style>img[data-i],.dil,.dil-satir{display:none!important}</style></noscript>',
              '</head>\n<body>', ikon.group(0).strip(), kok['tr']]
     parca += ['<template id="dil-%s">%s</template>' % (d, sade(kok[d])) for d in diller if d != 'tr']
