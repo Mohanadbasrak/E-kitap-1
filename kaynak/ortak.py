@@ -136,19 +136,18 @@ def _yon(m):
 
 
 # --- Sayı ile birimi ayrılmasın ---------------------------------------------------------------
-_BIRIM = {'en': re.compile(r'(?<=\d) (?=(?:°C|kg|g|ml|cc|cm|mm|m|L|W|TL)(?![A-Za-z]))'),
+_BIRIM = {'tr': re.compile(r'(?<=\d) (?=(?:°C|kg|g|ml|cc|cm|mm|m|L|W|TL)(?![A-Za-zçğıöşüÇĞİÖŞÜ]))'),
+          'en': re.compile(r'(?<=\d) (?=(?:°C|kg|g|ml|cc|cm|mm|m|L|W|TL)(?![A-Za-z]))'),
           'ar': re.compile(r'(?<=\d) (?=(?:°م|كغ|غ|مل|سم|مم|م|TL)(?![A-Za-z\u0621-\u064a]))')}
 
 
 def bitisik(m, dil):
-    """Çeviride "65 °C", "60–100 g" gibi ölçüler ve telefon numarası satır sonunda bölünmez. Türkçe metne dokunmaz."""
-    if dil not in _BIRIM:
-        return m
+    """"65 °C", "60–100 g" gibi ölçüler ve telefon numarası satır sonunda bölünmez."""
     parca = re.split(r'(<[^>]*>)', m)
     for i in range(0, len(parca), 2):
         p = _BIRIM[dil].sub('\u00a0', parca[i])
         p = re.sub(r'(?<=\d)–(?=\d)', '–\u2060', p)
-        parca[i] = re.sub(r'\+\d[\d ]{6,}\d', lambda t: t.group(0).replace(' ', '\u00a0'), p)
+        parca[i] = re.sub(r'\+\d[\d ]{6,}\d|\b0\d{3} \d{3} \d\d \d\d\b', lambda t: t.group(0).replace(' ', '\u00a0'), p)
     return ''.join(parca)
 
 

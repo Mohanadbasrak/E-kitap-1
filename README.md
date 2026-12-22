@@ -64,7 +64,7 @@ Kitabın tamamı İngilizceye ve Arapçaya çevrildi. Türkçe metinde yalnız a
 - **Türkiye'ye özgü bilgiler** (etiket mevzuatı, vergi, TL fiyatları, özel günler) çeviride Türkiye'ye ait olduğu belirtilerek verildi.
 - **Baskı:** Her dil A4 olarak basılabilir; içindekiler numaraları her dil için ayrı ölçüldü.
 - **Kaynak dosyalar:** Kitap artık `kaynak/` klasöründeki metin dosyalarından kuruluyor.
-- **Küçük düzeltmeler (üç dilde):** Sayfa kenarında beliren ince gri çizgi giderildi. Bölüm bağlantıları doğru başlığa iniyor. Dik fotoğraflar yüklenirken sayfa kaymıyor. Önsözdeki alt başlığın sözcük aralığı ve etiket şemasındaki boş çubuk düzeltildi.
+- **Küçük düzeltmeler (üç dilde):** Sayfa kenarında beliren ince gri çizgi giderildi. Bölüm bağlantıları doğru başlığa iniyor. Dik fotoğraflar yüklenirken sayfa kaymıyor. Önsözdeki alt başlığın sözcük aralığı ve etiket şemasındaki boş çubuk düzeltildi. Proje A ve B kartlarında başlık kartın ortasından değil başından başlıyor. Telefonda ekrana sığmayan her tablonun altında "yana kaydırın" ipucu var. Sayı ile birimi ("0,1 g", "55–65 °C") satır sonunda ayrılmıyor. Sorun aramada kesme işaretinin biçimi fark etmiyor.
 
 #### Türkçe metindeki düzeltmeler
 

@@ -361,6 +361,7 @@ details.prob.hide{display:none}
   .recipe .rh img{height:100%;aspect-ratio:auto;border-radius:16px;min-height:220px}
   .recipe .rh .art{height:100%}
   .recipe .rt{grid-column:2;grid-row:1;align-self:center;padding:22px 24px}
+  .recipe .rt:first-child{grid-column:1/-1}
   .recipe .spec,.recipe .rb{grid-column:1/-1}
   .recipe .spec{grid-template-columns:repeat(4,1fr)}
 }
@@ -494,6 +495,7 @@ details.prob.hide{display:none}
   .recipe .rh .art{height:36mm;min-height:0}
   .recipe .rh .art svg{height:28mm}
   .recipe .rt{grid-column:2;grid-row:1;align-self:center;padding:2mm 5mm}
+  .recipe .rt:first-child{grid-column:1/-1;padding-top:4mm}
   .recipe .rno{font-size:6.8pt}
   .recipe h4{font-size:16pt;margin:3pt 0 5pt}
   .recipe .tags span{font-size:6.8pt;padding:1.5pt 6pt}
