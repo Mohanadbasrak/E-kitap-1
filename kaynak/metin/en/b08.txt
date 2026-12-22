@@ -20,7 +20,7 @@ Trim the wick to 0.5 cm before every burn; one burn lasts 4 hours at most.
 Never pour water on a burning candle; use a snuffer or dip the wick.
 
 === b08-008 · madde
-Stop when 1.3 cm of wax is left in a container candle, or 5 cm at the base of a molded candle.
+Stop when 1.3 cm of wax is left in a container candle or a small molded one (under 10 cm tall), or when 5 cm is left in a taller molded candle.
 
 === b08-009 · ALT BAŞLIK
 The first <em>burn</em>
@@ -292,6 +292,15 @@ Container candle
 === b08-098 · sayı kartı: açıklama
 Stop burning when this much wax is left at the bottom; any lower, and the glass gets too hot.
 
+=== b08-182 · sayı kartı: etiket
+Small molded candle
+
+=== b08-183 · sayı kartı: değer
+1.3 <small>cm</small>
+
+=== b08-184 · sayı kartı: açıklama
+If it's under 10 cm tall when new, burn it on a rimmed, heat-resistant plate and put it out when this much is left.
+
 === b08-099 · sayı kartı: etiket
 Molded / pillar candle
 
@@ -299,7 +308,7 @@ Molded / pillar candle
 5 <small>cm</small>
 
 === b08-101 · sayı kartı: açıklama
-Stop when 5 cm is left at the base. If a figure is too small for that limit, sell or give it as a decorative piece only.
+If it's 10 cm or taller when new, stop burning when this much wax is left at the base.
 
 === b08-102 · sayı kartı: etiket
 Painted figure
@@ -539,4 +548,4 @@ Enjoy your candle longer
 <strong>Safety:</strong> Never leave a burning candle unattended. Burn it on a level, heat-resistant surface, away from children, pets, and anything flammable. Keep it out of drafts. Don't put it out with water.
 
 === b08-181 · paragraf
-<strong>The end:</strong> Stop burning a container candle when 1.3 cm of wax is left at the bottom, and a molded candle when 5 cm is left at the base. Burn molded candles on a heat-resistant plate. If there are decorations, remove them before burning.
+<strong>The end:</strong> Stop burning a container candle when 1.3 cm of wax is left at the bottom. Burn molded candles on a rimmed, heat-resistant plate. If a molded candle was under 10 cm tall when new, put it out when 1.3 cm is left; if it was taller, when 5 cm is left. If there are decorations, remove them before burning.

@@ -221,7 +221,7 @@ Döküm akışı Proje A (Bölüm 2.3) ile aynıdır. Bubble'a özel noktalar:
 <strong>Tam soğumadan paketlemeyin.</strong> Ilık mum ambalajda iz alır.
 
 === b06-075 · madde
-<strong>Doğru yaktırın.</strong> Kurdele ve kâğıt süsler yakmadan önce çıkarılmalı; mum ısıya dayanıklı bir tabakta yakılmalıdır.
+<strong>Doğru yaktırın.</strong> Kurdele ve kâğıt süsler yakmadan önce çıkarılmalı; mum kenarlı, ısıya dayanıklı bir tabakta yakılmalı ve 1,3 cm kalınca söndürülmelidir (Bölüm 8.5).
 
 === b06-076 · ALT BAŞLIK
 Şamdan <em>mumları</em>

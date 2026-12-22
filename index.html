@@ -314,6 +314,7 @@ figcaption{font-size:.84rem;color:var(--muted);margin:12px 6px 4px;line-height:1
 /* ---------- SAYI KARTLARI ---------- */
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
 @media (min-width:640px){.stats{grid-template-columns:repeat(3,1fr)}}
+.stats.iki{grid-template-columns:1fr 1fr}   /* dört kart: her ekranda ve baskıda ikişer */
 .stat{background:var(--panel);border-radius:14px;padding:18px 18px 16px;break-inside:avoid}
 .stat .k{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;line-height:1.35}
 .stat .v{font-family:var(--head);font-weight:700;font-size:clamp(22px,5vw,26px);line-height:1.1;letter-spacing:-.01em;margin:8px 0 6px;color:var(--ink)}
@@ -2087,7 +2088,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     <li><strong>Sade tutun.</strong> Bubble'ın gücü formundadır. İçine sim ya da kuru çiçek eklemeyin; renkle ve kokuyla oynayın.</li>
     <li><strong>Çıkıntıları çekmeyin.</strong> Kalıbı sıyırırken küpün köşelerini destekleyin; fitili kulp gibi kullanmayın.</li>
     <li><strong>Tam soğumadan paketlemeyin.</strong> Ilık mum ambalajda iz alır.</li>
-    <li><strong>Doğru yaktırın.</strong> Kurdele ve kâğıt süsler yakmadan önce çıkarılmalı; mum ısıya dayanıklı bir tabakta yakılmalıdır.</li>
+    <li><strong>Doğru yaktırın.</strong> Kurdele ve kâğıt süsler yakmadan önce çıkarılmalı; mum kenarlı, ısıya dayanıklı bir tabakta yakılmalı ve 1,3 cm kalınca söndürülmelidir (Bölüm 8.5).</li>
   </ul>
 </section>
 
@@ -2324,7 +2325,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
       <p class="eyebrow"><span class="chn">08</span>Kullanım, Bakım &amp; Yanma Testi</p>
       <h2 class="ch-title">Mumu <em>doğru</em> yakmak</h2>
       <p class="ch-lead">Mükemmel dökülmüş bir mum bile yanlış yakılırsa tünel açar, is yapar ve erken biter. Bu bölüm hem kendi mumlarınızı test etmeniz hem de müşterinize doğru kullanımı anlatmanız içindir.</p>
-      <div class="ch-boxes"><div class="ks"><p class="lbl">Kısaca</p><ul><li>İlk yakışta her 2,5 cm çap için yaklaşık 1 saat yakın.</li><li>Fitili her yakıştan önce 0,5 cm'ye kesin; tek yakış en fazla 4 saat sürer.</li><li>Yanan muma su dökülmez; söndürücü ya da fitil daldırma kullanılır.</li><li>Kap mumu dipte 1,3 cm, kalıp mumu tabanda 5 cm kalınca bırakılır.</li></ul></div><nav class="nv" aria-label="Bu bölümde"><p class="lbl">Bu bölümde</p><ol><li><a href="#s8-1"><span class="n">8.1</span><span>İlk yakış</span></a></li><li><a href="#s8-2"><span class="n">8.2</span><span>Her yakışta yedi kural</span></a></li><li><a href="#s8-3"><span class="n">8.3</span><span>Söndürmenin doğru yolu</span></a></li><li><a href="#s8-4"><span class="n">8.4</span><span>Tüneli kurtarmak</span></a></li><li><a href="#s8-5"><span class="n">8.5</span><span>Mum ne zaman bitmiş sayılır?</span></a></li><li><a href="#s8-6"><span class="n">8.6</span><span>Mum lekesi nasıl çıkar?</span></a></li><li><a href="#s8-7"><span class="n">8.7</span><span>Profesyonel yanma testi</span></a></li><li><a href="#s8-8"><span class="n">8.8</span><span>Müşteriye bakım kartı</span></a></li></ol></nav></div>
+      <div class="ch-boxes"><div class="ks"><p class="lbl">Kısaca</p><ul><li>İlk yakışta her 2,5 cm çap için yaklaşık 1 saat yakın.</li><li>Fitili her yakıştan önce 0,5 cm'ye kesin; tek yakış en fazla 4 saat sürer.</li><li>Yanan muma su dökülmez; söndürücü ya da fitil daldırma kullanılır.</li><li>Kap mumu ile 10 cm'den kısa kalıp mumu 1,3 cm, daha uzun kalıp mumu 5 cm kalınca söndürülür.</li></ul></div><nav class="nv" aria-label="Bu bölümde"><p class="lbl">Bu bölümde</p><ol><li><a href="#s8-1"><span class="n">8.1</span><span>İlk yakış</span></a></li><li><a href="#s8-2"><span class="n">8.2</span><span>Her yakışta yedi kural</span></a></li><li><a href="#s8-3"><span class="n">8.3</span><span>Söndürmenin doğru yolu</span></a></li><li><a href="#s8-4"><span class="n">8.4</span><span>Tüneli kurtarmak</span></a></li><li><a href="#s8-5"><span class="n">8.5</span><span>Mum ne zaman bitmiş sayılır?</span></a></li><li><a href="#s8-6"><span class="n">8.6</span><span>Mum lekesi nasıl çıkar?</span></a></li><li><a href="#s8-7"><span class="n">8.7</span><span>Profesyonel yanma testi</span></a></li><li><a href="#s8-8"><span class="n">8.8</span><span>Müşteriye bakım kartı</span></a></li></ol></nav></div>
     </div>
   </header>
   <div class="wrap">
@@ -2394,9 +2395,10 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 
 <section id="s8-5">
   <h3 class="sec-h"><span class="num">8.5</span><span class="st">Mum ne zaman <em>bitmiş</em> sayılır?</span></h3>
-  <div class="stats">
-    <div class="stat k2"><div class="k">Kap mumu</div><div class="v">1,3 <small>cm</small></div><div class="d">Dipte bu kadar wax kalınca yakmayı bırakın; cam aşırı ısınır.</div></div>
-    <div class="stat o"><div class="k">Kalıp / sütun mumu</div><div class="v">5 <small>cm</small></div><div class="d">Tabanda 5 cm kalınca bırakın. Bu sınırı uygulayamadığınız küçük figürleri dekoratif sunun.</div></div>
+  <div class="stats iki">
+    <div class="stat"><div class="k">Kap mumu</div><div class="v">1,3 <small>cm</small></div><div class="d">Dipte bu kadar wax kalınca yakmayı bırakın; cam aşırı ısınır.</div></div>
+    <div class="stat"><div class="k">Küçük kalıp mumu</div><div class="v">1,3 <small>cm</small></div><div class="d">Yeniyken boyu 10 cm'den kısaysa kenarlı, ısıya dayanıklı bir tabakta yakın ve bu kadar kalınca söndürün.</div></div>
+    <div class="stat o"><div class="k">Kalıp / sütun mumu</div><div class="v">5 <small>cm</small></div><div class="d">Yeniyken boyu 10 cm ya da daha uzunsa tabanda bu kadar wax kalınca yakmayı bırakın.</div></div>
     <div class="stat"><div class="k">Boyalı figür</div><div class="v">Dekor</div><div class="d">Pigmentli, süslü figürler yakılmaz.</div></div>
   </div>
   <p>Biten kavanozu temizlemek için: kavanozu oda sıcaklığına soğutun, çatlak olup olmadığına bakın, kalan wax'ı çizmeden kaşıkla alın, kâğıt havluyla silin ve ılık sabunlu suyla yıkayın. Kaynar su dökmeyin. Mum kullanımına uygunluğunu bilmediğiniz bir kavanozu alevsiz amaçlarla (kalemlik, saklama kabı) değerlendirin.</p>
@@ -2457,7 +2459,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
       <p><strong>İlk yakış:</strong> Erime havuzu kenara ulaşana kadar yakın (her 2,5 cm çap için yaklaşık 1 saat, en fazla 4 saat).</p>
       <p><strong>Her yakışta:</strong> Fitili 0,5 cm'ye kısaltın. En fazla 4 saat yakın; yeniden yakmadan önce 2 saat soğutun.</p>
       <p><strong>Güvenlik:</strong> Yanan mumu gözünüzün önünden ayırmayın. Isıya dayanıklı, düz bir zeminde; çocuklardan, evcil hayvanlardan ve yanıcı eşyalardan uzakta yakın. Cereyandan koruyun. Suyla söndürmeyin.</p>
-      <p style="margin:0"><strong>Son:</strong> Kap mumunda dipte 1,3 cm, kalıp mumunda tabanda 5 cm wax kalınca yakmayı bırakın. Kalıp mumlarını ısıya dayanıklı bir tabakta yakın. Süsler varsa yakmadan önce çıkarın.</p>
+      <p style="margin:0"><strong>Son:</strong> Kap mumunda dipte 1,3 cm wax kalınca yakmayı bırakın. Kalıp mumlarını kenarlı, ısıya dayanıklı bir tabakta yakın; yeniyken 10 cm'den kısa olanları 1,3 cm, daha uzun olanları 5 cm kalınca söndürün. Süsler varsa yakmadan önce çıkarın.</p>
     </div>
   </div>
 </section>
@@ -4379,7 +4381,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <li><strong>Keep it simple.</strong> A bubble’s strength is its shape. Don’t add glitter or dried flowers inside; play with color and scent instead.</li>
 <li><strong>Don’t pull on the bumps.</strong> Support the corners of the cube as you peel off the mold, and don’t use the wick as a handle.</li>
 <li><strong>Don’t pack it before it has fully cooled.</strong> Packaging leaves marks on a warm candle.</li>
-<li><strong>Tell people how to burn it.</strong> Ribbon and paper decorations must come off before burning, and the candle must be burned on a heat-resistant plate.</li>
+<li><strong>Tell people how to burn it.</strong> Ribbon and paper decorations must come off before burning. The candle must be burned on a rimmed, heat-resistant plate and put out when 1.3 cm of wax is left (Section 8.5).</li>
 </ul>
 </section>
 <section id="s6-6">
@@ -4577,7 +4579,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p class="eyebrow"><span class="chn">08</span>Use, Care &amp; Burn Testing</p>
 <h2 class="ch-title">Burning a candle the <em>right</em> way</h2>
 <p class="ch-lead">Even a perfectly poured candle will tunnel, soot, and be gone too soon if it’s burned the wrong way. Use this chapter to test your own candles and to show your customers how to burn them.</p>
-<div class="ch-boxes"><div class="ks"><p class="lbl">In short</p><ul><li>On the first burn, allow about 1 hour for every 2.5 cm of diameter.</li><li>Trim the wick to 0.5 cm before every burn; one burn lasts 4 hours at most.</li><li>Never pour water on a burning candle; use a snuffer or dip the wick.</li><li>Stop when 1.3 cm of wax is left in a container candle, or 5 cm at the base of a molded candle.</li></ul></div><nav class="nv" aria-label="In this chapter"><p class="lbl">In this chapter</p><ol><li><a href="#s8-1"><span class="n">8.1</span><span>The first burn</span></a></li><li><a href="#s8-2"><span class="n">8.2</span><span>Seven rules for every burn</span></a></li><li><a href="#s8-3"><span class="n">8.3</span><span>Putting a candle out</span></a></li><li><a href="#s8-4"><span class="n">8.4</span><span>Rescuing a tunneled candle</span></a></li><li><a href="#s8-5"><span class="n">8.5</span><span>When is a candle finished?</span></a></li><li><a href="#s8-6"><span class="n">8.6</span><span>How do you get candle wax out?</span></a></li><li><a href="#s8-7"><span class="n">8.7</span><span>A professional burn test</span></a></li><li><a href="#s8-8"><span class="n">8.8</span><span>A care card for your customers</span></a></li></ol></nav></div>
+<div class="ch-boxes"><div class="ks"><p class="lbl">In short</p><ul><li>On the first burn, allow about 1 hour for every 2.5 cm of diameter.</li><li>Trim the wick to 0.5 cm before every burn; one burn lasts 4 hours at most.</li><li>Never pour water on a burning candle; use a snuffer or dip the wick.</li><li>Stop when 1.3 cm of wax is left in a container candle or a small molded one (under 10 cm tall), or when 5 cm is left in a taller molded candle.</li></ul></div><nav class="nv" aria-label="In this chapter"><p class="lbl">In this chapter</p><ol><li><a href="#s8-1"><span class="n">8.1</span><span>The first burn</span></a></li><li><a href="#s8-2"><span class="n">8.2</span><span>Seven rules for every burn</span></a></li><li><a href="#s8-3"><span class="n">8.3</span><span>Putting a candle out</span></a></li><li><a href="#s8-4"><span class="n">8.4</span><span>Rescuing a tunneled candle</span></a></li><li><a href="#s8-5"><span class="n">8.5</span><span>When is a candle finished?</span></a></li><li><a href="#s8-6"><span class="n">8.6</span><span>How do you get candle wax out?</span></a></li><li><a href="#s8-7"><span class="n">8.7</span><span>A professional burn test</span></a></li><li><a href="#s8-8"><span class="n">8.8</span><span>A care card for your customers</span></a></li></ol></nav></div>
 </div>
 </header>
 <div class="wrap">
@@ -4641,9 +4643,10 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </section>
 <section id="s8-5">
 <h3 class="sec-h"><span class="num">8.5</span><span class="st">When is a candle <em>finished?</em></span></h3>
-<div class="stats">
-<div class="stat k2"><div class="k">Container candle</div><div class="v">1.3 <small>cm</small></div><div class="d">Stop burning when this much wax is left at the bottom; any lower, and the glass gets too hot.</div></div>
-<div class="stat o"><div class="k">Molded / pillar candle</div><div class="v">5 <small>cm</small></div><div class="d">Stop when 5 cm is left at the base. If a figure is too small for that limit, sell or give it as a decorative piece only.</div></div>
+<div class="stats iki">
+<div class="stat"><div class="k">Container candle</div><div class="v">1.3 <small>cm</small></div><div class="d">Stop burning when this much wax is left at the bottom; any lower, and the glass gets too hot.</div></div>
+<div class="stat"><div class="k">Small molded candle</div><div class="v">1.3 <small>cm</small></div><div class="d">If it’s under 10 cm tall when new, burn it on a rimmed, heat-resistant plate and put it out when this much is left.</div></div>
+<div class="stat o"><div class="k">Molded / pillar candle</div><div class="v">5 <small>cm</small></div><div class="d">If it’s 10 cm or taller when new, stop burning when this much wax is left at the base.</div></div>
 <div class="stat"><div class="k">Painted figure</div><div class="v">Display only</div><div class="d">Figures with pigment or decorations aren’t for burning.</div></div>
 </div>
 <p>To clean an empty jar: let it cool to room temperature, check it for cracks, spoon out the remaining wax without scratching the glass, wipe it with a paper towel, and wash it in warm, soapy water. Don’t pour boiling water into it. If you don’t know whether a jar is suitable for candles, give it a flameless job, like holding pens or small things.</p>
@@ -4700,7 +4703,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p><strong>First burn:</strong> Let it burn until the melt pool reaches the edge (about 1 hour for every 2.5 cm of diameter, 4 hours at most).</p>
 <p><strong>Every burn:</strong> Trim the wick to 0.5 cm. Burn for 4 hours at most, and let it cool for 2 hours before lighting it again.</p>
 <p><strong>Safety:</strong> Never leave a burning candle unattended. Burn it on a level, heat-resistant surface, away from children, pets, and anything flammable. Keep it out of drafts. Don’t put it out with water.</p>
-<p style="margin:0"><strong>The end:</strong> Stop burning a container candle when 1.3 cm of wax is left at the bottom, and a molded candle when 5 cm is left at the base. Burn molded candles on a heat-resistant plate. If there are decorations, remove them before burning.</p>
+<p style="margin:0"><strong>The end:</strong> Stop burning a container candle when 1.3 cm of wax is left at the bottom. Burn molded candles on a rimmed, heat-resistant plate. If a molded candle was under 10 cm tall when new, put it out when 1.3 cm is left; if it was taller, when 5 cm is left. If there are decorations, remove them before burning.</p>
 </div>
 </div>
 </section>
@@ -6565,7 +6568,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <li><strong>أبقِها بسيطة.</strong> قوة الفقاعات في شكلها. لا تضف إلى داخلها غليترًا ولا أزهارًا مجففة؛ ونوّع في اللون والرائحة.</li>
 <li><strong>لا تشدّ البروزات.</strong> وأنت تقلب القالب عن الشمعة أسنِد أركان المكعب؛ ولا تستخدم الفتيل مقبضًا.</li>
 <li><strong>لا تغلّفها قبل أن تبرد تمامًا.</strong> فالعبوة تترك أثرًا على الشمعة الدافئة.</li>
-<li><strong>علّم من تهديها إليه كيف يشعلها.</strong> يجب نزع شرائط الزينة والزينة الورقية قبل الإشعال؛ وإشعال الشمعة على طبق مقاوم للحرارة.</li>
+<li><strong>علّم من تهديها إليه كيف يشعلها.</strong> يجب نزع شرائط الزينة والزينة الورقية قبل الإشعال؛ وإشعال الشمعة على طبق مقاوم للحرارة بحافة مرتفعة، وإطفاؤها حين يبقى منها 1.3 سم (القسم 8.5).</li>
 </ul>
 </section>
 <section id="s6-6">
@@ -6763,7 +6766,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p class="eyebrow"><span class="chn">08</span>الاستخدام والعناية واختبار الإشعال</p>
 <h2 class="ch-title">أشعل شمعتك <em>كما ينبغي</em></h2>
 <p class="ch-lead">حتى الشمعة المصبوبة بإتقان تحفر نفقًا، وتُخرج سخامًا، وتنتهي مبكرًا إذا أُشعلت بطريقة خاطئة. هذا الفصل لتختبر شموعك، ولتشرح لعميلك كيف يستخدمها أيضًا.</p>
-<div class="ch-boxes"><div class="ks"><p class="lbl">باختصار</p><ul><li>في الإشعال الأول أبقِها مشتعلة نحو ساعة واحدة لكل 2.5 سم من القطر.</li><li>قصّ الفتيل إلى 0.5 سم قبل كل إشعال؛ ولا تتجاوز 4 ساعات في المرة الواحدة.</li><li>لا تسكب الماء على شمعة مشتعلة؛ استخدم مِطفأة الشموع أو غمس الفتيل.</li><li>توقّف عن إشعال شمعة الوعاء حين يبقى في قاعها 1.3 سم من الشمع، وشمعة القالب حين يبقى من ارتفاعها 5 سم.</li></ul></div><nav class="nv" aria-label="في هذا الفصل"><p class="lbl">في هذا الفصل</p><ol><li><a href="#s8-1"><span class="n">8.1</span><span>الإشعال الأول</span></a></li><li><a href="#s8-2"><span class="n">8.2</span><span>سبع قواعد لكل إشعال</span></a></li><li><a href="#s8-3"><span class="n">8.3</span><span>الطريقة الصحيحة لإطفاء الشمعة</span></a></li><li><a href="#s8-4"><span class="n">8.4</span><span>كيف تنقذ شمعة فيها نفق؟</span></a></li><li><a href="#s8-5"><span class="n">8.5</span><span>متى تنتهي الشمعة؟</span></a></li><li><a href="#s8-6"><span class="n">8.6</span><span>كيف تزيل بقع الشمع؟</span></a></li><li><a href="#s8-7"><span class="n">8.7</span><span>اختبار الإشعال الاحترافي</span></a></li><li><a href="#s8-8"><span class="n">8.8</span><span>بطاقة عناية لعميلك</span></a></li></ol></nav></div>
+<div class="ch-boxes"><div class="ks"><p class="lbl">باختصار</p><ul><li>في الإشعال الأول أبقِها مشتعلة نحو ساعة واحدة لكل 2.5 سم من القطر.</li><li>قصّ الفتيل إلى 0.5 سم قبل كل إشعال؛ ولا تتجاوز 4 ساعات في المرة الواحدة.</li><li>لا تسكب الماء على شمعة مشتعلة؛ استخدم مِطفأة الشموع أو غمس الفتيل.</li><li>توقّف عن إشعال شمعة الوعاء، وشمعة القالب التي يقل ارتفاعها عن 10 سم، حين يبقى منها 1.3 سم من الشمع؛ وشمعة القالب الأطول حين يبقى منها 5 سم.</li></ul></div><nav class="nv" aria-label="في هذا الفصل"><p class="lbl">في هذا الفصل</p><ol><li><a href="#s8-1"><span class="n">8.1</span><span>الإشعال الأول</span></a></li><li><a href="#s8-2"><span class="n">8.2</span><span>سبع قواعد لكل إشعال</span></a></li><li><a href="#s8-3"><span class="n">8.3</span><span>الطريقة الصحيحة لإطفاء الشمعة</span></a></li><li><a href="#s8-4"><span class="n">8.4</span><span>كيف تنقذ شمعة فيها نفق؟</span></a></li><li><a href="#s8-5"><span class="n">8.5</span><span>متى تنتهي الشمعة؟</span></a></li><li><a href="#s8-6"><span class="n">8.6</span><span>كيف تزيل بقع الشمع؟</span></a></li><li><a href="#s8-7"><span class="n">8.7</span><span>اختبار الإشعال الاحترافي</span></a></li><li><a href="#s8-8"><span class="n">8.8</span><span>بطاقة عناية لعميلك</span></a></li></ol></nav></div>
 </div>
 </header>
 <div class="wrap">
@@ -6827,9 +6830,10 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </section>
 <section id="s8-5">
 <h3 class="sec-h"><span class="num">8.5</span><span class="st">متى <em>تنتهي</em> الشمعة؟</span></h3>
-<div class="stats">
-<div class="stat k2"><div class="k">شمعة الوعاء</div><div class="v">؜1.3 <small>سم</small></div><div class="d">توقف عن إشعالها حين يبقى في القاع هذا القدر من الشمع؛ فالزجاج يسخن أكثر من اللازم.</div></div>
-<div class="stat o"><div class="k">شمعة القالب / العمودية</div><div class="v">؜5 <small>سم</small></div><div class="d">توقّف حين يبقى من ارتفاعها 5 سم. والمجسّمات الصغيرة التي يتعذّر تطبيق هذا الحد عليها قدّمها على أنها زخرفية.</div></div>
+<div class="stats iki">
+<div class="stat"><div class="k">شمعة الوعاء</div><div class="v">؜1.3 <small>سم</small></div><div class="d">توقف عن إشعالها حين يبقى في القاع هذا القدر من الشمع؛ فالزجاج يسخن أكثر من اللازم.</div></div>
+<div class="stat"><div class="k">شمعة القالب الصغيرة</div><div class="v">؜1.3 <small>سم</small></div><div class="d">إذا كان ارتفاعها وهي جديدة أقل من 10 سم فأشعلها على طبق مقاوم للحرارة بحافة مرتفعة، وأطفئها حين يبقى منها هذا القدر.</div></div>
+<div class="stat o"><div class="k">شمعة القالب / العمودية</div><div class="v">؜5 <small>سم</small></div><div class="d">إذا كان ارتفاعها وهي جديدة 10 سم أو أكثر فتوقّف عن إشعالها حين يبقى منها هذا القدر.</div></div>
 <div class="stat"><div class="k">مجسّم ملوّن</div><div class="v">زخرفي</div><div class="d">لا تُشعل المجسّمات المزيّنة، ولا المطلية بملوّنات لا تذوب.</div></div>
 </div>
 <p>لتنظيف برطمان انتهت شمعته: اتركه يبرد إلى حرارة الغرفة، وتأكد من خلوّه من الشقوق، وأخرج الشمع المتبقي بملعقة من دون خدش، وامسحه بمناديل ورقية، ثم اغسله بماء فاتر وصابون. لا تسكب فيه ماءً مغليًا. والبرطمان الذي لا تعرف هل يصلح للشموع استفد منه في أغراض لا لهب فيها، كحامل أقلام أو علبة حفظ.</p>
@@ -6886,7 +6890,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p><strong>الإشعال الأول:</strong> أبقِها مشتعلة حتى تصل بركة الذوبان إلى الحافة (نحو ساعة واحدة لكل 2.5 سم من القطر، و4 ساعات على الأكثر).</p>
 <p><strong>في كل مرة:</strong> قصّ الفتيل إلى 0.5 سم. لا تشعلها أكثر من 4 ساعات؛ واتركها تبرد ساعتين قبل أن تشعلها من جديد.</p>
 <p><strong>السلامة:</strong> لا تترك الشمعة المشتعلة بلا مراقبة. أشعلها على سطح مستوٍ مقاوم للحرارة، بعيدًا عن الأطفال والحيوانات الأليفة وكل ما يشتعل. احمها من تيار الهواء. ولا تطفئها بالماء.</p>
-<p style="margin:0"><strong>النهاية:</strong> توقّف عن إشعالها حين يبقى في قاع شمعة الوعاء 1.3 سم من الشمع، أو حين يبقى من ارتفاع شمعة القالب 5 سم. أشعل شموع القوالب على طبق مقاوم للحرارة. وإذا كانت عليها زينة فانزعها قبل الإشعال.</p>
+<p style="margin:0"><strong>النهاية:</strong> توقّف عن إشعال شمعة الوعاء حين يبقى في قاعها 1.3 سم من الشمع. وأشعل شموع القوالب على طبق مقاوم للحرارة بحافة مرتفعة؛ وأطفئها حين يبقى منها 1.3 سم إذا كان ارتفاعها وهي جديدة أقل من 10 سم، أو حين يبقى منها 5 سم إذا كانت أطول. وإذا كانت عليها زينة فانزعها قبل الإشعال.</p>
 </div>
 </div>
 </section>
