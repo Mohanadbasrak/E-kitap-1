@@ -12,7 +12,7 @@ Fotoğraflar en sonda, bir kez yer alır; bütün diller aynı fotoğrafları ku
 """
 import argparse, base64, glob, json, os, re, sys
 
-from ortak import KOK, DILLER, GIZLI, aynala, dil_oku, duz, sozluk_sirala, tirnak, yerlestir, yon
+from ortak import KOK, DILLER, GIZLI, aynala, bitisik, dil_oku, duz, sozluk_sirala, tirnak, yerlestir, yon
 
 DEPO = os.path.dirname(KOK)
 YON = {'tr': 'ltr', 'en': 'ltr', 'ar': 'rtl'}
@@ -41,7 +41,7 @@ def program(metin, dil):
         'son': t('son'), 'kaldiginiz': t('kaldiginiz', True), 'sifirla': t('sifirla'),
         'adet': adet, 'cokaz': t('cok-az'), 'gram': t('gram', True), 'lira': t('lira', True),
         'dok': {k: t('dok-' + k) for k in ('kalip', 'kap', 'parafin', 'jel')},
-        'not': {k: t('not-' + k) for k in ('kalip', 'kap', 'parafin', 'melt', 'jel')},
+        'not': {k: bitisik(t('not-' + k), dil) for k in ('kalip', 'kap', 'parafin', 'melt', 'jel')},
     }
 
 

@@ -159,6 +159,7 @@ body.drawer-open .drawer-bg{opacity:1;pointer-events:auto}
 /* ---------- ÖN KISIM ---------- */
 .front{padding:56px 0 8px}
 .front + .front{border-top:1px solid var(--line);margin-top:48px}
+#kunye .h-front em{display:inline-block}
 .h-front{font-family:var(--head);font-weight:700;font-size:clamp(30px,6.2vw,46px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px}
 .imprint{font-size:.9rem;color:var(--muted);line-height:1.65}
 .imprint dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:20px 0;background:var(--panel);border-radius:18px;padding:18px 20px}
@@ -270,6 +271,13 @@ tr.hl td{background:var(--cream)}
 .tbl .cap b,figcaption b{color:var(--ink);font-weight:600;margin-inline-end:4px}
 .swipe-hint{display:none;font-size:.75rem;color:var(--soft);margin:6px 2px 0}
 .tbl.kayar .swipe-hint{display:block}
+/* telefonda iki ve üç sütunlu tablolar ekrana sığar, yana kaydırma istemez */
+@media screen and (max-width:600px){
+  table.fit thead th{white-space:normal}
+  table.fit :is(th,td){padding:10px 8px}
+  table.fit :is(th,td):first-child{padding-inline-start:13px}
+  table.fit :is(th,td):last-child{padding-inline-end:12px}
+}
 
 /* ---------- ŞEKİL ---------- */
 figure{margin:26px 0;break-inside:avoid;background:var(--panel);border-radius:22px;padding:12px}
@@ -413,6 +421,8 @@ details.prob.hide{display:none}
 .form .fl div:nth-child(odd){border-inline-end:1px solid var(--line)}
 .form .fh + .fl div:nth-child(-n+2){border-top:0}
 .form table{min-width:540px}
+.form table.fit{min-width:0}
+.form .swipe-hint{margin:0;padding:7px 14px 9px}
 .form td{height:36px}
 .form .tbl .scroll{border:0;border-radius:0}
 
@@ -1024,7 +1034,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     <div class="card"><div class="ic"><svg><use href="#i-box"/></svg></div><h5>Hazır fitil 4 cm</h5><p>Küçük kaplar ve düzenli üretim için kısa hazır fitiller. Çok sayıda küçük mum dökerken zaman kazandırır.</p></div>
   </div>
   <h4>Fitili sabitleyen yardımcılar</h4>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Ürün</th><th>Ne işe yarar?</th><th>İpucu</th></tr></thead>
     <tbody>
       <tr><td>Fitil Altı Yapıştırıcı Rulo</td><td>Çıtçıtı kabın dibine yapıştırır.</td><td>Temiz, kuru camda en iyi sonucu verir; ısınma beklemez. İlk denemeler için ideal.</td></tr>
@@ -1041,7 +1051,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s1-5">
   <h3 class="sec-h"><span class="num">1.5</span><span class="st">Doğru fitili <em>seçmek</em></span></h3>
   <p>Fitil seçiminin altın kuralı: <strong>fitilin gücünü mumun çapı belirler.</strong> Kalıp mumlarında bu, mumun en geniş yeridir. Fitil çok inceyse alev wax'ın tamamını eritemez ve ortada tünel açılır. Çok kalınsa alev büyür, is yapar ve mum hızlı tükenir.</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Mumun çapı / kabın iç çapı</th><th>Başlangıç önerisi</th><th>Test sonrası</th></tr></thead>
     <tbody>
       <tr><td>5,5 cm'ye kadar</td><td>Tek çıtçıtlı pamuk fitil · kalıpta tek ince fitil</td><td>Havuz 2 saatte kenara ulaşıyorsa uygundur.</td></tr>
@@ -1066,7 +1076,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   <h3 class="sec-h"><span class="num">1.6</span><span class="st">Esans: kokunun <em>kaynağı</em></span></h3>
   <p>Mum esansı, ısıya ve yanmaya uygun olarak üretilmiş koku yağıdır. Miktarı her zaman <strong>wax ağırlığının yüzdesi</strong> olarak hesaplanır. Genel aralık <strong>%6–⁠10</strong>'dur: 1 kg wax için 60–⁠100 g esans.</p>
   <figure><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1000' height='746'/%3E" data-i="5" alt="Amber şişelerde mum esansları, granül mum boyaları ve altın renkli sedef tozu" width="1000" height="746"><figcaption><b>Şekil 1.6</b> Esanslar gramla tartılır; granül boya ise çok az miktarda kullanılır.</figcaption></figure>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Koku kaynağı</th><th>Mumda kullanılır mı?</th><th>Not</th></tr></thead>
     <tbody>
       <tr><td>Mum esansı</td><td>✔ Evet</td><td>%6–⁠10 · IFRA belgeli · mum için doğru seçim</td></tr>
@@ -1084,7 +1094,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   <h3 class="sec-h"><span class="num">1.7</span><span class="st">Boya: <em>renk</em> vermek</span></h3>
   <p>Mum boyası, wax içinde tamamen çözünen yağ bazlı bir renklendiricidir. En pratik form <strong>granül boyadır</strong>: tozdan etkilidir ve sıcak wax'ta hızla erir. <strong>10 g granül boya yaklaşık 10–⁠15 kg wax'ı</strong> renklendirir; yani 1 kg wax için 0,7–⁠1 g yeterlidir. Açık tonlar için birkaç taneyle başlayın.</p>
   <p><strong>Renkler:</strong> Beyaz, Sarı, Turuncu, Kırmızı, Pembe, Mor, Mavi, Turkuaz, Yeşil, Kahverengi, Siyah. Bu 11 rengi karıştırarak yüzlerce ton elde edebilirsiniz (Bölüm 5.6).</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Renklendirici</th><th>Durum</th><th>Neden?</th></tr></thead>
     <tbody>
       <tr><td>Granül mum boyası</td><td>✔ Kullanın</td><td>Wax'ta çözünür; soya ve parafinde çalışır.</td></tr>
@@ -1138,7 +1148,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     <div class="card"><div class="ic"><svg><use href="#i-pot"/></svg></div><span class="tag">Şart</span><h5>Eritme potu ya da kazanı</h5><p>Başlangıçta ağızlı çelik bir pot ve benmari yeterlidir. Düzenli üretimde termostatlı <strong>Mum Eritme Kazanı</strong> (1,2 L karıştırıcılı, 4 L, 8 L; 60–⁠100 °C) iş akışını hızlandırır. 1,2 L kazan yaklaşık 1–⁠1,1 kg eriyik soya wax alır.</p></div>
     <div class="card"><div class="ic"><svg><use href="#i-brush"/></svg></div><span class="tag">Olsa iyi olur</span><h5>Metal karıştırma çubuğu</h5><p>Koku ve renk emmez, kolay temizlenir. Ahşap çubuk koku tutar ve jel mumda köpürtür.</p></div>
   </div>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Kısa liste</th><th>Ne zaman?</th></tr></thead>
     <tbody>
       <tr><td><strong>Şart:</strong> wax, fitil, kap ya da kalıp, esans, dijital termometre, terazi, eritme potu</td><td>İlk günden</td></tr>
@@ -1147,7 +1157,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     </tbody></table></div>
     <p class="swipe-hint">Tabloyu yana kaydırabilirsiniz →</p>
     <p class="cap"><b>Tablo 1.9</b> Atölye ekipmanı. Listedeki malzemelerin çoğu cagearts.com'da bulunur.</p></div>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Eritme yöntemi</th><th>Durum</th><th>Neden?</th></tr></thead>
     <tbody>
       <tr><td>Benmari (sıcak su üzerinde pot)</td><td>✔ Önerilir</td><td>Su 100 °C'yi geçmez; kontrollü ve güvenli ısınır.</td></tr>
@@ -1319,7 +1329,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   <div class="box rule-box"><p class="lbl">İlk yakış kuralı</p><p>Mumu, erime havuzu kenara ulaşana kadar yanık bırakın. Pratik ölçü: <strong>mumun her 2,5 cm çapı için yaklaşık 1 saat.</strong> 150 g bardak (6,4 cm) için bu yaklaşık 2,5 saattir. Yine de tek seferde 4 saati aşmayın. O gün 2–⁠4 saatiniz yoksa mumu o gün yakmayın.</p></div>
   <h4>İlk mumunuz kusurlu mu? Bu normal</h4>
   <p>İlk dökümde yüzey pürüzlü, ortası hafif çökmüş ya da kenarında beyazlıklar olabilir. Hepsinin bir sebebi ve çözümü var:</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Gördüğünüz</th><th>Büyük ihtimalle</th><th>Ayrıntı</th></tr></thead>
     <tbody>
       <tr><td>Yüzeyde beyaz, kristal görünüm</td><td>Frosting: soya wax'ın doğası, yanışı etkilemez</td><td>7.2</td></tr>
@@ -1343,7 +1353,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
       <p class="eyebrow"><span class="chn">03</span>Silikon Kalıp Ustalığı</p>
       <h2 class="ch-title">Kalıbın <em>dilini</em> öğrenin</h2>
       <p class="ch-lead">Kavanoz mumu işlevseldir, kalıp mumu ise küçük bir heykel. Bu bölüm, silikon kalıbınızdan her seferinde pürüzsüz ve detaylı bir mum çıkarmanın yolunu anlatıyor: doğru hazırlık, doğru sıcaklık, doğru çıkarma ve doğru bakım.</p>
-      <div class="ch-boxes"><div class="ks"><p class="lbl">Kısaca</p><ul><li>Mum kalıpta ters dökülür: dipteki fitil deliği mumun tepesi olur.</li><li>Yalnızca <strong>Şamdan M1–M11 ve Hayalet Şamdan</strong> kesik gelir; diğer kalıplar kesiksizdir.</li><li>Kesim dökümden önce, arka ya da yan yüzden, maket bıçağıyla yapılır; sonra kalıp para lastiği ya da koli bandıyla sarılır.</li><li>Kalıp kapasitesi: su (g) × 0,82. İkinci döküm için %10 fazla wax ayırın.</li><li>Kalıptan çıkarma genellikle <strong>3–⁠5 saat</strong> sürer (kalıbın boyutuna göre); dondurucu kullanılmaz.</li></ul></div><nav class="nv" aria-label="Bu bölümde"><p class="lbl">Bu bölümde</p><ol><li><a href="#s3-1"><span class="n">3.1</span><span>Silikon kalıbı tanıyın</span></a></li><li><a href="#s3-2"><span class="n">3.2</span><span>İlk kullanımdan önce</span></a></li><li><a href="#s3-3"><span class="n">3.3</span><span>Kesik ve kesiksiz kalıplar: kesim</span></a></li><li><a href="#s3-4"><span class="n">3.4</span><span>Kalıba fitil takmak</span></a></li><li><a href="#s3-5"><span class="n">3.5</span><span>Kalıp kaç gram mum alır?</span></a></li><li><a href="#s3-6"><span class="n">3.6</span><span>Döküm ve ikinci döküm</span></a></li><li><a href="#s3-7"><span class="n">3.7</span><span>Kalıptan çıkarma</span></a></li><li><a href="#s3-8"><span class="n">3.8</span><span>Kalıp nasıl temizlenir?</span></a></li><li><a href="#s3-9"><span class="n">3.9</span><span>Saklama ve kalıp ömrü</span></a></li></ol></nav></div>
+      <div class="ch-boxes"><div class="ks"><p class="lbl">Kısaca</p><ul><li>Mum kalıpta ters dökülür: dipteki fitil deliği mumun tepesi olur.</li><li>Yalnızca <strong>Şamdan M1–⁠M11 ve Hayalet Şamdan</strong> kesik gelir; diğer kalıplar kesiksizdir.</li><li>Kesim dökümden önce, arka ya da yan yüzden, maket bıçağıyla yapılır; sonra kalıp para lastiği ya da koli bandıyla sarılır.</li><li>Kalıp kapasitesi: su (g) × 0,82. İkinci döküm için %10 fazla wax ayırın.</li><li>Kalıptan çıkarma genellikle <strong>3–⁠5 saat</strong> sürer (kalıbın boyutuna göre); dondurucu kullanılmaz.</li></ul></div><nav class="nv" aria-label="Bu bölümde"><p class="lbl">Bu bölümde</p><ol><li><a href="#s3-1"><span class="n">3.1</span><span>Silikon kalıbı tanıyın</span></a></li><li><a href="#s3-2"><span class="n">3.2</span><span>İlk kullanımdan önce</span></a></li><li><a href="#s3-3"><span class="n">3.3</span><span>Kesik ve kesiksiz kalıplar: kesim</span></a></li><li><a href="#s3-4"><span class="n">3.4</span><span>Kalıba fitil takmak</span></a></li><li><a href="#s3-5"><span class="n">3.5</span><span>Kalıp kaç gram mum alır?</span></a></li><li><a href="#s3-6"><span class="n">3.6</span><span>Döküm ve ikinci döküm</span></a></li><li><a href="#s3-7"><span class="n">3.7</span><span>Kalıptan çıkarma</span></a></li><li><a href="#s3-8"><span class="n">3.8</span><span>Kalıp nasıl temizlenir?</span></a></li><li><a href="#s3-9"><span class="n">3.9</span><span>Saklama ve kalıp ömrü</span></a></li></ol></nav></div>
     </div>
   </header>
   <div class="wrap">
@@ -1383,7 +1393,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   <p>Kalıp elinize ulaştığında yapacağınız birkaç dakikalık hazırlık, hem ilk dökümün kalitesini hem kalıbın ömrünü belirler.</p>
   <ol class="steps">
     <li><b>Yıkayıp kurulayın</b><p>Kalıbı ılık sabunlu suyla yıkayın ve girintiler dâhil tamamen kurulayın. Tek bir su damlası mumda leke ve boşluk bırakır.</p></li>
-    <li><b>Kesik kalıpları sabitleyin</b><p>Şamdan M1–M11 ve Hayalet Şamdan kalıplarımız kesik gönderilir; diğer kalıplarımız kesiksizdir. Kesik kalıbı dökümden önce para lastiği ya da koli bandıyla sıkıca sarın (Bölüm 3.3).</p></li>
+    <li><b>Kesik kalıpları sabitleyin</b><p>Şamdan M1–⁠M11 ve Hayalet Şamdan kalıplarımız kesik gönderilir; diğer kalıplarımız kesiksizdir. Kesik kalıbı dökümden önce para lastiği ya da koli bandıyla sıkıca sarın (Bölüm 3.3).</p></li>
     <li><b>Düz bir zemine koyun</b><p>Kalıbı tezgâhta düz ve sabit duracak şekilde yerleştirin; gerekirse bir kutu ya da destekle dik tutun. Dolu kalıbı taşımayın.</p></li>
     <li><b>Plastik aparatlara dikkat edin</b><p>Bazı kalıplarla gelen plastik destek aparatları (maçalar) yüksek sıcaklığa dayanıklı değildir: sıcak suyla yıkamayın, güneşte bırakmayın.</p></li>
   </ol>
@@ -1392,7 +1402,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s3-3">
   <h3 class="sec-h"><span class="num">3.3</span><span class="st">Kesik ve kesiksiz kalıplar: <em>kesim</em></span></h3>
   <p>Bazı modeller kalıptan kesmeden çıkar; bazılarında ise bir kesik, mumu çok daha rahat çıkarmanızı sağlar. Her kalıbın kesilmesi gerekmez; bu, modele ve kullanımınıza göre değişir.</p>
-  <div class="box brand"><p class="lbl">Cage Art Studio notu · Hangi kalıp kesik gelir?</p><p><strong>Yalnızca Şamdan M1–M11 ve Hayalet Şamdan kalıplarımız kesik gönderilir.</strong> Bunları siz kesmeyin; dökümden önce çevresini para lastiği ya da koli bandıyla sarmanız yeterlidir. Diğer tüm kalıplarımız kesiksiz gelir.</p></div>
+  <div class="box brand"><p class="lbl">Cage Art Studio notu · Hangi kalıp kesik gelir?</p><p><strong>Yalnızca Şamdan M1–⁠M11 ve Hayalet Şamdan kalıplarımız kesik gönderilir.</strong> Bunları siz kesmeyin; dökümden önce çevresini para lastiği ya da koli bandıyla sarmanız yeterlidir. Diğer tüm kalıplarımız kesiksiz gelir.</p></div>
   <figure class="diag">
     <svg viewBox="0 0 560 215" role="img" aria-label="Kesim: arka ya da yan yüzden, döküm ağzından başlayan düz kesik; ardından kalıp lastik ya da bantla sarılır">
       <g font-family="Inter Tight, Arial, sans-serif" font-size="12">
@@ -1412,17 +1422,17 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   </figure>
   <h4>Adım adım kesim</h4>
   <ol class="steps o">
-    <li><b>Kalıbınızı tanıyın</b><p>Şamdan M1–M11 ya da Hayalet Şamdan ise kesmeyin, 5. adıma geçin. Diğer kalıplarda kesmeye karar verdiyseniz devam edin.</p></li>
+    <li><b>Kalıbınızı tanıyın</b><p>Şamdan M1–⁠M11 ya da Hayalet Şamdan ise kesmeyin, 5. adıma geçin. Diğer kalıplarda kesmeye karar verdiyseniz devam edin.</p></li>
     <li><b>Yeri seçin</b><p>Kesimi modelin <strong>arka ya da yan yüzünden</strong>, kalın bir bölgesinden yapın. Böylece mumun ön yüzü temiz kalır.</p></li>
     <li><b>Dökmeden önce kesin</b><p><strong>Maket bıçağıyla</strong>, döküm ağzından başlayıp modelin hattını izleyerek kesin. Genelde düz bir kesim en iyisidir. Kalıbı düz bir zemine koyun, bıçağı kendinizden uzağa doğru çekin.</p></li>
     <li><b>Açıp kontrol edin</b><p>Kesiği hafifçe aralayın; kalıbın içine kadar açıldığını görün. Sonra kenarları tam hizalayın.</p></li>
     <li><b>Çevresini tamamen sarın</b><p>Dökmeden önce kalıbın çevresini kesik boyunca <strong>para lastiği ya da koli bandıyla</strong> sarın. Sıkı kapanmayan kesikten wax sızar. Aşırı sıkmayın; kalıbın şeklini bozar.</p></li>
     <li><b>Dökün, soğutun, kesikten açın</b><p>Mum tamamen soğuyunca lastiği ya da bandı çıkarın, kesiği açın ve kalıbı mumdan sıyırın.</p></li>
   </ol>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Soru</th><th>Cevap</th></tr></thead>
     <tbody>
-      <tr><td>Kalıbım kesik geldi, normal mi?</td><td>Şamdan M1–M11 ve Hayalet Şamdan için evet: mumu rahat çıkarmanız için kesik gönderilir. Dökümden önce lastik ya da bantla sarın.</td></tr>
+      <tr><td>Kalıbım kesik geldi, normal mi?</td><td>Şamdan M1–⁠M11 ve Hayalet Şamdan için evet: mumu rahat çıkarmanız için kesik gönderilir. Dökümden önce lastik ya da bantla sarın.</td></tr>
       <tr><td>Kalıbı kesmem şart mı?</td><td>Hayır. Birçok model kesmeden çıkar. Kesmeye karar verirseniz kesimi dökümden önce, kalıp boşken yapın.</td></tr>
       <tr><td>Kesik kalıptan mum akar mı?</td><td>Çevresi lastik ya da bantla tamamen sarılırsa akmaz.</td></tr>
       <tr><td>Kesik mumda iz bırakır mı?</td><td>Kesik yerinde ince bir çizgi kalabilir. Bu yüzden ön yüzden değil, arkadan ya da yandan kesilir. Kenarları tam hizalamak çizgiyi en aza indirir.</td></tr>
@@ -1501,7 +1511,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s3-6">
   <h3 class="sec-h"><span class="num">3.6</span><span class="st">Döküm ve <em>ikinci</em> döküm</span></h3>
   <p>Silikon kalıpta döküm akışını Proje A'da (Bölüm 2.3) adım adım uyguladınız. Burada sıcaklıkları, kalın mumlarda yapılması gerekenleri ve ikinci dökümün mantığını toparlıyoruz.</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Aşama</th><th>Pillar Soy Wax</th><th>Parafin + %10 stearik</th></tr></thead>
     <tbody>
       <tr><td>Isıtma</td><td>80–⁠85 °C</td><td>85–⁠88 °C · 93 °C'yi asla aşmayın</td></tr>
@@ -1629,7 +1639,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     </tbody></table></div>
     <p class="swipe-hint">Tabloyu yana kaydırabilirsiniz →</p>
     <p class="cap"><b>Tablo 4.1</b> Wax ağırlığına göre esans (gram). %10'un üstüne çıkmayın: fazla esans terleme, is ve mantarlaşma yapar.</p></div>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Ürün türü</th><th>Esans oranı</th></tr></thead>
     <tbody>
       <tr><td>Kap içi soya mumu (Golden, Doğal, Amerikan)</td><td>%6–⁠10 · Golden'da ortalama %8</td></tr>
@@ -1858,7 +1868,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s5-4">
   <h3 class="sec-h"><span class="num">5.4</span><span class="st">Mumum neden <em>kokmuyor?</em></span></h3>
   <p>"Mumum kokmuyor" şikâyetinin çözümü, daha fazla esans eklemek değildir. Önce sebebi bulun:</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Belirti</th><th>Muhtemel sebep</th><th>Çözüm</th></tr></thead>
     <tbody>
       <tr><td>Hiç koku yok</td><td>Esans az ya da kaşıkla, mililitreyle ölçülmüş</td><td>Gramla tartın; testle %8'e çıkın.</td></tr>
@@ -1897,7 +1907,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   <h3 class="sec-h"><span class="num">5.6</span><span class="st">Renk karışım <em>tablosu</em></span></h3>
   <p>On bir renkten yüzlerce ton elde edebilirsiniz. Karışımlarda her zaman açık renkten başlayıp koyuyu azar azar ekleyin.</p>
   <figure class="diag"><svg viewBox="0 0 560 210" role="img" aria-label="Renk karışım şeması"><g font-family="Inter Tight, Arial, sans-serif" font-size="12" fill="#1F1A16"><circle cx="40" cy="30" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="35" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="30" r="15" fill="#F5C518" stroke="#0001"/><text x="120" y="35" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="30" r="17" fill="#EF7D22" stroke="#0001"/><text x="176" y="34" font-size="11.5">Turuncu, mercan</text><circle cx="40" cy="78" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="83" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="78" r="15" fill="#2E5EAA" stroke="#0001"/><text x="120" y="83" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="78" r="17" fill="#7A2E6E" stroke="#0001"/><text x="176" y="82" font-size="11.5">Mor · az mavi = bordo</text><circle cx="40" cy="126" r="15" fill="#F5C518" stroke="#0001"/><text x="66" y="131" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="126" r="15" fill="#2E5EAA" stroke="#0001"/><text x="120" y="131" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="126" r="17" fill="#3E8E41" stroke="#0001"/><text x="176" y="130" font-size="11.5">Yeşil</text><circle cx="40" cy="174" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="179" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="174" r="15" fill="#FFFFFF" stroke="#0001"/><text x="120" y="179" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="174" r="17" fill="#F4A9B8" stroke="#0001"/><text x="176" y="178" font-size="11.5">Pembe, pastel</text><g transform="translate(290,0)"><circle cx="40" cy="30" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="35" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="30" r="15" fill="#7B4A2D" stroke="#0001"/><text x="120" y="35" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="30" r="17" fill="#7A2430" stroke="#0001"/><text x="176" y="34" font-size="11.5">Bordo</text><circle cx="40" cy="78" r="15" fill="#3E8E41" stroke="#0001"/><text x="66" y="83" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="78" r="15" fill="#7B4A2D" stroke="#0001"/><text x="120" y="83" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="78" r="17" fill="#2F5D3A" stroke="#0001"/><text x="176" y="82" font-size="11.5">Koyu orman yeşili</text><circle cx="40" cy="126" r="15" fill="#F5C518" stroke="#0001"/><text x="66" y="131" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="126" r="15" fill="#7B4A2D" stroke="#0001"/><text x="120" y="131" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="126" r="17" fill="#C9A13B" stroke="#0001"/><text x="176" y="130" font-size="11.5">Hardal, altın tonu</text><circle cx="40" cy="174" r="15" fill="#7B4A2D" stroke="#0001"/><text x="66" y="179" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="174" r="15" fill="#EF7D22" stroke="#0001"/><text x="120" y="179" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="174" r="17" fill="#A8643A" stroke="#0001"/><text x="176" y="178" font-size="11.5">Toprak, karamel</text></g></g></svg><figcaption><b>Şekil 5.3</b> Granül boya karışımları. Açık renkten başlayın, koyuyu azar azar ekleyin; kararı beyaz tabak testine göre verin.</figcaption></figure>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Karışım</th><th>Sonuç</th><th>İpucu</th></tr></thead>
     <tbody>
       <tr><td>Kırmızı + Sarı</td><td>Turuncu, mercan</td><td>Sarı ağırlıklı başlayın.</td></tr>
@@ -2049,8 +2059,8 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 
 <section id="s6-6">
   <h3 class="sec-h"><span class="num">6.6</span><span class="st">Şamdan <em>mumları</em></span></h3>
-  <p>İnce, uzun şamdan mumları masaya zarif bir dikeylik katar. Şamdan Mum Silikon Kalıbı serisi (M1–M11) yaklaşık 21–⁠22 cm boyunda, 1,9–⁠2,6 cm çapında mumlar verir ve kalıp başına yaklaşık 41–⁠71 g mum alır. Hayalet Şamdan (22 × 3,8 cm, yaklaşık 95 g) daha belirgin, heykelsi bir form sunar.</p>
-  <div class="box brand"><p class="lbl">Cage Art Studio notu</p><p>Şamdan M1–M11 ve Hayalet Şamdan kalıplarımız, ince ve uzun mumu rahat çıkarmanız için <strong>kesik gönderilir</strong>. Bunları kesmeyin; her dökümden önce kalıbın çevresini kesik boyunca para lastiği ya da koli bandıyla sıkıca sarın. Sarmazsanız wax kesikten sızar.</p></div>
+  <p>İnce, uzun şamdan mumları masaya zarif bir dikeylik katar. Şamdan Mum Silikon Kalıbı serisi (M1–⁠M11) yaklaşık 21–⁠22 cm boyunda, 1,9–⁠2,6 cm çapında mumlar verir ve kalıp başına yaklaşık 41–⁠71 g mum alır. Hayalet Şamdan (22 × 3,8 cm, yaklaşık 95 g) daha belirgin, heykelsi bir form sunar.</p>
+  <div class="box brand"><p class="lbl">Cage Art Studio notu</p><p>Şamdan M1–⁠M11 ve Hayalet Şamdan kalıplarımız, ince ve uzun mumu rahat çıkarmanız için <strong>kesik gönderilir</strong>. Bunları kesmeyin; her dökümden önce kalıbın çevresini kesik boyunca para lastiği ya da koli bandıyla sıkıca sarın. Sarmazsanız wax kesikten sızar.</p></div>
   <ol class="steps">
     <li><b>Sarın ve dik tutun</b><p>Kalıbı lastik ya da bantla sarın; uzun kalıbı bir bardak ya da kutu içinde dik ve sabit tutun.</p></li>
     <li><b>Fitil</b><p>Mumlanmış ince fitili kalıp boyundan birkaç santim uzun kesip geçirin, tutucuyla ortalayın ve gerin. İnce mumda fitilin ortada olması daha da kritiktir.</p></li>
@@ -2249,7 +2259,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s7-6">
   <h3 class="sec-h"><span class="num">7.6</span><span class="st">Hızlı teşhis <em>tablosu</em></span></h3>
   <p>Aceleniz varsa belirtiden yola çıkın:</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Gördüğünüz</th><th>Muhtemel sebep</th><th>İlk deneme</th></tr></thead>
     <tbody>
       <tr><td>Ortada çukur (soğurken)</td><td>Büzülme, sıcak döküm</td><td>~3 °C sıcak ikinci döküm</td></tr>
@@ -2361,7 +2371,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s8-6">
   <h3 class="sec-h"><span class="num">8.6</span><span class="st">Mum lekesi nasıl <em>çıkar?</em></span></h3>
   <p>Her durumda ilk adım aynıdır: mumu söndürün, wax'ın tamamen soğuyup katılaşmasını bekleyin ve katı kısmı çizmeden kaldırın. Sıcak wax'ı silmeye çalışmak lekeyi yayar.</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Yüzey</th><th>Yöntem</th></tr></thead>
     <tbody>
       <tr><td>Kumaş</td><td>Yalnızca bakım etiketi izin veriyorsa: lekenin altına ve üstüne emici kâğıt koyup ılık ütüyle bastırın; ütü wax'a değmesin, kâğıdın temiz yerine geçin. İpek, yün, kadife ve baskılı kumaşlarda uzmana danışın.</td></tr>
@@ -2389,7 +2399,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     <li><b>Soğutun ve tekrarlayın</b><p>En az 5 saat soğutun, fitili kesin, yeniden yakın. Dipte yaklaşık 6 mm kalana kadar döngüyü sürdürün (yalnızca test numunesinde, gözetim altında ve ısıya dayanıklı altlıkta; kullanımda sınır 1,3 cm'dir). 4. döngüden önce karar vermeyin.</p></li>
     <li><b>Karar verin</b><p>Önce fitil boyunu belirleyin, sonra sıcak kokuyu değerlendirin. Wax, esans, oran, boya ya da kaptan biri değişirse testi tekrarlayın; düzenli üretimde yılda en az iki kez yeniden test edin.</p></li>
   </ol>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Kontrol</th><th>Geçer ✔</th><th>Kalır ✘</th></tr></thead>
     <tbody>
       <tr><td>Alev</td><td>Sakin, 1–⁠2,5 cm</td><td>2,5 cm'den uzun, titrek ya da boğuk</td></tr>
@@ -2549,7 +2559,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p>Uyarı etiketini bardağın altına sağlam şekilde yapıştırın; wax melt'te kutu kapağının içine koyun.</p>
   <h4>Alerjen etiketi: esansın sorumluluğu</h4>
   <p>Wax tehlikeli olarak sınıflandırılmaz. Etiket yükümlülüğünü doğuran, esansın içindeki cilt hassaslaştırıcı bileşenlerdir. Türkiye'de bu konu <strong>SEA Yönetmeliği</strong> ile düzenlenir (Resmî Gazete, 11.12.2013, sayı 28848 mükerrer; 10.12.2020 tarihli ve 31330 mükerrer sayılı değişiklikle) ve AB'nin CLP düzenlemesiyle uyumludur. Eşikler <strong>mumun tamamına</strong> göre hesaplanır:</p>
-  <div class="tbl"><div class="scroll"><table>
+  <div class="tbl"><div class="scroll"><table class="fit">
     <thead><tr><th>Durum (mumun tamamında)</th><th>Etikette ne olmalı?</th></tr></thead>
     <tbody>
       <tr><td>Tek bir hassaslaştırıcı bileşen %0,1 veya üzerinde (bazı güçlü bileşenlerde %0,01)</td><td>Bileşenin adı + alerji uyarısı (EUH208: "… içerir. Alerjik reaksiyona yol açabilir.")</td></tr>
@@ -2708,7 +2718,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
     <li>Kalıp mumlarında ikinci döküm için wax'ı <strong>%10 fazla</strong> eritin; esansı eritilen wax'ın tamamına aynı oranda ekleyin.</li>
     <li>Koku formüllerindeki yüzdeler toplam esansın içindeki paylardır.</li>
     <li>Boya için "birkaç tane", yaklaşık 0,05–⁠0,1 g demektir. Her zaman beyaz tabak testi yapın.</li>
-    <li>Silikon kalıplarda mumlanmış ince fitil, kavanozlarda çıtçıtlı pamuk ya da ahşap fitil kullanılır. Kesik gelen kalıpları (Şamdan M1–M11, Hayalet Şamdan) her dökümden önce lastik ya da bantla sarın.</li>
+    <li>Silikon kalıplarda mumlanmış ince fitil, kavanozlarda çıtçıtlı pamuk ya da ahşap fitil kullanılır. Kesik gelen kalıpları (Şamdan M1–⁠M11, Hayalet Şamdan) her dökümden önce lastik ya da bantla sarın.</li>
   </ul>
 </section>
 
@@ -3377,7 +3387,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <div class="card"><div class="ic"><svg><use href="#i-box"/></svg></div><h5>Ready-Made White Candle Wick 4 cm</h5><p>Short, ready-made wicks for small containers and regular production. They save time when you’re pouring lots of small candles.</p></div>
 </div>
 <h4>Helpers that hold the wick in place</h4>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Product</th><th>What does it do?</th><th>Tip</th></tr></thead>
 <tbody>
 <tr><td>Wick Stickers Roll</td><td>Sticks the wick tab to the bottom of the container.</td><td>Works best on clean, dry glass, and there’s nothing to heat up. Ideal for your first tries.</td></tr>
@@ -3393,7 +3403,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s1-5">
 <h3 class="sec-h"><span class="num">1.5</span><span class="st">Choosing the <em>right</em> wick</span></h3>
 <p>The golden rule of wicks: <strong>the candle’s diameter determines the wick’s strength.</strong> For molded candles, that means the widest point of the candle. If the wick is too thin, the flame can’t melt all the wax and a tunnel opens down the middle. If it’s too thick, the flame grows, soots, and burns the candle away fast.</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Candle diameter / container inner diameter</th><th>Start with</th><th>After testing</th></tr></thead>
 <tbody>
 <tr><td>Up to 5.5 cm</td><td>One pre-tabbed cotton wick · in a mold, one thin wick</td><td>It’s right if the pool reaches the edge in 2 hours.</td></tr>
@@ -3417,7 +3427,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <h3 class="sec-h"><span class="num">1.6</span><span class="st">Fragrance oil: where the <em>scent</em> comes from</span></h3>
 <p>Candle fragrance oil is scented oil made to withstand heat and burning. The amount is always calculated as a <strong>percentage of the wax weight</strong>. The usual range is <strong>6–⁠10%</strong>: 60–⁠100 g of fragrance oil for 1 kg of wax.</p>
 <figure><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1000' height='746'/%3E" data-i="5" alt="Candle fragrance oils in amber bottles, candle dye granules, and a jar of gold mica" width="1000" height="746"><figcaption><b>Figure 1.6</b> Fragrance oils are weighed in grams; dye granules are used in tiny amounts.</figcaption></figure>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Scent source</th><th>Can you use it in candles?</th><th>Notes</th></tr></thead>
 <tbody>
 <tr><td>Candle fragrance oil</td><td>✔ Yes</td><td>6–⁠10% · comes with an IFRA certificate · the right choice for candles</td></tr>
@@ -3434,7 +3444,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <h3 class="sec-h"><span class="num">1.7</span><span class="st">Dye: adding <em>color</em></span></h3>
 <p>Candle dye is an oil-based colorant that dissolves completely in wax. The most practical form is <strong>dye granules</strong>: they work better than powder and melt quickly in hot wax. <strong>10 g of granules will color about 10–⁠15 kg of wax</strong>, so 0.7–⁠1 g is enough for 1 kg. For light shades, start with just a few granules.</p>
 <p><strong>Colors:</strong> White, Yellow, Orange, Red, Pink, Purple, Blue, Turquoise, Green, Brown, Black. By mixing these 11 colors you can create hundreds of shades (Section 5.6).</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Colorant</th><th>Verdict</th><th>Why?</th></tr></thead>
 <tbody>
 <tr><td>Candle dye granules</td><td>✔ Use it</td><td>Dissolves in wax; works in soy and paraffin.</td></tr>
@@ -3485,7 +3495,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <div class="card"><div class="ic"><svg><use href="#i-pot"/></svg></div><span class="tag">Essential</span><h5>Pouring pot or Wax Melting Pot</h5><p>To start with, a steel pouring pot with a spout and a double boiler are all you need. Once you’re making candles regularly, a <strong>Wax Melting Pot</strong> with a thermostat (1.2 L with stirrer, 4 L, 8 L; 60–⁠100 °C) speeds things up. The 1.2 L pot holds about 1–⁠1.1 kg of melted soy wax.</p></div>
 <div class="card"><div class="ic"><svg><use href="#i-brush"/></svg></div><span class="tag">Nice to have</span><h5>Metal candle stirring rod</h5><p>Doesn’t absorb scent or color, and cleans easily. A wooden stick holds on to scent and makes gel foam up.</p></div>
 </div>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Shortlist</th><th>When?</th></tr></thead>
 <tbody>
 <tr><td><strong>Essential:</strong> wax, wicks, containers or molds, fragrance oil, digital thermometer, scale, pouring pot</td><td>From day one</td></tr>
@@ -3494,7 +3504,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </tbody></table></div>
 <p class="swipe-hint">Scroll the table sideways →</p>
 <p class="cap"><b>Table 1.9</b> Workshop equipment. You’ll find most of the items on this list at cagearts.com.</p></div>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Melting method</th><th>Verdict</th><th>Why?</th></tr></thead>
 <tbody>
 <tr><td>Double boiler (pot over hot water)</td><td>✔ Recommended</td><td>Water never goes above 100 °C; the wax heats safely and under control.</td></tr>
@@ -3656,7 +3666,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <div class="box rule-box"><p class="lbl">The first burn rule</p><p>Keep the candle burning until the melt pool reaches the edge. A handy measure: <strong>about 1 hour for every 2.5 cm of the candle’s diameter.</strong> For a 150 g glass (6.4 cm), that’s about 2.5 hours. Even so, don’t go over 4 hours at a time. If you don’t have 2–⁠4 hours to spare, save the first burn for another day.</p></div>
 <h4>Is your first candle flawed? That’s normal</h4>
 <p>With a first candle, the surface may be rough, the middle may have sunk a little, or there may be white patches at the edges. Each has a cause and a fix:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>What you see</th><th>Most likely</th><th>Details</th></tr></thead>
 <tbody>
 <tr><td>White, crystal-like look on the surface</td><td>Frosting: natural in soy wax; doesn’t affect the burn</td><td>7.2</td></tr>
@@ -3677,7 +3687,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p class="eyebrow"><span class="chn">03</span>Silicone Mold Mastery</p>
 <h2 class="ch-title">Learn the <em>language</em> of the mold</h2>
 <p class="ch-lead">A jar candle is practical; a molded candle is a small sculpture. This chapter shows you how to get a smooth, detailed candle out of your silicone mold every time: the right preparation, the right temperature, the right way to demold, and the right care.</p>
-<div class="ch-boxes"><div class="ks"><p class="lbl">In short</p><ul><li>Candles are poured upside down in a mold: the wick hole at the bottom becomes the top of the candle.</li><li>Only <strong>Taper Candle Molds M1–M11 and the Ghost Taper Candle Mold</strong> come slit; all other molds are uncut.</li><li>If you slit a mold, do it before pouring, from the back or side, with a craft knife. Then wrap the mold with rubber bands or packing tape.</li><li>Mold capacity: water (g) × 0.82. Set aside 10% extra wax for the second pour.</li><li>Candles are usually ready to demold in <strong>3–⁠5 hours</strong> (depending on the mold’s size); never use the freezer.</li></ul></div><nav class="nv" aria-label="In this chapter"><p class="lbl">In this chapter</p><ol><li><a href="#s3-1"><span class="n">3.1</span><span>Get to know your silicone mold</span></a></li><li><a href="#s3-2"><span class="n">3.2</span><span>Before the first use</span></a></li><li><a href="#s3-3"><span class="n">3.3</span><span>Slit and uncut molds: when and how to cut</span></a></li><li><a href="#s3-4"><span class="n">3.4</span><span>Wicking a mold</span></a></li><li><a href="#s3-5"><span class="n">3.5</span><span>How much wax does a mold hold?</span></a></li><li><a href="#s3-6"><span class="n">3.6</span><span>The pour and the second pour</span></a></li><li><a href="#s3-7"><span class="n">3.7</span><span>Demolding</span></a></li><li><a href="#s3-8"><span class="n">3.8</span><span>How to clean a mold</span></a></li><li><a href="#s3-9"><span class="n">3.9</span><span>Storage and mold lifespan</span></a></li></ol></nav></div>
+<div class="ch-boxes"><div class="ks"><p class="lbl">In short</p><ul><li>Candles are poured upside down in a mold: the wick hole at the bottom becomes the top of the candle.</li><li>Only <strong>Taper Candle Molds M1–⁠M11 and the Ghost Taper Candle Mold</strong> come slit; all other molds are uncut.</li><li>If you slit a mold, do it before pouring, from the back or side, with a craft knife. Then wrap the mold with rubber bands or packing tape.</li><li>Mold capacity: water (g) × 0.82. Set aside 10% extra wax for the second pour.</li><li>Candles are usually ready to demold in <strong>3–⁠5 hours</strong> (depending on the mold’s size); never use the freezer.</li></ul></div><nav class="nv" aria-label="In this chapter"><p class="lbl">In this chapter</p><ol><li><a href="#s3-1"><span class="n">3.1</span><span>Get to know your silicone mold</span></a></li><li><a href="#s3-2"><span class="n">3.2</span><span>Before the first use</span></a></li><li><a href="#s3-3"><span class="n">3.3</span><span>Slit and uncut molds: when and how to cut</span></a></li><li><a href="#s3-4"><span class="n">3.4</span><span>Wicking a mold</span></a></li><li><a href="#s3-5"><span class="n">3.5</span><span>How much wax does a mold hold?</span></a></li><li><a href="#s3-6"><span class="n">3.6</span><span>The pour and the second pour</span></a></li><li><a href="#s3-7"><span class="n">3.7</span><span>Demolding</span></a></li><li><a href="#s3-8"><span class="n">3.8</span><span>How to clean a mold</span></a></li><li><a href="#s3-9"><span class="n">3.9</span><span>Storage and mold lifespan</span></a></li></ol></nav></div>
 </div>
 </header>
 <div class="wrap">
@@ -3715,7 +3725,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p>The few minutes you spend preparing a new mold decide both how good your first pour is and how long the mold lasts.</p>
 <ol class="steps">
 <li><b>Wash and dry</b><p>Wash the mold in warm, soapy water and dry it completely, every recess included. A single drop of water leaves a spot or a hole in the candle.</p></li>
-<li><b>Secure slit molds</b><p>Our Taper Candle Molds M1–M11 and Ghost Taper Candle Mold are shipped slit; our other molds are uncut. Before pouring, wrap a slit mold tightly with rubber bands or packing tape (Section 3.3).</p></li>
+<li><b>Secure slit molds</b><p>Our Taper Candle Molds M1–⁠M11 and Ghost Taper Candle Mold are shipped slit; our other molds are uncut. Before pouring, wrap a slit mold tightly with rubber bands or packing tape (Section 3.3).</p></li>
 <li><b>Set it on a level surface</b><p>Place the mold level and steady on your workbench. If needed, keep it upright with a box or a support. Don’t move a full mold.</p></li>
 <li><b>Be careful with plastic parts</b><p>Some molds come with plastic support parts (cores) that can’t take high heat. Don’t wash them in hot water or leave them in the sun.</p></li>
 </ol>
@@ -3723,7 +3733,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s3-3">
 <h3 class="sec-h"><span class="num">3.3</span><span class="st">Slit and uncut molds: <em>when and how to cut</em></span></h3>
 <p>Some shapes come out of the mold without any cutting. For others, a slit makes the candle much easier to remove. Not every mold needs one; it depends on the shape and on how you work.</p>
-<div class="box brand"><p class="lbl">Cage Art Studio note · Which molds come slit?</p><p><strong>Only our Taper Candle Molds M1–M11 and Ghost Taper Candle Mold are shipped slit.</strong> Don’t cut these yourself; just wrap them with rubber bands or packing tape before pouring. All our other molds arrive uncut.</p></div>
+<div class="box brand"><p class="lbl">Cage Art Studio note · Which molds come slit?</p><p><strong>Only our Taper Candle Molds M1–⁠M11 and Ghost Taper Candle Mold are shipped slit.</strong> Don’t cut these yourself; just wrap them with rubber bands or packing tape before pouring. All our other molds arrive uncut.</p></div>
 <figure class="diag">
 <svg viewBox="0 0 560 215" role="img" aria-label="Cutting: a straight slit from the back or side, starting at the pouring mouth; then the mold is wrapped with rubber bands or tape">
 <g font-family="Inter Tight, Arial, sans-serif" font-size="12">
@@ -3743,17 +3753,17 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </figure>
 <h4>Cutting, step by step</h4>
 <ol class="steps o">
-<li><b>Know your mold</b><p>If it’s a Taper Candle Mold M1–M11 or the Ghost Taper Candle Mold, don’t cut it; go to step 5. For any other mold, if you’ve decided to cut, read on.</p></li>
+<li><b>Know your mold</b><p>If it’s a Taper Candle Mold M1–⁠M11 or the Ghost Taper Candle Mold, don’t cut it; go to step 5. For any other mold, if you’ve decided to cut, read on.</p></li>
 <li><b>Choose the spot</b><p>Cut from the <strong>back or side</strong> of the shape, through a thick area. That way the front of the candle stays clean.</p></li>
 <li><b>Cut before you pour</b><p>With a <strong>craft knife</strong>, start at the pouring mouth and follow the line of the shape. A straight cut is usually best. Rest the mold on a flat surface and always cut away from yourself.</p></li>
 <li><b>Open it and check</b><p>Ease the slit apart and check that it goes all the way through to the inside of the mold. Then line the edges up exactly.</p></li>
 <li><b>Wrap it all the way around</b><p>Before pouring, wrap <strong>rubber bands or packing tape</strong> around the mold along the full length of the slit. If the slit isn’t closed tightly, wax will leak out. Don’t overtighten, or you’ll distort the mold.</p></li>
 <li><b>Pour, cool, open at the slit</b><p>Once the candle has cooled completely, take off the bands or tape, open the slit, and peel the mold away from the candle.</p></li>
 </ol>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Question</th><th>Answer</th></tr></thead>
 <tbody>
-<tr><td>My mold arrived already slit. Is that normal?</td><td>Yes, for Taper Candle Molds M1–M11 and the Ghost Taper Candle Mold: they’re shipped slit so the candle comes out easily. Wrap them with bands or tape before pouring.</td></tr>
+<tr><td>My mold arrived already slit. Is that normal?</td><td>Yes, for Taper Candle Molds M1–⁠M11 and the Ghost Taper Candle Mold: they’re shipped slit so the candle comes out easily. Wrap them with bands or tape before pouring.</td></tr>
 <tr><td>Do I have to cut my mold?</td><td>No. Many shapes come out without a slit. If you do decide to cut, do it before you pour, while the mold is empty.</td></tr>
 <tr><td>Will a slit mold leak?</td><td>Not if it’s wrapped all the way around with bands or tape.</td></tr>
 <tr><td>Does the slit leave a mark on the candle?</td><td>It may leave a fine line. That’s why you cut from the back or side, never the front. Lining the edges up exactly keeps the line to a minimum.</td></tr>
@@ -3829,7 +3839,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s3-6">
 <h3 class="sec-h"><span class="num">3.6</span><span class="st">The pour and <em>the second pour</em></span></h3>
 <p>You’ve already worked through a silicone mold pour step by step in Project A (Section 2.3). Here we bring together the temperatures, what thick candles need, and the thinking behind the second pour.</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Stage</th><th>Pillar Soy Wax</th><th>Paraffin + 10% stearic acid</th></tr></thead>
 <tbody>
 <tr><td>Heating</td><td>80–⁠85 °C</td><td>85–⁠88 °C · never above 93 °C</td></tr>
@@ -3949,7 +3959,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </tbody></table></div>
 <p class="swipe-hint">Scroll the table sideways →</p>
 <p class="cap"><b>Table 4.1</b> Fragrance oil by wax weight (grams). Don’t go over 10%: too much fragrance oil causes sweating, soot, and mushrooming.</p></div>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Type of product</th><th>Fragrance load</th></tr></thead>
 <tbody>
 <tr><td>Soy container candle (Golden, Natural, American)</td><td>6–⁠10% · about 8% for Golden</td></tr>
@@ -4164,7 +4174,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s5-4">
 <h3 class="sec-h"><span class="num">5.4</span><span class="st">Why doesn’t my candle <em>smell?</em></span></h3>
 <p>When a candle has no scent, adding more fragrance oil isn’t the answer. Find the cause first:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
 <tbody>
 <tr><td>No scent at all</td><td>Too little fragrance oil, or measured by the spoonful or in milliliters</td><td>Weigh in grams; test your way up to 8%.</td></tr>
@@ -4201,7 +4211,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <h3 class="sec-h"><span class="num">5.6</span><span class="st"><em>Color mixing</em> chart</span></h3>
 <p>Eleven colors can give you hundreds of shades. When you mix, always start with the lighter color and add the darker one little by little.</p>
 <figure class="diag"><svg viewBox="0 0 560 210" role="img" aria-label="Color mixing diagram"><g font-family="Inter Tight, Arial, sans-serif" font-size="12" fill="#1F1A16"><circle cx="40" cy="30" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="35" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="30" r="15" fill="#F5C518" stroke="#0001"/><text x="120" y="35" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="30" r="17" fill="#EF7D22" stroke="#0001"/><text x="176" y="34" font-size="11.5">Orange, coral</text><circle cx="40" cy="78" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="83" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="78" r="15" fill="#2E5EAA" stroke="#0001"/><text x="120" y="83" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="78" r="17" fill="#7A2E6E" stroke="#0001"/><text x="176" y="82" font-size="11.5">Purple to burgundy</text><circle cx="40" cy="126" r="15" fill="#F5C518" stroke="#0001"/><text x="66" y="131" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="126" r="15" fill="#2E5EAA" stroke="#0001"/><text x="120" y="131" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="126" r="17" fill="#3E8E41" stroke="#0001"/><text x="176" y="130" font-size="11.5">Green</text><circle cx="40" cy="174" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="179" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="174" r="15" fill="#FFFFFF" stroke="#0001"/><text x="120" y="179" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="174" r="17" fill="#F4A9B8" stroke="#0001"/><text x="176" y="178" font-size="11.5">Pink, pastel</text><g transform="translate(290,0)"><circle cx="40" cy="30" r="15" fill="#D7263D" stroke="#0001"/><text x="66" y="35" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="30" r="15" fill="#7B4A2D" stroke="#0001"/><text x="120" y="35" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="30" r="17" fill="#7A2430" stroke="#0001"/><text x="176" y="34" font-size="11.5">Burgundy</text><circle cx="40" cy="78" r="15" fill="#3E8E41" stroke="#0001"/><text x="66" y="83" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="78" r="15" fill="#7B4A2D" stroke="#0001"/><text x="120" y="83" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="78" r="17" fill="#2F5D3A" stroke="#0001"/><text x="176" y="82" font-size="11.5">Dark forest green</text><circle cx="40" cy="126" r="15" fill="#F5C518" stroke="#0001"/><text x="66" y="131" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="126" r="15" fill="#7B4A2D" stroke="#0001"/><text x="120" y="131" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="126" r="17" fill="#C9A13B" stroke="#0001"/><text x="176" y="130" font-size="11.5">Mustard, golden</text><circle cx="40" cy="174" r="15" fill="#7B4A2D" stroke="#0001"/><text x="66" y="179" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="174" r="15" fill="#EF7D22" stroke="#0001"/><text x="120" y="179" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="174" r="17" fill="#A8643A" stroke="#0001"/><text x="176" y="178" font-size="11.5">Earth, caramel</text></g></g></svg><figcaption><b>Figure 5.3</b> Mixing dye granules. Start with the lighter color, add the darker one little by little, and let the white plate test decide.</figcaption></figure>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Mix</th><th>Result</th><th>Tip</th></tr></thead>
 <tbody>
 <tr><td>Red + Yellow</td><td>Orange, coral</td><td>Start with mostly yellow.</td></tr>
@@ -4340,8 +4350,8 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </section>
 <section id="s6-6">
 <h3 class="sec-h"><span class="num">6.6</span><span class="st"><em>Taper</em> candles</span></h3>
-<p>Tall, slim taper candles bring an elegant vertical line to the table. The Taper Candle Mold series (M1–M11) makes candles about 21–⁠22 cm tall and 1.9–⁠2.6 cm in diameter, weighing about 41–⁠71 g each. The Ghost Taper Candle Mold (22 × 3.8 cm, about 95 g) gives a bolder, more sculptural shape.</p>
-<div class="box brand"><p class="lbl">Cage Art Studio note</p><p>Our Taper Candle Molds M1–M11 and Ghost Taper Candle Mold are <strong>shipped slit</strong> so that a thin, tall candle comes out easily. Don’t cut them. Before every pour, wrap rubber bands or packing tape tightly around the mold along the full length of the slit. If you don’t, wax leaks out of the slit.</p></div>
+<p>Tall, slim taper candles bring an elegant vertical line to the table. The Taper Candle Mold series (M1–⁠M11) makes candles about 21–⁠22 cm tall and 1.9–⁠2.6 cm in diameter, weighing about 41–⁠71 g each. The Ghost Taper Candle Mold (22 × 3.8 cm, about 95 g) gives a bolder, more sculptural shape.</p>
+<div class="box brand"><p class="lbl">Cage Art Studio note</p><p>Our Taper Candle Molds M1–⁠M11 and Ghost Taper Candle Mold are <strong>shipped slit</strong> so that a thin, tall candle comes out easily. Don’t cut them. Before every pour, wrap rubber bands or packing tape tightly around the mold along the full length of the slit. If you don’t, wax leaks out of the slit.</p></div>
 <ol class="steps">
 <li><b>Wrap it and stand it up</b><p>Wrap the mold with bands or tape, then stand the tall mold upright and steady inside a glass or a box.</p></li>
 <li><b>Center the wick</b><p>Cut the pre-waxed thin wick a few centimeters longer than the mold is tall, thread it, center it with the holder, and pull it taut. In a thin candle, a centered wick matters even more.</p></li>
@@ -4505,7 +4515,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s7-6">
 <h3 class="sec-h"><span class="num">7.6</span><span class="st"><em>Quick</em> diagnosis table</span></h3>
 <p>In a hurry? Start from the symptom:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>What you see</th><th>Likely cause</th><th>Try first</th></tr></thead>
 <tbody>
 <tr><td>Sinkhole in the middle (cooling)</td><td>Shrinkage, hot pour</td><td>Do a second pour, ~3 °C hotter</td></tr>
@@ -4607,7 +4617,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s8-6">
 <h3 class="sec-h"><span class="num">8.6</span><span class="st">How do you get candle wax <em>out?</em></span></h3>
 <p>The first step is always the same: put the candle out, wait for the wax to cool and harden completely, and lift off the solid part without scratching the surface. Trying to wipe up hot wax spreads the stain.</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Surface</th><th>Method</th></tr></thead>
 <tbody>
 <tr><td>Fabric</td><td>Only if the care label allows it: put absorbent paper under and over the stain and press with a warm iron. Don’t let the iron touch the wax, and keep moving to a clean part of the paper. For silk, wool, velvet, and printed fabrics, ask a professional.</td></tr>
@@ -4633,7 +4643,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <li><b>Cool and repeat</b><p>Cool for at least 5 hours, trim the wick, and burn again. Keep up the cycle until about 6 mm is left at the bottom (only for a test sample, under supervision and on a heat-resistant plate; in normal use the limit is 1.3 cm). Don’t decide before the 4th cycle.</p></li>
 <li><b>Decide</b><p>Settle on the wick size first, then judge the hot throw. If the wax, fragrance oil, load, dye, or container changes, test again. If you make candles regularly, retest at least twice a year.</p></li>
 </ol>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Check</th><th>Pass ✔</th><th>Fail ✘</th></tr></thead>
 <tbody>
 <tr><td>Flame</td><td>Calm, 1–⁠2.5 cm</td><td>Over 2.5 cm, flickering, or drowning</td></tr>
@@ -4783,7 +4793,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p>Stick the warning label firmly to the base of the glass; for wax melts, put it inside the box lid.</p>
 <h4>Allergen labels: it’s the fragrance oil that counts</h4>
 <p>Wax isn’t classified as hazardous. What triggers the labeling rules is any skin sensitizer in the fragrance oil. This is governed by <strong>Türkiye’s SEA Regulation</strong> (Official Gazette, December 11, 2013, No. 28848, as amended December 10, 2020, No. 31330), which is aligned with the EU’s CLP. The thresholds are calculated on <strong>the whole candle</strong>:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>Situation (in the whole candle)</th><th>What goes on the label?</th></tr></thead>
 <tbody>
 <tr><td>A single sensitizing ingredient at 0.1% or more (0.01% for some strong ones)</td><td>Name of the ingredient + allergen warning (EUH208, in English: “Contains … May produce an allergic reaction.”)</td></tr>
@@ -4928,7 +4938,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <li>For molded candles, melt <strong>10% extra</strong> wax for the second pour, and add fragrance oil to all of the melted wax at the same load.</li>
 <li>Percentages in the scent blends are shares of the total fragrance oil.</li>
 <li>For dye, “a few granules” means about 0.05–⁠0.1 g. Always do the white plate test.</li>
-<li>Silicone molds take pre-waxed thin wick; jars take pre-tabbed cotton or wooden wicks. Before every pour, wrap the molds that come slit (Taper Candle Molds M1–M11, Ghost Taper Candle Mold) with bands or tape.</li>
+<li>Silicone molds take pre-waxed thin wick; jars take pre-tabbed cotton or wooden wicks. Before every pour, wrap the molds that come slit (Taper Candle Molds M1–⁠M11, Ghost Taper Candle Mold) with bands or tape.</li>
 </ul>
 </section>
 <section id="s10-1">
@@ -5132,7 +5142,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <a class="next" href="#ekler"><div><span>Next chapter</span><b>APPENDIX · Workshop <em>notebook</em></b></div><i><svg class="ok" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
 </div>
 </article>
-<article class="chapter tighter" id="ekler" data-num="EK" data-short="Appendices">
+<article class="chapter tighter" id="ekler" data-num="A" data-short="Appendices">
 <header class="ch-open">
 <div class="wrap">
 <p class="eyebrow"><span class="chn">A</span>Appendices</p>
@@ -5563,7 +5573,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <div class="card"><div class="ic"><svg><use href="#i-box"/></svg></div><h5>فتيل شموع جاهز أبيض 4 سم</h5><p>فتائل قصيرة جاهزة للأوعية الصغيرة والإنتاج المنتظم. توفر عليك الوقت عندما تصبّ عددًا كبيرًا من الشموع الصغيرة.</p></div>
 </div>
 <h4>ما يساعدك على تثبيت الفتيل</h4>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>المنتج</th><th>ما فائدته؟</th><th>نصيحة</th></tr></thead>
 <tbody>
 <tr><td>شريط لاصق لتثبيت الفتيل (رول)</td><td>يلصق قاعدة الفتيل المعدنية بقاع الوعاء.</td><td>يعطي أفضل نتيجة على زجاج نظيف جاف؛ ولا يحتاج إلى تسخين. مثالي للتجارب الأولى.</td></tr>
@@ -5579,7 +5589,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s1-5">
 <h3 class="sec-h"><span class="num">1.5</span><span class="st">كيف <em>تختار</em> الفتيل المناسب؟</span></h3>
 <p>القاعدة الذهبية في اختيار الفتيل: <strong>قطر الشمعة هو الذي يحدد قوة الفتيل.</strong> وفي شموع القوالب نقصد أعرض موضع في الشمعة. فإذا كان الفتيل أرفع من اللازم لم يستطع اللهب إذابة الشمع كله، فحفر نفقًا في الوسط. وإذا كان أسمك من اللازم كبر اللهب، وأخرج سخامًا، ونفدت الشمعة بسرعة.</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>قطر الشمعة / القطر الداخلي للوعاء</th><th>نقطة البداية</th><th>بعد الاختبار</th></tr></thead>
 <tbody>
 <tr><td>حتى 5.5 سم</td><td>فتيل قطني واحد بقاعدة معدنية · وفي القالب فتيل رفيع واحد</td><td>إذا وصلت البركة إلى الحافة خلال ساعتين فالفتيل مناسب.</td></tr>
@@ -5603,7 +5613,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <h3 class="sec-h"><span class="num">1.6</span><span class="st">الزيت العطري: <em>منبع</em> الرائحة</span></h3>
 <p>الزيت العطري للشموع زيت معطّر صُنع ليتحمل الحرارة والاحتراق. وتُحسب كميته دائمًا <strong>نسبةً مئوية من وزن الشمع</strong>. والمدى العام <strong>6–⁠10%</strong>: أي 60–⁠100 غ من الزيت العطري لكل 1 كغ من الشمع.</p>
 <figure><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1000' height='746'/%3E" data-i="5" alt="زيوت عطرية للشموع في زجاجات كهرمانية، وصبغات شموع حبيبية، ومسحوق صدفي ذهبي" width="1000" height="746"><figcaption><b>الشكل 1.6</b> الزيوت العطرية توزن بالغرام؛ أما الصبغة الحبيبية فيكفي منها القليل جدًا.</figcaption></figure>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>مصدر الرائحة</th><th>هل يصلح للشموع؟</th><th>ملاحظة</th></tr></thead>
 <tbody>
 <tr><td>زيت عطري للشموع</td><td>✔ نعم</td><td>؜6–⁠10% · بشهادة IFRA؜ · الخيار الصحيح للشموع</td></tr>
@@ -5620,7 +5630,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <h3 class="sec-h"><span class="num">1.7</span><span class="st">الصبغة: <em>لون</em> الشمعة</span></h3>
 <p>صبغة الشموع ملوّن زيتي الأساس يذوب في الشمع ذوبانًا تامًا. وأسهل أشكالها <strong>الصبغة الحبيبية</strong>: أقوى من المسحوق، وتذوب بسرعة في الشمع الساخن. <strong>10 غ من الصبغة الحبيبية تلوّن نحو 10–⁠15 كغ من الشمع</strong>؛ أي يكفي 0.7–⁠1 غ لكل 1 كغ. وللدرجات الفاتحة ابدأ ببضع حبيبات.</p>
 <p><strong>الألوان:</strong> أبيض، أصفر، برتقالي، أحمر، وردي، بنفسجي، أزرق، فيروزي، أخضر، بني، أسود. امزج هذه الألوان، وعددها 11، لتحصل على مئات الدرجات (القسم 5.6).</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>الملوّن</th><th>الحكم</th><th>لماذا؟</th></tr></thead>
 <tbody>
 <tr><td>صبغة شموع حبيبية</td><td>✔ استخدمها</td><td>تذوب في الشمع؛ وتصلح للصويا والبارافين.</td></tr>
@@ -5671,7 +5681,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <div class="card"><div class="ic"><svg><use href="#i-pot"/></svg></div><span class="tag">ضروري</span><h5>إبريق أو قدر لإذابة الشمع</h5><p>يكفيك في البداية إبريق من الفولاذ له فوهة صب، مع حمّام مائي. وفي الإنتاج المنتظم يسرّع العمل <strong>قدر إذابة الشمع</strong> المزود بمنظّم حرارة (1.2 لتر مع خلّاط، و4 لترات، و8 لترات؛ 60–⁠100 °م). ويتسع قدر 1.2 لتر لنحو 1–⁠1.1 كغ من شمع الصويا المذاب.</p></div>
 <div class="card"><div class="ic"><svg><use href="#i-brush"/></svg></div><span class="tag">يُستحسن</span><h5>عصا تحريك معدنية</h5><p>لا تمتص رائحة ولا لونًا، وسهلة التنظيف. أما العود الخشبي فيحتفظ بالرائحة ويكوّن رغوة في شمع الجل.</p></div>
 </div>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>القائمة المختصرة</th><th>متى؟</th></tr></thead>
 <tbody>
 <tr><td><strong>ضروري:</strong> شمع، وفتيل، ووعاء أو قالب، وزيت عطري، وميزان حرارة رقمي، وميزان للوزن، وإبريق إذابة</td><td>منذ اليوم الأول</td></tr>
@@ -5680,7 +5690,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </tbody></table></div>
 <p class="swipe-hint">مرّر الجدول جانبًا ←</p>
 <p class="cap"><b>الجدول 1.9</b> أدوات الورشة. تجد معظم ما في القائمة على cagearts.com؜.</p></div>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>طريقة الإذابة</th><th>الحكم</th><th>لماذا؟</th></tr></thead>
 <tbody>
 <tr><td>حمّام مائي (إبريق فوق ماء ساخن)</td><td>✔ ننصح به</td><td>الماء لا يتجاوز 100 °م؛ فالتسخين آمن وتحت السيطرة.</td></tr>
@@ -5842,7 +5852,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <div class="box rule-box"><p class="lbl">قاعدة الإشعال الأول</p><p>أبقِ الشمعة مشتعلة حتى تصل بركة الذوبان إلى الحافة. والمقياس العملي: <strong>نحو ساعة واحدة لكل 2.5 سم من قطر الشمعة.</strong> أي نحو 2.5 ساعة لكأس 150 غ (6.4 سم). ومع ذلك لا تتجاوز 4 ساعات في المرة الواحدة. وإذا لم يكن لديك 2–⁠4 ساعات في ذلك اليوم فلا تشعلها فيه.</p></div>
 <h4>في شمعتك الأولى عيوب؟ هذا طبيعي</h4>
 <p>قد يخرج سطح صبتك الأولى خشنًا، أو يهبط وسطها قليلًا، أو يظهر بياض عند الحافة. ولكل ذلك سبب وحل:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>ما تراه</th><th>السبب الأرجح</th><th>التفاصيل</th></tr></thead>
 <tbody>
 <tr><td>مظهر بلوري أبيض على السطح</td><td>البياض (Frosting؜): من طبيعة شمع الصويا، ولا يؤثر في الاحتراق</td><td>7.2</td></tr>
@@ -5863,7 +5873,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p class="eyebrow"><span class="chn">03</span>إتقان قوالب السيليكون</p>
 <h2 class="ch-title">تعلّم <em>لغة</em> القالب</h2>
 <p class="ch-lead">شمعة البرطمان شيء نافع، أما شمعة القالب فمنحوتة صغيرة. في هذا الفصل نشرح لك كيف تُخرج من قالبك السيليكوني، في كل مرة، شمعة ملساء واضحة التفاصيل: تحضير صحيح، وحرارة صحيحة، وإخراج صحيح، وعناية صحيحة.</p>
-<div class="ch-boxes"><div class="ks"><p class="lbl">باختصار</p><ul><li>تُصب الشمعة في القالب مقلوبة: ثقب الفتيل في القاع يصير قمتها.</li><li><strong>قوالب الشموع الرفيعة M1–M11 وقالب الشمعة الرفيعة على شكل شبح</strong> هي وحدها التي تصل مشقوقة؛ وبقية القوالب غير مشقوقة.</li><li>يكون الشقّ قبل الصب، من الخلف أو من الجانب، بقاطع ورق (كتر)؛ ثم يُلف القالب بأربطة مطاطية أو بشريط تغليف لاصق.</li><li>سعة القالب: الماء (غ) × 0.82. وخصّص للصبة الثانية شمعًا أكثر بنسبة 10%.</li><li>يستغرق الإخراج من القالب عادةً <strong>3–⁠5 ساعات</strong> (بحسب حجم القالب)؛ ولا تستخدم المجمّد.</li></ul></div><nav class="nv" aria-label="في هذا الفصل"><p class="lbl">في هذا الفصل</p><ol><li><a href="#s3-1"><span class="n">3.1</span><span>تعرّف على قالب السيليكون</span></a></li><li><a href="#s3-2"><span class="n">3.2</span><span>قبل الاستخدام الأول</span></a></li><li><a href="#s3-3"><span class="n">3.3</span><span>القوالب المشقوقة وغير المشقوقة: كيف تشقّ القالب؟</span></a></li><li><a href="#s3-4"><span class="n">3.4</span><span>كيف تركّب الفتيل في القالب؟</span></a></li><li><a href="#s3-5"><span class="n">3.5</span><span>كم غرامًا يتسع له القالب؟</span></a></li><li><a href="#s3-6"><span class="n">3.6</span><span>الصب والصبة الثانية</span></a></li><li><a href="#s3-7"><span class="n">3.7</span><span>إخراج الشمعة من القالب</span></a></li><li><a href="#s3-8"><span class="n">3.8</span><span>كيف تنظّف القالب؟</span></a></li><li><a href="#s3-9"><span class="n">3.9</span><span>الحفظ وعمر القالب</span></a></li></ol></nav></div>
+<div class="ch-boxes"><div class="ks"><p class="lbl">باختصار</p><ul><li>تُصب الشمعة في القالب مقلوبة: ثقب الفتيل في القاع يصير قمتها.</li><li><strong>قوالب الشموع الرفيعة M1–⁠M11 وقالب الشمعة الرفيعة على شكل شبح</strong> هي وحدها التي تصل مشقوقة؛ وبقية القوالب غير مشقوقة.</li><li>يكون الشقّ قبل الصب، من الخلف أو من الجانب، بقاطع ورق (كتر)؛ ثم يُلف القالب بأربطة مطاطية أو بشريط تغليف لاصق.</li><li>سعة القالب: الماء (غ) × 0.82. وخصّص للصبة الثانية شمعًا أكثر بنسبة 10%.</li><li>يستغرق الإخراج من القالب عادةً <strong>3–⁠5 ساعات</strong> (بحسب حجم القالب)؛ ولا تستخدم المجمّد.</li></ul></div><nav class="nv" aria-label="في هذا الفصل"><p class="lbl">في هذا الفصل</p><ol><li><a href="#s3-1"><span class="n">3.1</span><span>تعرّف على قالب السيليكون</span></a></li><li><a href="#s3-2"><span class="n">3.2</span><span>قبل الاستخدام الأول</span></a></li><li><a href="#s3-3"><span class="n">3.3</span><span>القوالب المشقوقة وغير المشقوقة: كيف تشقّ القالب؟</span></a></li><li><a href="#s3-4"><span class="n">3.4</span><span>كيف تركّب الفتيل في القالب؟</span></a></li><li><a href="#s3-5"><span class="n">3.5</span><span>كم غرامًا يتسع له القالب؟</span></a></li><li><a href="#s3-6"><span class="n">3.6</span><span>الصب والصبة الثانية</span></a></li><li><a href="#s3-7"><span class="n">3.7</span><span>إخراج الشمعة من القالب</span></a></li><li><a href="#s3-8"><span class="n">3.8</span><span>كيف تنظّف القالب؟</span></a></li><li><a href="#s3-9"><span class="n">3.9</span><span>الحفظ وعمر القالب</span></a></li></ol></nav></div>
 </div>
 </header>
 <div class="wrap">
@@ -5901,7 +5911,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p>بضع دقائق من التحضير حين يصلك القالب تحدد جودة صبتك الأولى وعمر القالب معًا.</p>
 <ol class="steps">
 <li><b>اغسله وجففه</b><p>اغسل القالب بماء فاتر وصابون، وجففه تمامًا حتى داخل التجاويف. فقطرة ماء واحدة تترك في الشمعة بقعة وفراغًا.</p></li>
-<li><b>ثبّت القوالب المشقوقة</b><p>نرسل قوالب الشموع الرفيعة M1–M11 وقالب الشمعة الرفيعة على شكل شبح مشقوقة؛ وبقية قوالبنا غير مشقوقة. لُفّ القالب المشقوق بإحكام قبل الصب بأربطة مطاطية أو بشريط تغليف لاصق (القسم 3.3).</p></li>
+<li><b>ثبّت القوالب المشقوقة</b><p>نرسل قوالب الشموع الرفيعة M1–⁠M11 وقالب الشمعة الرفيعة على شكل شبح مشقوقة؛ وبقية قوالبنا غير مشقوقة. لُفّ القالب المشقوق بإحكام قبل الصب بأربطة مطاطية أو بشريط تغليف لاصق (القسم 3.3).</p></li>
 <li><b>ضعه على سطح مستوٍ</b><p>ضع القالب على الطاولة بحيث يقف مستويًا ثابتًا؛ وإذا لزم الأمر فأسنده بصندوق أو دعامة ليبقى قائمًا. ولا تنقل القالب وهو ممتلئ.</p></li>
 <li><b>انتبه إلى القطع البلاستيكية</b><p>القطع الداعمة البلاستيكية التي تأتي مع بعض القوالب لا تتحمل الحرارة العالية: لا تغسلها بماء ساخن، ولا تتركها في الشمس.</p></li>
 </ol>
@@ -5909,7 +5919,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s3-3">
 <h3 class="sec-h"><span class="num">3.3</span><span class="st">القوالب المشقوقة وغير المشقوقة: كيف <em>تشقّ</em> القالب؟</span></h3>
 <p>بعض القوالب تخرج منها الشمعة بلا شقّ، وبعضها يصبح إخراج الشمعة منه أسهل كثيرًا إذا شققته. ليس كل قالب بحاجة إلى الشقّ؛ فالأمر يختلف بحسب شكل القالب وطريقة استخدامك.</p>
-<div class="box brand"><p class="lbl">ملاحظة من Cage Art Studio؜ · أي القوالب تصل مشقوقة؟</p><p><strong>لا نرسل مشقوقًا إلا قوالب الشموع الرفيعة M1–M11 وقالب الشمعة الرفيعة على شكل شبح.</strong> لا تشقّها بنفسك؛ يكفي أن تلفّها قبل الصب بأربطة مطاطية أو بشريط تغليف لاصق. وكل قوالبنا الأخرى تصل غير مشقوقة.</p></div>
+<div class="box brand"><p class="lbl">ملاحظة من Cage Art Studio؜ · أي القوالب تصل مشقوقة؟</p><p><strong>لا نرسل مشقوقًا إلا قوالب الشموع الرفيعة M1–⁠M11 وقالب الشمعة الرفيعة على شكل شبح.</strong> لا تشقّها بنفسك؛ يكفي أن تلفّها قبل الصب بأربطة مطاطية أو بشريط تغليف لاصق. وكل قوالبنا الأخرى تصل غير مشقوقة.</p></div>
 <figure class="diag">
 <svg viewBox="0 0 560 215" role="img" aria-label="الشقّ: خط مستقيم من الخلف أو من الجانب يبدأ من فم الصب؛ ثم يُلف القالب بأربطة مطاطية أو بشريط لاصق"><g transform="translate(560 0) scale(-1 1)">
 <g font-family="Inter Tight, Arial, sans-serif" font-size="12">
@@ -5929,17 +5939,17 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </figure>
 <h4>شقّ القالب خطوة بخطوة</h4>
 <ol class="steps o">
-<li><b>اعرف قالبك</b><p>إذا كان من قوالب الشموع الرفيعة M1–M11 أو قالب الشمعة الرفيعة على شكل شبح فلا تشقّه، وانتقل إلى الخطوة 5. وإذا قررت شقّ قالب آخر فتابع.</p></li>
+<li><b>اعرف قالبك</b><p>إذا كان من قوالب الشموع الرفيعة M1–⁠M11 أو قالب الشمعة الرفيعة على شكل شبح فلا تشقّه، وانتقل إلى الخطوة 5. وإذا قررت شقّ قالب آخر فتابع.</p></li>
 <li><b>اختر الموضع</b><p>شُقّ القالب من <strong>خلف الشكل أو من جانبه</strong>، في موضع سميك. هكذا يبقى وجه الشمعة نظيفًا.</p></li>
 <li><b>شُقّه قبل الصب</b><p><strong>بقاطع ورق (كتر)</strong> ابدأ من فم الصب، وتابع خط الشكل. الشقّ المستقيم هو الأفضل في الغالب. ضع القالب على سطح مستوٍ، وحرّك الشفرة بعيدًا عن جسمك.</p></li>
 <li><b>افتحه وتحقق</b><p>باعد بين حافتي الشقّ قليلًا، وتأكد أنه وصل إلى داخل القالب. ثم طابق الحافتين تمامًا.</p></li>
 <li><b>لُفّ القالب كله</b><p>قبل الصب لُفّ القالب على طول الشقّ <strong>بأربطة مطاطية أو بشريط تغليف لاصق</strong>. فالشقّ غير المحكم يتسرب منه الشمع. ولا تبالغ في الشد؛ فهو يشوّه القالب.</p></li>
 <li><b>صُبّ، واترك الشمعة تبرد، وافتح الشقّ</b><p>حين تبرد الشمعة تمامًا انزع الأربطة أو الشريط، وافتح الشقّ، واقلب القالب عن الشمعة.</p></li>
 </ol>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>السؤال</th><th>الجواب</th></tr></thead>
 <tbody>
-<tr><td>وصلني القالب مشقوقًا، هل هذا طبيعي؟</td><td>نعم، إذا كان من قوالب الشموع الرفيعة M1–M11 أو قالب الشمعة الرفيعة على شكل شبح: نرسلها مشقوقة لتُخرج الشمعة بسهولة. لُفّها قبل الصب بأربطة مطاطية أو بشريط لاصق.</td></tr>
+<tr><td>وصلني القالب مشقوقًا، هل هذا طبيعي؟</td><td>نعم، إذا كان من قوالب الشموع الرفيعة M1–⁠M11 أو قالب الشمعة الرفيعة على شكل شبح: نرسلها مشقوقة لتُخرج الشمعة بسهولة. لُفّها قبل الصب بأربطة مطاطية أو بشريط لاصق.</td></tr>
 <tr><td>هل يجب أن أشقّ القالب؟</td><td>لا. كثير من القوالب تخرج منها الشمعة بلا شقّ. وإذا قررت شقّ القالب فافعل ذلك قبل الصب، والقالب فارغ.</td></tr>
 <tr><td>هل يسيل الشمع من القالب المشقوق؟</td><td>لا يسيل إذا لففته كله بأربطة مطاطية أو بشريط لاصق.</td></tr>
 <tr><td>هل يترك الشقّ أثرًا على الشمعة؟</td><td>قد يبقى خط رفيع في موضعه. لذلك نشقّ من الخلف أو من الجانب، لا من الوجه. ومطابقة الحافتين تمامًا تخفّف هذا الخط إلى أدنى حد.</td></tr>
@@ -6015,7 +6025,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s3-6">
 <h3 class="sec-h"><span class="num">3.6</span><span class="st">الصب والصبة <em>الثانية</em></span></h3>
 <p>طبّقت خطوات الصب في قالب السيليكون واحدة واحدة في المشروع أ (القسم 2.3). وهنا نجمع درجات الحرارة، وما تحتاج إليه الشموع السميكة، ومنطق الصبة الثانية.</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>المرحلة</th><th>Pillar Soy Wax</th><th>بارافين + 10% ستياريك</th></tr></thead>
 <tbody>
 <tr><td>التسخين</td><td>؜80–⁠85 °م</td><td>؜85–⁠88 °م · لا تتجاوز 93 °م أبدًا</td></tr>
@@ -6135,7 +6145,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </tbody></table></div>
 <p class="swipe-hint">مرّر الجدول جانبًا ←</p>
 <p class="cap"><b>الجدول 4.1</b> الزيت العطري بحسب وزن الشمع (بالغرام). لا تتجاوز 10%؛ فالزيادة تسبب تعرّق الشمعة والسخام وكرة الكربون على الفتيل.</p></div>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>نوع المنتج</th><th>نسبة الزيت العطري</th></tr></thead>
 <tbody>
 <tr><td>شمعة وعاء من الصويا (Golden؜، الطبيعي، الأمريكي)</td><td>؜6–⁠10% · مع Golden نحو 8% في المتوسط</td></tr>
@@ -6350,7 +6360,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s5-4">
 <h3 class="sec-h"><span class="num">5.4</span><span class="st">لماذا <em>لا تفوح</em> شمعتي؟</span></h3>
 <p>حل شكوى «شمعتي بلا رائحة» ليس في زيادة الزيت العطري. ابحث عن السبب أولًا:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>العَرَض</th><th>السبب المحتمل</th><th>الحل</th></tr></thead>
 <tbody>
 <tr><td>لا رائحة إطلاقًا</td><td>الزيت العطري قليل، أو قيس بالملعقة أو بالمليلتر</td><td>زِنه بالغرام؛ وارفع النسبة إلى 8% بالاختبار.</td></tr>
@@ -6387,7 +6397,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <h3 class="sec-h"><span class="num">5.6</span><span class="st"><em>جدول</em> مزج الألوان</span></h3>
 <p>من أحد عشر لونًا تحصل على مئات الدرجات. في كل مزيج ابدأ باللون الفاتح، وأضف الداكن شيئًا فشيئًا.</p>
 <figure class="diag"><svg viewBox="0 0 560 210" role="img" aria-label="مخطط مزج الألوان"><g transform="translate(560 0) scale(-1 1)"><g font-family="Inter Tight, Arial, sans-serif" font-size="12" fill="#1F1A16"><circle cx="40" cy="30" r="15" fill="#D7263D" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="35" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="30" r="15" fill="#F5C518" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="35" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="30" r="17" fill="#EF7D22" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="34" font-size="11.5">برتقالي، مرجاني</text><circle cx="40" cy="78" r="15" fill="#D7263D" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="83" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="78" r="15" fill="#2E5EAA" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="83" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="78" r="17" fill="#7A2E6E" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="82" font-size="11.5">بنفسجي · أزرق أقل = عنابي</text><circle cx="40" cy="126" r="15" fill="#F5C518" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="131" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="126" r="15" fill="#2E5EAA" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="131" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="126" r="17" fill="#3E8E41" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="130" font-size="11.5">أخضر</text><circle cx="40" cy="174" r="15" fill="#D7263D" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="179" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="174" r="15" fill="#FFFFFF" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="179" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="174" r="17" fill="#F4A9B8" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="178" font-size="11.5">وردي، باستيل</text><g transform="translate(290,0)"><circle cx="40" cy="30" r="15" fill="#D7263D" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="35" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="30" r="15" fill="#7B4A2D" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="35" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="30" r="17" fill="#7A2430" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="34" font-size="11.5">عنابي</text><circle cx="40" cy="78" r="15" fill="#3E8E41" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="83" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="78" r="15" fill="#7B4A2D" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="83" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="78" r="17" fill="#2F5D3A" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="82" font-size="11.5">أخضر غابات داكن</text><circle cx="40" cy="126" r="15" fill="#F5C518" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="131" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="126" r="15" fill="#7B4A2D" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="131" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="126" r="17" fill="#C9A13B" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="130" font-size="11.5">خردلي، ذهبي</text><circle cx="40" cy="174" r="15" fill="#7B4A2D" stroke="#0001"/><text transform="matrix(-1 0 0 1 132 0)" x="66" y="179" font-weight="700" fill="#5E5852">+</text><circle cx="94" cy="174" r="15" fill="#EF7D22" stroke="#0001"/><text transform="matrix(-1 0 0 1 240 0)" x="120" y="179" font-weight="700" fill="#5E5852">=</text><circle cx="148" cy="174" r="17" fill="#A8643A" stroke="#0001"/><text transform="matrix(-1 0 0 1 352 0)" x="176" y="178" font-size="11.5">ترابي، كراميل</text></g></g></g></svg><figcaption><b>الشكل 5.3</b> مزج ألوان الصبغة الحبيبية. ابدأ باللون الفاتح وأضف الداكن شيئًا فشيئًا؛ واحكم باختبار الصحن الأبيض.</figcaption></figure>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>المزيج</th><th>النتيجة</th><th>نصيحة</th></tr></thead>
 <tbody>
 <tr><td>أحمر + أصفر</td><td>برتقالي، مرجاني</td><td>ابدأ بكمية أكبر من الأصفر.</td></tr>
@@ -6526,8 +6536,8 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 </section>
 <section id="s6-6">
 <h3 class="sec-h"><span class="num">6.6</span><span class="st">الشموع <em>الرفيعة</em></span></h3>
-<p>شموع الشمعدان الرفيعة الطويلة تضفي على المائدة أناقة ورشاقة. تعطي سلسلة قوالب الشموع الرفيعة (M1–M11؜) شموعًا طولها نحو 21–⁠22 سم وقطرها 1.9–⁠2.6 سم، ووزن الشمعة الواحدة نحو 41–⁠71 غ. أما الشمعة الرفيعة على شكل شبح (22 × 3.8 سم، نحو 95 غ) فشكلها أوضح وأقرب إلى المنحوتة.</p>
-<div class="box brand"><p class="lbl">ملاحظة من Cage Art Studio</p><p>نرسل قوالب الشموع الرفيعة M1–M11 وقالب الشمعة الرفيعة على شكل شبح <strong>مشقوقة</strong>، لتُخرج الشمعة الرفيعة الطويلة بسهولة. لا تشقّها؛ بل لُفّ القالب بإحكام على طول الشقّ قبل كل صبة بأربطة مطاطية أو بشريط تغليف لاصق. وإذا لم تلفّه تسرّب الشمع من الشقّ.</p></div>
+<p>شموع الشمعدان الرفيعة الطويلة تضفي على المائدة أناقة ورشاقة. تعطي سلسلة قوالب الشموع الرفيعة (M1–⁠M11؜) شموعًا طولها نحو 21–⁠22 سم وقطرها 1.9–⁠2.6 سم، ووزن الشمعة الواحدة نحو 41–⁠71 غ. أما الشمعة الرفيعة على شكل شبح (22 × 3.8 سم، نحو 95 غ) فشكلها أوضح وأقرب إلى المنحوتة.</p>
+<div class="box brand"><p class="lbl">ملاحظة من Cage Art Studio</p><p>نرسل قوالب الشموع الرفيعة M1–⁠M11 وقالب الشمعة الرفيعة على شكل شبح <strong>مشقوقة</strong>، لتُخرج الشمعة الرفيعة الطويلة بسهولة. لا تشقّها؛ بل لُفّ القالب بإحكام على طول الشقّ قبل كل صبة بأربطة مطاطية أو بشريط تغليف لاصق. وإذا لم تلفّه تسرّب الشمع من الشقّ.</p></div>
 <ol class="steps">
 <li><b>لُفّه وأبقِه قائمًا</b><p>لُفّ القالب بأربطة مطاطية أو بشريط لاصق؛ وضع القالب الطويل في كأس أو صندوق ليبقى قائمًا ثابتًا.</p></li>
 <li><b>الفتيل</b><p>قصّ الفتيل المشمّع الرفيع أطول من القالب ببضعة سنتيمترات ومرّره، ووسّطه بالمثبّت وشُدّه. ففي الشمعة الرفيعة يزداد توسيط الفتيل أهمية.</p></li>
@@ -6691,7 +6701,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s7-6">
 <h3 class="sec-h"><span class="num">7.6</span><span class="st">جدول <em>التشخيص</em> السريع</span></h3>
 <p>إذا كنت مستعجلًا فابدأ من العَرَض:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>ما تراه</th><th>السبب المحتمل</th><th>جرّب أولًا</th></tr></thead>
 <tbody>
 <tr><td>تجويف في الوسط (أثناء التبريد)</td><td>انكماش، صب ساخن</td><td>صبة ثانية أسخن بنحو 3 °م</td></tr>
@@ -6793,7 +6803,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <section id="s8-6">
 <h3 class="sec-h"><span class="num">8.6</span><span class="st">كيف <em>تزيل</em> بقع الشمع؟</span></h3>
 <p>الخطوة الأولى واحدة في كل الحالات: أطفئ الشمعة، وانتظر حتى يبرد الشمع ويتصلب تمامًا، وارفع الجزء الصلب من دون خدش. فمسح الشمع الساخن ينشر البقعة.</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>السطح</th><th>الطريقة</th></tr></thead>
 <tbody>
 <tr><td>القماش</td><td>فقط إذا سمح بذلك ملصق العناية: ضع ورقًا ماصًّا تحت البقعة وفوقها واضغط بمكواة دافئة؛ ولا تدع المكواة تلمس الشمع، وانتقل إلى موضع نظيف من الورق. وفي الحرير والصوف والمخمل والأقمشة المطبوعة استشر مختصًا.</td></tr>
@@ -6819,7 +6829,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <li><b>برّدها وكرّر</b><p>اتركها تبرد 5 ساعات على الأقل، وقصّ الفتيل، وأشعلها من جديد. واصل الدورات حتى يبقى في القاع نحو 6 مم (هذا لعيّنة الاختبار وحدها، وتحت المراقبة، وعلى قاعدة مقاومة للحرارة؛ أما في الاستخدام العادي فالحد 1.3 سم). ولا تحكم قبل الدورة الرابعة.</p></li>
 <li><b>قرّر</b><p>حدّد مقاس الفتيل أولًا، ثم قيّم الرائحة عند الإشعال. وإذا تغيّر الشمع أو الزيت العطري أو نسبته أو الصبغة أو الوعاء فأعد الاختبار؛ وفي الإنتاج المنتظم أعده مرتين في السنة على الأقل.</p></li>
 </ol>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>ما تفحصه</th><th>ناجح ✔</th><th>غير ناجح ✘</th></tr></thead>
 <tbody>
 <tr><td>اللهب</td><td>هادئ، 1–⁠2.5 سم</td><td>أطول من 2.5 سم، متراقص أو مختنق</td></tr>
@@ -6969,7 +6979,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <p>ألصق ملصق التحذير بإحكام أسفل الكأس؛ أما في شمع الإذابة المعطر فضعه داخل غطاء العلبة.</p>
 <h4>ملصق مسببات الحساسية: مسؤولية يحملها الزيت العطري</h4>
 <p>الشمع لا يُصنَّف مادة خطرة. وما يوجب الملصق هو ما في الزيت العطري من مكونات قد تسبب تحسس الجلد. في تركيا تنظّم ذلك <strong>لائحة SEA التركية</strong> (الجريدة الرسمية التركية، 11.12.2013، العدد 28848 مكرر، والتعديل في 10.12.2020، العدد 31330 مكرر)، وهي متوافقة مع لائحة CLP في الاتحاد الأوروبي. وتُحسب الحدود نسبةً إلى <strong>الشمعة كلها</strong>:</p>
-<div class="tbl"><div class="scroll"><table>
+<div class="tbl"><div class="scroll"><table class="fit">
 <thead><tr><th>الحالة (في الشمعة كلها)</th><th>ماذا يُكتب على الملصق؟</th></tr></thead>
 <tbody>
 <tr><td>مكوّن واحد مسبب للتحسس بنسبة 0.1% فأكثر (وبعض المكونات القوية 0.01%)</td><td>اسم المكوّن + تحذير الحساسية (EUH208؜: «يحتوي على … وقد يسبب تفاعلًا تحسسيًا.»)</td></tr>
@@ -7114,7 +7124,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <li>في شموع القوالب أذِب شمعًا <strong>أكثر بنسبة 10%</strong> من أجل الصبة الثانية؛ وأضف الزيت العطري إلى الشمع المذاب كله بالنسبة نفسها.</li>
 <li>النسب المئوية في التركيبات العطرية هي الحصص من مجموع الزيت العطري.</li>
 <li>في الصبغة «بضع حبيبات» تعني نحو 0.05–⁠0.1 غ. وأجرِ دائمًا اختبار الصحن الأبيض.</li>
-<li>في قوالب السيليكون استخدم الفتيل المشمّع الرفيع، وفي البرطمانات فتيلًا قطنيًا بقاعدة معدنية أو فتيلًا خشبيًا. ولُفّ القوالب التي تصل مشقوقة (الشموع الرفيعة M1–M11 والشمعة الرفيعة على شكل شبح) بأربطة مطاطية أو بشريط لاصق قبل كل صبة.</li>
+<li>في قوالب السيليكون استخدم الفتيل المشمّع الرفيع، وفي البرطمانات فتيلًا قطنيًا بقاعدة معدنية أو فتيلًا خشبيًا. ولُفّ القوالب التي تصل مشقوقة (الشموع الرفيعة M1–⁠M11 والشمعة الرفيعة على شكل شبح) بأربطة مطاطية أو بشريط لاصق قبل كل صبة.</li>
 </ul>
 </section>
 <section id="s10-1">
@@ -7318,7 +7328,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 <a class="next" href="#ekler"><div><span>الفصل التالي</span><b>الملاحق · دفتر <em>الورشة</em></b></div><i><svg class="ok" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
 </div>
 </article>
-<article class="chapter tighter" id="ekler" data-num="EK" data-short="الملاحق">
+<article class="chapter tighter" id="ekler" data-num="ملحق" data-short="الملاحق">
 <header class="ch-open">
 <div class="wrap">
 <p class="eyebrow"><span class="chn">ملحق</span>الملاحق</p>
@@ -7446,7 +7456,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
 (function(){
   'use strict';
   /* Üç dilin program metinleri (metin/<dil>/program.txt); derle.py doldurur. */
-  var METIN = {"tr":{"yon":"ltr","sayi":"tr-TR","baslik":"Mum Yapımı — Sıfırdan Sanata · Cage Art Studio","aciklama":"Cage Art Studio'nun sıfırdan mum yapımı ve satış rehberi: wax, fitil, esans, silikon kalıp kullanımı, ölçü tabloları, sorun giderme, reçeteler ve ilk satış. Sürüm 2.0.0.","kosu":"Mum Yapımı — Sıfırdan Sanata","son":"<b>Son<\/b> · Kapanış","kaldiginiz":"Kaldığınız yer: {bolum}","sifirla":"Listeyi sıfırla","adet":{"other":"{n} adet"},"cokaz":"çok az","gram":"{n} g","lira":"{n} TL","dok":{"kalip":"55–65 °C","kap":"55–60 °C","parafin":"~70 °C","jel":"85–95 °C"},"not":{"kalip":"Pillar Soy Wax genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. Kalıp mumunda esans %6–8 yeterlidir. Kalıptan çıkarma genellikle 3–5 saat (kalıbın boyutuna göre); yakmadan önce en az 24 saat.","kap":"Golden Soya Wax 80–85 °C'ye ısıtılır, kavanoza 55–60 °C'de dökülür. Esans doyum oranı ortalama %8. Yakmadan önce en az 24 saat; en güçlü koku için 1–2 hafta.","parafin":"Parafin {par} g + stearik asit {st} g (parafinin %10'u). 85–88 °C'ye ısıtın, 93 °C'yi aşmayın. Boncuk parafin ~70 °C'de, sütun mumları 77–82 °C'de dökülür. Sütunda esans %4–6.","melt":"Wax melt için Pillar Soy Wax ve %9–10 esans. Kullanmadan önce en az 24 saat, en güçlü koku için 1–2 hafta dinlendirin.","jel":"Jel mum 90–95 °C'de erir. Yalnızca jele uygun, parlama noktası en az 77 °C olan esans (%3–5) ve kalın, ısıya dayanıklı cam kullanın. Boya çok az, tercihen sıvı."}},"en":{"yon":"ltr","sayi":"en-US","baslik":"Candle Making — From Scratch to Art · Cage Art Studio","aciklama":"Cage Art Studio’s guide to making candles from scratch: wax, wicks, scent, silicone molds, measuring charts, troubleshooting, recipes, and your first sale. Version 2.0.0.","kosu":"Candle Making — From Scratch to Art","son":"<b>The end<\/b> · Closing","kaldiginiz":"You left off at: {bolum}","sifirla":"Reset the list","adet":{"one":"{n} candle","other":"{n} candles"},"cokaz":"a tiny bit","gram":"{n} g","lira":"{n} TL","dok":{"kalip":"55–65 °C","kap":"55–60 °C","parafin":"~70 °C","jel":"85–95 °C"},"not":{"kalip":"Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. For molded candles, 6–8% fragrance oil is enough. Candles are usually ready to demold in 3–5 hours (depending on the mold’s size); wait at least 24 hours before burning.","kap":"Golden Soya Wax is heated to 80–85 °C and poured into jars at 55–60 °C. Its maximum fragrance load is about 8%. Wait at least 24 hours before burning; for the strongest scent, 1–2 weeks.","parafin":"Paraffin {par} g + stearic acid {st} g (10% of the paraffin). Heat to 85–88 °C and don’t go above 93 °C. Paraffin wax pellets are normally poured at ~70 °C, but pillar candles need 77–82 °C. For pillars, 4–6% fragrance oil.","melt":"For wax melts, use Pillar Soy Wax and 9–10% fragrance oil. Cure for at least 24 hours before use, or 1–2 weeks for the strongest scent.","jel":"Gel candle wax melts at 90–95 °C. Use only a gel-compatible fragrance oil with a flash point of at least 77 °C (3–5%) and thick, heat-resistant glass. Very little dye, preferably liquid."}},"ar":{"yon":"rtl","sayi":"en-US","baslik":"صناعة الشموع — من الصفر إلى الفن · Cage Art Studio","aciklama":"دليل Cage Art Studio لصناعة الشموع وبيعها من الصفر: الشمع والفتيل والزيت العطري وقوالب السيليكون، وجداول المقادير وحل المشكلات والوصفات وأول عملية بيع. الإصدار 2.0.0.","kosu":"صناعة الشموع — من الصفر إلى الفن","son":"<b>النهاية<\/b> · الخاتمة","kaldiginiz":"توقفت عند: {bolum}","sifirla":"إعادة ضبط القائمة","adet":{"one":"شمعة واحدة","two":"شمعتان","few":"{n} شموع","many":"{n} شمعة","other":"{n} شمعة"},"cokaz":"قليل جدًا","gram":"{n} غ","lira":"{n} TL","dok":{"kalip":"؜55–65 °م","kap":"؜55–60 °م","parafin":"؜~70 °م","jel":"؜85–95 °م"},"not":{"kalip":"يُصب Pillar Soy Wax عادةً عند 55–65 °م؛ وإذا كانت الغرفة باردة فحتى 70 °م. ولشمعة القالب تكفي 6–8% من الزيت العطري. وتخرج الشمعة من القالب عادةً بعد 3–5 ساعات (بحسب حجم القالب)؛ وقبل الإشعال انتظر 24 ساعة على الأقل.","kap":"يُسخَّن Golden Soya Wax إلى 80–85 °م، ويُصب في البرطمان عند 55–60 °م. وأقصى نسبة زيت عطري فيه 8% في المتوسط. انتظر 24 ساعة على الأقل قبل الإشعال؛ ولأقوى رائحة من أسبوع إلى أسبوعين.","parafin":"بارافين {par؜} غ + حمض الستياريك {st؜} غ (10% من البارافين). سخّن إلى 85–88 °م ولا تتجاوز 93 °م. تُصب حبيبات شمع البارافين عند ~70 °م، والشموع العمودية عند 77–82 °م. والزيت العطري في العمودية 4–6%.","melt":"لشمع الإذابة المعطر استخدم Pillar Soy Wax مع 9–10% من الزيت العطري. اتركه يرتاح 24 ساعة على الأقل قبل الاستخدام، ولأقوى رائحة من أسبوع إلى أسبوعين.","jel":"ينصهر شمع الجل عند 90–95 °م. استخدم فقط زيتًا عطريًا ملائمًا للجل نقطة وميضه 77 °م على الأقل (3–5%)، وزجاجًا سميكًا مقاومًا للحرارة. والصبغة قليلة جدًا، ويُفضَّل أن تكون سائلة."}}};
+  var METIN = {"tr":{"yon":"ltr","sayi":"tr-TR","baslik":"Mum Yapımı — Sıfırdan Sanata · Cage Art Studio","aciklama":"Cage Art Studio'nun sıfırdan mum yapımı ve satış rehberi: wax, fitil, esans, silikon kalıp kullanımı, ölçü tabloları, sorun giderme, reçeteler ve ilk satış. Sürüm 2.0.0.","kosu":"Mum Yapımı — Sıfırdan Sanata","son":"<b>Son<\/b> · Kapanış","kaldiginiz":"Kaldığınız yer: {bolum}","sifirla":"Listeyi sıfırla","adet":{"other":"{n} adet"},"cokaz":"çok az","gram":"{n} g","lira":"{n} TL","dok":{"kalip":"55–65 °C","kap":"55–60 °C","parafin":"~70 °C","jel":"85–95 °C"},"not":{"kalip":"Pillar Soy Wax genellikle 55–⁠65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. Kalıp mumunda esans %6–⁠8 yeterlidir. Kalıptan çıkarma genellikle 3–⁠5 saat (kalıbın boyutuna göre); yakmadan önce en az 24 saat.","kap":"Golden Soya Wax 80–⁠85 °C'ye ısıtılır, kavanoza 55–⁠60 °C'de dökülür. Esans doyum oranı ortalama %8. Yakmadan önce en az 24 saat; en güçlü koku için 1–⁠2 hafta.","parafin":"Parafin {par} g + stearik asit {st} g (parafinin %10'u). 85–⁠88 °C'ye ısıtın, 93 °C'yi aşmayın. Boncuk parafin ~70 °C'de, sütun mumları 77–⁠82 °C'de dökülür. Sütunda esans %4–⁠6.","melt":"Wax melt için Pillar Soy Wax ve %9–⁠10 esans. Kullanmadan önce en az 24 saat, en güçlü koku için 1–⁠2 hafta dinlendirin.","jel":"Jel mum 90–⁠95 °C'de erir. Yalnızca jele uygun, parlama noktası en az 77 °C olan esans (%3–⁠5) ve kalın, ısıya dayanıklı cam kullanın. Boya çok az, tercihen sıvı."}},"en":{"yon":"ltr","sayi":"en-US","baslik":"Candle Making — From Scratch to Art · Cage Art Studio","aciklama":"Cage Art Studio’s guide to making candles from scratch: wax, wicks, scent, silicone molds, measuring charts, troubleshooting, recipes, and your first sale. Version 2.0.0.","kosu":"Candle Making — From Scratch to Art","son":"<b>The end<\/b> · Closing","kaldiginiz":"You left off at: {bolum}","sifirla":"Reset the list","adet":{"one":"{n} candle","other":"{n} candles"},"cokaz":"a tiny bit","gram":"{n} g","lira":"{n} TL","dok":{"kalip":"55–65 °C","kap":"55–60 °C","parafin":"~70 °C","jel":"85–95 °C"},"not":{"kalip":"Pillar Soy Wax is usually poured at 55–⁠65 °C; if the room is cold, you can go up to 70 °C. For molded candles, 6–⁠8% fragrance oil is enough. Candles are usually ready to demold in 3–⁠5 hours (depending on the mold’s size); wait at least 24 hours before burning.","kap":"Golden Soya Wax is heated to 80–⁠85 °C and poured into jars at 55–⁠60 °C. Its maximum fragrance load is about 8%. Wait at least 24 hours before burning; for the strongest scent, 1–⁠2 weeks.","parafin":"Paraffin {par} g + stearic acid {st} g (10% of the paraffin). Heat to 85–⁠88 °C and don’t go above 93 °C. Paraffin wax pellets are normally poured at ~70 °C, but pillar candles need 77–⁠82 °C. For pillars, 4–⁠6% fragrance oil.","melt":"For wax melts, use Pillar Soy Wax and 9–⁠10% fragrance oil. Cure for at least 24 hours before use, or 1–⁠2 weeks for the strongest scent.","jel":"Gel candle wax melts at 90–⁠95 °C. Use only a gel-compatible fragrance oil with a flash point of at least 77 °C (3–⁠5%) and thick, heat-resistant glass. Very little dye, preferably liquid."}},"ar":{"yon":"rtl","sayi":"en-US","baslik":"صناعة الشموع — من الصفر إلى الفن · Cage Art Studio","aciklama":"دليل Cage Art Studio لصناعة الشموع وبيعها من الصفر: الشمع والفتيل والزيت العطري وقوالب السيليكون، وجداول المقادير وحل المشكلات والوصفات وأول عملية بيع. الإصدار 2.0.0.","kosu":"صناعة الشموع — من الصفر إلى الفن","son":"<b>النهاية<\/b> · الخاتمة","kaldiginiz":"توقفت عند: {bolum}","sifirla":"إعادة ضبط القائمة","adet":{"one":"شمعة واحدة","two":"شمعتان","few":"{n} شموع","many":"{n} شمعة","other":"{n} شمعة"},"cokaz":"قليل جدًا","gram":"{n} غ","lira":"{n} TL","dok":{"kalip":"؜55–65 °م","kap":"؜55–60 °م","parafin":"؜~70 °م","jel":"؜85–95 °م"},"not":{"kalip":"يُصب Pillar Soy Wax عادةً عند 55–⁠65 °م؛ وإذا كانت الغرفة باردة فحتى 70 °م. ولشمعة القالب تكفي 6–⁠8% من الزيت العطري. وتخرج الشمعة من القالب عادةً بعد 3–⁠5 ساعات (بحسب حجم القالب)؛ وقبل الإشعال انتظر 24 ساعة على الأقل.","kap":"يُسخَّن Golden Soya Wax إلى 80–⁠85 °م، ويُصب في البرطمان عند 55–⁠60 °م. وأقصى نسبة زيت عطري فيه 8% في المتوسط. انتظر 24 ساعة على الأقل قبل الإشعال؛ ولأقوى رائحة من أسبوع إلى أسبوعين.","parafin":"بارافين {par؜} غ + حمض الستياريك {st؜} غ (10% من البارافين). سخّن إلى 85–⁠88 °م ولا تتجاوز 93 °م. تُصب حبيبات شمع البارافين عند ~70 °م، والشموع العمودية عند 77–⁠82 °م. والزيت العطري في العمودية 4–⁠6%.","melt":"لشمع الإذابة المعطر استخدم Pillar Soy Wax مع 9–⁠10% من الزيت العطري. اتركه يرتاح 24 ساعة على الأقل قبل الاستخدام، ولأقوى رائحة من أسبوع إلى أسبوعين.","jel":"ينصهر شمع الجل عند 90–⁠95 °م. استخدم فقط زيتًا عطريًا ملائمًا للجل نقطة وميضه 77 °م على الأقل (3–⁠5%)، وزجاجًا سميكًا مقاومًا للحرارة. والصبغة قليلة جدًا، ويُفضَّل أن تكون سائلة."}}};
 
   var html = document.documentElement, body = document.body;
   var depo = {

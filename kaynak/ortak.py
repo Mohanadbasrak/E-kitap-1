@@ -146,7 +146,7 @@ def bitisik(m, dil):
     parca = re.split(r'(<[^>]*>)', m)
     for i in range(0, len(parca), 2):
         p = _BIRIM[dil].sub('\u00a0', parca[i])
-        p = re.sub(r'(?<=\d)–(?=\d)', '–\u2060', p)
+        p = re.sub(r'(?<=\d)–(?=\d|M\d)', '–\u2060', p)       # 6–8, M1–M11
         parca[i] = re.sub(r'\+\d[\d ]{6,}\d|\b0\d{3} \d{3} \d\d \d\d\b', lambda t: t.group(0).replace(' ', '\u00a0'), p)
     return ''.join(parca)
 
