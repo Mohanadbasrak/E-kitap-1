@@ -596,7 +596,7 @@ one wick + test
 10 cm and up
 
 === b01-200 · şema yazısı · Şekil 1.5 · en çok ~45 karakter
-two wicks, evenly spaced
+two wicks, same distance from center
 
 === b01-201 · şekil yazısı
 <b>Figure 1.5</b> Containers seen from above: the candle's diameter determines how many wicks you need and how strong. In wide containers, two wicks sit at equal distances from the center.
@@ -641,7 +641,7 @@ Scent source
 Can you use it in candles?
 
 === b01-215 · sütun başlığı
-Note
+Notes
 
 === b01-216 · hücre · sütun: Koku kaynağı
 Candle fragrance oil

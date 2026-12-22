@@ -6,3 +6,4 @@ b04-224 · ürün adları İngilizcede de aynı
 ekler-146 · terim İngilizcede de "Wax melt"
 b09-164 · tarih sözlükteki gibi yazıldı: December 10, 2020
 b09-284 · sözlükteki karşılık: "second Sunday in May"
+b01-090 · 11 karakter ama sema.js ölçümünde sığıyor

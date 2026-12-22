@@ -443,7 +443,7 @@ Color mixing diagram
 Orange, coral
 
 === b05-149 · şema yazısı · Şekil 5.3 · en çok ~34 karakter
-Purple · less blue = burgundy
+Purple; less blue: burgundy
 
 === b05-150 · şema yazısı · Şekil 5.3 · en çok ~39 karakter
 Green

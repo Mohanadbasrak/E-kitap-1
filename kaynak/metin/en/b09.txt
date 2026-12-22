@@ -467,7 +467,7 @@ Keep away from anything that can catch fire.
 Keep away from children.
 
 === b09-157 · şema yazısı · Şekil 9.4 · en çok ~56 karakter
-Trim the wick to 0.5 cm; burn for 4 hours at most.
+Trim wick to 0.5 cm. Burn 4 hours at most.
 
 === b09-158 · şema yazısı · Şekil 9.4 · en çok ~56 karakter
 Allergen warning, if needed:
