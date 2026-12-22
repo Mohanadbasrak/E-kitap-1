@@ -1,12 +1,12 @@
 // Şema yazılarının çizime sığıp sığmadığını ölçer.
-//   node kaynak/sema.js /tmp/kitap-en.html            bütün şemalar
-//   node kaynak/sema.js /tmp/kitap-en.html b03 klasor  b03'ü ölçer, şema ve tabloların resmini klasore kaydeder
+//   node kaynak/sema.js index.html en              bütün şemalar
+//   node kaynak/sema.js index.html ar b03 klasor    b03'ü ölçer, şema ve tabloların resmini klasore kaydeder
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs');
 (async () => {
-  const [dosya, bolum, klasor] = process.argv.slice(2);
-  if (!dosya) { console.log('Kullanım: node kaynak/sema.js <html> [bölüm] [klasör]'); process.exit(1); }
+  const [dosya, dil, bolum, klasor] = process.argv.slice(2);
+  if (!dil) { console.log('Kullanım: node kaynak/sema.js <html> <tr|en|ar> [bölüm] [klasör]'); process.exit(1); }
   const br = await chromium.launch(), p = await br.newPage({ viewport: { width: 1000, height: 900 }, deviceScaleFactor: 1.5 });
-  await p.goto('file://' + path.resolve(dosya), { waitUntil: 'networkidle' });
+  await p.goto('file://' + path.resolve(dosya) + '?lang=' + dil, { waitUntil: 'networkidle' });
   await p.evaluate(() => document.fonts.ready);
   const olc = () => p.evaluate((bolum) => {
     const kutu = r => ({ l: r.left, r: r.right, t: r.top, b: r.bottom, w: r.width, h: r.height }), cikan = [];

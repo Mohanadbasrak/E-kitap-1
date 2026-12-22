@@ -1,6 +1,6 @@
 # Çevirmen kılavuzu
 
-Bu klasör, Cage Art Studio'nun **Mum Yapımı — Sıfırdan Sanata** kitabının metin kaynağıdır. Kitap tek bir web sayfasıdır; aynı bağlantıda Türkçe, İngilizce ve Arapça okunacak. Tasarım, şemalar ve hesaplayıcılar üç dilde ortaktır. Çevirmen yalnızca metni yazar.
+Bu klasör, Cage Art Studio'nun **Mum Yapımı — Sıfırdan Sanata** kitabının metin kaynağıdır. Kitap tek bir web sayfasıdır; aynı bağlantıda Türkçe, İngilizce ve Arapça okunur. Tasarım, şemalar ve hesaplayıcılar üç dilde ortaktır. Çevirmen yalnızca metni yazar.
 
 **Hedef:** Okur, kitabın çeviri olduğunu fark etmemeli. İngilizcesi İngilizce, Arapçası Arapça yazılmış gibi okunmalı; bilgi ise Türkçesiyle birebir aynı kalmalı.
 
@@ -12,7 +12,8 @@ kaynak/metin/en/*.txt     İngilizce çeviri (aynı dosya adları)
 kaynak/metin/ar/*.txt     Arapça çeviri (aynı dosya adları)
 kaynak/SOZLUK.md          ürün adları ve terimler (uyulması zorunlu)
 kaynak/denetle.py         denetim aracı
-kaynak/onizle.py          çeviriyi kitabın tasarımında gösterir
+kaynak/derle.py           metinlerden kitabı (index.html) kurar
+kaynak/sema.js            şema yazılarının çizime sığıp sığmadığını ölçer
 ```
 
 Dosyalar kitap sırasıyla: `on` (kapak, künye, önsöz, cep kartı), `b00`–`b10` (bölümler), `ekler`, `kapanis`, `arayuz` (düğmeler ve ortak yazılar), `program` (hesaplayıcı ve arama motoru metinleri).
@@ -103,10 +104,11 @@ Sıcak, samimi, cesaret veren; bilgili bir ustanın yanınızda anlatması gibi.
 ```
 python3 kaynak/denetle.py en b03      bir bölüm
 python3 kaynak/denetle.py en          bütün kitap
-python3 kaynak/onizle.py en           kitap tasarımında önizleme (HTML dosyası üretir)
+python3 kaynak/derle.py --cikti /tmp/deneme.html     kitap tasarımında önizleme; dili sayfanın üstünden seçin
+node kaynak/sema.js /tmp/deneme.html en               şema yazıları sığıyor mu?
 ```
 
-Araç; eksik girdiyi, bozuk etiketi, farklı sayıyı, yasak sözcüğü, kalan Türkçe harfi, uzun şema yazısını ve sözlük dışı terimi bulur.
+`denetle.py`; eksik girdiyi, bozuk etiketi, farklı sayıyı, yasak sözcüğü, kalan Türkçe harfi, uzun şema yazısını ve sözlük dışı terimi bulur.
 
 - **HATA** sıfırlanmadan bölüm bitmiş sayılmaz.
 - **UYARI** gerçekten bilinçli bir tercihse `metin/<dil>/onay.txt` dosyasına `id · kısa sebep` satırı eklenir. Yanlış alarm için metni bozmayın.
@@ -114,7 +116,7 @@ Araç; eksik girdiyi, bozuk etiketi, farklı sayıyı, yasak sözcüğü, kalan 
 
 ## 7. Çalışma sırası
 
-1. Kılavuzu, sözlüğü ve Türkçe metnin tamamını okuyun. Kitabı tasarımıyla görün (`onizle.py tr`).
+1. Kılavuzu, sözlüğü ve Türkçe metnin tamamını okuyun. Kitabı tasarımıyla görün.
 2. Baştan sona **tek bir kalemden** çıkmış gibi, bölüm bölüm çevirin. Her bölümde denetleyiciyi çalıştırıp kaydedin.
 3. Çeviri bitince bağımsız gözle üç okuma yapılır: Türkçesiyle satır satır karşılaştırma (anlam, sayı, eksik), yalnız çeviriyi okuyan ana dil editörü (akıcılık, doğallık, dil bilgisi), terim ve üslup birliği.
 4. Bulgular düzeltilir, denetleyici bütün kitapta 0 hata ve 0 uyarı verir.
