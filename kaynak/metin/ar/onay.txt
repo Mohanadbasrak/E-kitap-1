@@ -19,3 +19,5 @@ b10-096 · "بقاعدته" iyelikli biçim, terim aynı
 ekler-133 · "بركة ذوبان الشمعة" tamlama, terim aynı
 program-not-jel · "نقطة وميضه" iyelikli biçim, terim aynı
 b09-056 · "2 katı" Arapçada "ضعف" sözcüğüyle söylenir
+b08-148 · sıra sayısı sözcükle yazıldı ("الدورة الرابعة")
+b08-172 · sıra sayıları sözcükle yazıldı ("الثالث أو الرابع")
