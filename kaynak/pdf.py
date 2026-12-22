@@ -3,10 +3,11 @@
 """Kitabın PDF'ini üretir ve baskı sayfalarını ölçer. Playwright (node) ve pypdf gerekir.
 
   python3 kaynak/pdf.py en --cikti kitap-en.pdf   index.html'den İngilizce PDF
-  python3 kaynak/pdf.py ar --olc                  bölümlerin sayfa numaralarını sayfalar.json'a yazar
+  python3 kaynak/pdf.py ar --olc                  neredeyse boş kalan sayfaları giderir, sayfa numaralarını yazar
   python3 kaynak/pdf.py tr --denetle              sayfa numaralarını ve boş kalan sayfaları denetler
 
-İçindekiler sayfasındaki numaralar sayfalar.json'dan gelir. Metin değişince: derle.py → pdf.py --olc → derle.py → pdf.py --denetle.
+İçindekiler sayfasındaki numaralar sayfalar.json'dan, sıkı dizilen bölümler baski.json'dan gelir.
+Metin değişince: derle.py → pdf.py --olc → derle.py → pdf.py --denetle.
 """
 import argparse, base64, io, json, os, re, subprocess, sys, tempfile
 
@@ -24,6 +25,19 @@ ANAHTAR = {
 }
 
 
+def ayar(ad):
+    with open(os.path.join(KOK, ad), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def ayar_yaz(ad, dil, deger):
+    """Yalnız bir dilin ayarını değiştirir; diller aynı anda ölçülebilir."""
+    a = ayar(ad)
+    a[dil] = deger
+    with open(os.path.join(KOK, ad), 'w', encoding='utf-8') as f:
+        f.write(json.dumps({d: a[d] for d in DILLER if d in a}, ensure_ascii=False, indent=1) + '\n')
+
+
 def jpeg_yap(kitap, kalite=86):
     """PDF küçük kalsın diye gömülü WebP fotoğrafları aynı çözünürlükte JPEG'e çevirir."""
     from PIL import Image
@@ -36,12 +50,12 @@ def jpeg_yap(kitap, kalite=86):
     return re.sub(r'data:image/webp;base64,([A-Za-z0-9+/=]+)', cevir, kitap)
 
 
-def bas(kitap, dil, klasor):
+def bas(kitap, dil, klasor, sik=None):
     """Tarayıcıda PDF'e basar; (PdfReader, başlık listesi, ham yol) döndürür."""
     html, ham, js = (os.path.join(klasor, ad) for ad in ('kitap.html', 'ham.pdf', 'basliklar.json'))
     with open(html, 'w', encoding='utf-8') as f:
         f.write(kitap)
-    subprocess.run(['node', os.path.join(KOK, 'pdf.js'), html, dil, ham, js], check=True)
+    subprocess.run(['node', os.path.join(KOK, 'pdf.js'), html, dil, ham, js] + ([json.dumps(sik)] if sik is not None else []), check=True)
     with open(js, encoding='utf-8') as f:
         veri = json.load(f)
     if veri['hatalar']:
@@ -93,6 +107,28 @@ def doluluk(ham, sayfa_sayisi):
     return sonuc
 
 
+AZ = .28            # bir sayfa bundan az doluysa boş kalmış sayılır
+
+
+def sikistir(kitap, dil, klasor, sik):
+    """Son sayfası neredeyse boş kalan bölümleri sıkı dizer: önce "tight", yetmezse "tighter"."""
+    for _ in range(4):
+        r, basliklar, ham = bas(kitap, dil, klasor, sik)
+        bolum = bolum_sayfalari(basliklar)
+        d, ilk = doluluk(ham, len(r.pages)), sorted((s, k) for k, s in bolum.items())
+        ilk.append((len(r.pages), ''))
+        kalan = {k: d[ilk[i + 1][0] - 2] for i, (s, k) in enumerate(ilk[:-1]) if ilk[i + 1][0] - 1 > s and d[ilk[i + 1][0] - 2] < AZ}
+        yeni = dict(sik)
+        for k in kalan:
+            if k.startswith(('b', 'ekler')) and sik.get(k) != 'tighter':
+                yeni[k] = 'tighter' if sik.get(k) == 'tight' else 'tight'
+        print('  %d sayfa · son sayfası az dolu: %s' % (len(r.pages), ', '.join('%s (%%%d)' % (k, v * 100) for k, v in kalan.items()) or 'yok'))
+        if yeni == sik:
+            break
+        sik = yeni
+    return sik
+
+
 def yer_imleri(r, basliklar, dil):
     """Temiz yer imleri ve belge bilgisi."""
     metin = {k: GIZLI.sub('', duz(v)) for k, v in dil_oku(dil).items()}
@@ -121,6 +157,7 @@ def yer_imleri(r, basliklar, dil):
         elif h['recete'] and '/' in h['recete']:
             w.add_outline_item('%s · %s' % (h['recete'].split('/')[0].strip(), h['metin']), h['sayfa'], parent=alt or bolum)
             sayac[2] += 1
+    w.pdf_header = '%PDF-1.7'
     w.page_mode = '/UseOutlines'
     w.add_metadata({'/Title': metin['program-kosu'], '/Author': 'Cage Art Studio', '/Subject': metin['program-paylasim'],
                     '/Keywords': ANAHTAR[dil], '/Creator': 'Cage Art Studio'})
@@ -135,27 +172,26 @@ def main():
     a.add_argument('dil', choices=DILLER)
     a.add_argument('--html', default=os.path.join(DEPO, 'index.html'))
     a.add_argument('--cikti', help='PDF bu dosyaya yazılır')
-    a.add_argument('--olc', action='store_true', help='sayfa numaralarını sayfalar.json\'a yaz')
+    a.add_argument('--olc', action='store_true', help='boş kalan sayfaları gider, sayfa numaralarını sayfalar.json\'a yaz')
     a.add_argument('--denetle', action='store_true', help='numaraları ve boş kalan sayfaları denetle')
     s = a.parse_args()
     with open(s.html, encoding='utf-8') as f:
         kitap = f.read()
     with tempfile.TemporaryDirectory() as t:
-        r, basliklar, ham = bas(jpeg_yap(kitap) if s.cikti else kitap, s.dil, t)
-        olculen, yol = bolum_sayfalari(basliklar), os.path.join(KOK, 'sayfalar.json')
-        with open(yol, encoding='utf-8') as f:
-            sayfalar = json.load(f)
-        kayitli = sayfalar.get(s.dil, {})
+        sik = None
+        if s.olc:
+            sik = sikistir(kitap, s.dil, t, ayar('baski.json').get(s.dil, {}))
+            ayar_yaz('baski.json', s.dil, dict(sorted(sik.items())))
+        r, basliklar, ham = bas(jpeg_yap(kitap) if s.cikti else kitap, s.dil, t, sik)
+        olculen, kayitli = bolum_sayfalari(basliklar), ayar('sayfalar.json').get(s.dil, {})
         print('%s: %d sayfa · numaralar %s' % (s.dil, len(r.pages), 'güncel' if kayitli == olculen else 'DEĞİŞTİ'))
         if kayitli != olculen:
             print('  ' + ' '.join('%s:%s→%s' % (k, kayitli.get(k, '–'), v) for k, v in olculen.items() if kayitli.get(k) != v))
         if s.olc:
-            sayfalar[s.dil] = olculen
-            with open(yol, 'w', encoding='utf-8') as f:
-                json.dump({d: sayfalar[d] for d in DILLER if d in sayfalar}, f, ensure_ascii=False, indent=1)
+            ayar_yaz('sayfalar.json', s.dil, olculen)
         if s.denetle:
             bas_sayfa = {v - 1: k for k, v in olculen.items()}
-            az = [(i + 1, round(d * 100)) for i, d in enumerate(doluluk(ham, len(r.pages))) if d < .28 and 0 < i < len(r.pages) - 1]
+            az = [(i + 1, round(d * 100)) for i, d in enumerate(doluluk(ham, len(r.pages))) if d < AZ and 0 < i < len(r.pages) - 1]
             print('  yüzde 28\'den az dolu sayfalar: ' + (', '.join('s.%d (%%%d)%s' % (n, d, ' ← sonraki: ' + bas_sayfa[n] if n in bas_sayfa else '') for n, d in az) or 'yok'))
         if s.cikti:
             w, sayac = yer_imleri(r, basliklar, s.dil)

@@ -1,10 +1,10 @@
 /* pdf.py'nin tarayıcı adımı: kitabı bir dilde açar, A4 PDF'e basar ve başlık listesini JSON olarak yazar.
-   node pdf.js <kitap.html> <dil> <ham.pdf> <basliklar.json> */
+   node pdf.js <kitap.html> <dil> <ham.pdf> <basliklar.json> ['{"b03":"tight"}'] */
 const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs');
 
 (async () => {
-  const [, , dosya, dil, hamPdf, json] = process.argv;
+  const [, , dosya, dil, hamPdf, json, sik] = process.argv;
   const tarayici = await chromium.launch();
   const sayfa = await tarayici.newPage();
   const hatalar = [];
@@ -16,6 +16,7 @@ const path = require('path'), fs = require('fs');
     await document.fonts.ready;
     await Promise.all([...document.images].map(g => g.decode().catch(() => {})));
   });
+  if (sik) await sayfa.evaluate(s => document.querySelectorAll('article.chapter').forEach(b => { b.className = ('chapter ' + (s[b.id] || '')).trim(); }), JSON.parse(sik));
   await sayfa.waitForTimeout(400);
 
   // Baskıda görünen bütün başlıklar, sayfadaki sırasıyla. Chromium'un PDF yer imleri de aynı sıradadır.

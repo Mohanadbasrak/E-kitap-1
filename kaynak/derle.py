@@ -45,9 +45,13 @@ def program(metin, dil):
     }
 
 
-def govde_kur(iskelet, metin, dil, sayfa, diller, eksik):
-    """Bir dilin sayfa gövdesi."""
+def govde_kur(iskelet, metin, dil, sayfa, sik, diller, eksik):
+    """Bir dilin sayfa gövdesi. sik: baskıda sıkı dizilen bölümler (son sayfası neredeyse boş kalmasın diye)."""
     g = yerlestir(iskelet, metin, sayfa, eksik, dil)
+    for bolum, sinif in sik.items():
+        g, n = re.subn(r'<article class="chapter" id="%s"' % bolum, '<article class="chapter %s" id="%s"' % (sinif, bolum), g)
+        if n != 1:
+            raise SystemExit('baski.json: %s bölümü iskelette yok' % bolum)
     g = sozluk_sirala(g, dil)
     if dil == 'ar':
         g = aynala(g)
@@ -85,14 +89,14 @@ def kur(diller=DILLER, eksik_tr=False, uyar=lambda s: print(s, file=sys.stderr))
             m = dict(m, **{k: tr[k] for k in yok})
         metinler[d], eksikler[d] = m, []
 
-    iskelet, sayfalar = al('iskelet.html'), json.loads(al('sayfalar.json'))
+    iskelet, sayfalar, sik = al('iskelet.html'), json.loads(al('sayfalar.json')), json.loads(al('baski.json'))
     ikon = re.search(r'<!-- ===== İKON SETİ ===== -->.*?</svg>\s*', iskelet, re.S)
     govde = iskelet.replace(ikon.group(0), '')
     kok = {}
     for d in diller:
         if d not in sayfalar:
             uyar('%s: sayfalar.json içinde baskı sayfa numaraları yok' % d)
-        kok[d] = govde_kur(govde, metinler[d], d, sayfalar.get(d), diller, eksikler[d])
+        kok[d] = govde_kur(govde, metinler[d], d, sayfalar.get(d), sik.get(d, {}), diller, eksikler[d])
         if eksikler[d]:
             raise SystemExit('%s: iskeletin istediği girdi yok: %s' % (d, ', '.join(eksikler[d][:8])))
 

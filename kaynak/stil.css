@@ -469,7 +469,7 @@ details.prob.hide{display:none}
   figure.portrait{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}
   figure.portrait img{max-height:80mm;width:auto}
   figure.portrait figcaption{max-width:62mm;margin-left:auto;margin-right:auto}
-  .chapter.tight figure.portrait img{max-height:70mm}
+  .chapter:is(.tight,.tighter) figure.portrait img{max-height:70mm}
   .chapter.tighter figure.portrait img{max-height:60mm}
   #onsoz p,#onsoz li{line-height:1.5}
   #onsoz .lead{margin-bottom:3mm}
@@ -506,16 +506,20 @@ details.prob.hide{display:none}
   .recipe .rb ol li{font-size:8.4pt;line-height:1.45;margin-bottom:2pt}
   .recipe .secret{font-size:8.2pt;line-height:1.45;padding:5pt 8pt;margin-top:5pt}
   .calc{border-width:1pt}
-  .chapter.tight > .wrap > section{padding-top:4mm}
-  .chapter.tight > .wrap > section + section{margin-top:3mm}
-  .chapter.tight figure img{max-height:66mm}
-  .chapter.tight p,.chapter.tight li{line-height:1.45}
-  .chapter.tight .box,.chapter.tight .formula{margin:3.5mm 0}
-  .chapter.tight ol.steps > li{padding-bottom:5pt}
+  .chapter:is(.tight,.tighter) > .wrap > section{padding-top:4mm}
+  .chapter:is(.tight,.tighter) > .wrap > section + section{margin-top:3mm}
+  .chapter:is(.tight,.tighter) figure img{max-height:66mm}
+  .chapter:is(.tight,.tighter) :is(p,li){line-height:1.45}
+  .chapter:is(.tight,.tighter) :is(.box,.formula){margin:3.5mm 0}
+  .chapter:is(.tight,.tighter) ol.steps > li{padding-bottom:5pt}
   .chapter.tighter figure img{max-height:56mm}
   .chapter.tighter p,.chapter.tighter li{line-height:1.4}
   .chapter.tighter .cards{gap:4pt}
   .chapter.tighter .card{padding:8pt}
+  .chapter.tighter :is(th,td){padding:3.4pt 7pt}
+  .chapter.tighter .gloss div{padding:6pt 0}
+  .chapter.tighter details.prob summary{padding:6pt 12pt}
+  .chapter.tighter .pbx{padding:4.5pt 9pt;margin-top:4pt}
   .closing{page:cover;break-before:page;height:297mm;width:210mm;display:flex;align-items:center;border:0;margin:0;padding:0 20mm}
   .closing .wrap{width:100%}
 }
@@ -586,5 +590,7 @@ html[lang="ar"] :is(.stat .v,.calc .out output){line-height:1.35;margin-block:5p
   html[lang="ar"] .recipe .secret{font-size:8.6pt;line-height:1.6}
   html[lang="ar"] :is(.recipe .rno,.recipe .tags span){font-size:7.4pt}
   html[lang="ar"] table{font-size:8.8pt}
+  html[lang="ar"] .chapter.tight :is(p,li){line-height:1.5}
+  html[lang="ar"] .chapter.tighter :is(p,li){line-height:1.45}
   html[lang="ar"] .toc .subs{font-size:7.8pt;line-height:1.55}
 }
