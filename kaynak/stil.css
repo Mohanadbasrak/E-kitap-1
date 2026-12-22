@@ -540,8 +540,9 @@ details.prob.hide{display:none}
   .recipe h4{font-size:16pt;margin:3pt 0 5pt}
   .recipe .tags span{font-size:6.8pt;padding:1.5pt 6pt}
   .recipe .spec,.recipe .rb{grid-column:1/-1}
-  .recipe .spec{grid-template-columns:repeat(4,1fr);margin-top:6pt}
+  .recipe .spec{grid-template-columns:repeat(4,1fr);gap:0;background:none;margin-top:6pt}
   .recipe .spec div{padding:5pt 8pt}
+  .recipe .spec div + div{border-inline-start:1px solid var(--line)}   /* 1 px boşluk baskıda yuvarlanıp kayboluyordu */
   .recipe .spec span{font-size:6.4pt}
   .recipe .spec b{font-size:8pt;line-height:1.3}
   .recipe .rb{padding:6pt 10pt 8pt}
