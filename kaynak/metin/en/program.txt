@@ -2,7 +2,7 @@
 Candle Making — From Scratch to Art · Cage Art Studio
 
 === program-aciklama · arama motorlarında görünen açıklama · en çok ~170 karakter
-Cage Art Studio's guide to candles from scratch: wax, wicks, scent, silicone molds, measuring charts, troubleshooting, recipes, and your first sale. Version 2.0.0.
+Cage Art Studio's guide to making candles from scratch: wax, wicks, scent, silicone molds, measuring charts, troubleshooting, recipes, and your first sale. Version 2.0.0.
 
 === program-paylasim · bağlantı paylaşıldığında görünen açıklama
 A from-scratch guide to making and selling candles: from materials to molds, from measuring to your first sale, in one book.
@@ -47,13 +47,13 @@ a tiny bit
 85–95 °C
 
 === program-not-kalip · hesaplayıcı notu: silikon kalıp mumu
-Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. For molded candles, 6–8% fragrance oil is enough. Demolding usually takes 3–5 hours (depending on the mold's size); wait at least 24 hours before burning.
+Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. For molded candles, 6–8% fragrance oil is enough. Candles are usually ready to demold in 3–5 hours (depending on the mold's size); wait at least 24 hours before burning.
 
 === program-not-kap · hesaplayıcı notu: kap içi mum
-Golden Soya Wax is heated to 80–85 °C and poured into jars at 55–60 °C. Its maximum fragrance load is 8% on average. Wait at least 24 hours before burning; for the strongest scent, 1–2 weeks.
+Golden Soya Wax is heated to 80–85 °C and poured into jars at 55–60 °C. Its maximum fragrance load is about 8%. Wait at least 24 hours before burning; for the strongest scent, 1–2 weeks.
 
 === program-not-parafin · hesaplayıcı notu: parafin; {par} ve {st} yerine hesaplanan gram gelir
-Paraffin {par} g + stearic acid {st} g (10% of the paraffin). Heat to 85–88 °C and don't go above 93 °C. Paraffin wax pellets are poured at ~70 °C, pillar candles at 77–82 °C. For pillars, 4–6% fragrance oil.
+Paraffin {par} g + stearic acid {st} g (10% of the paraffin). Heat to 85–88 °C and don't go above 93 °C. Paraffin wax pellets are normally poured at ~70 °C, but pillar candles need 77–82 °C. For pillars, 4–6% fragrance oil.
 
 === program-not-melt · hesaplayıcı notu: wax melt
 For wax melts, use Pillar Soy Wax and 9–10% fragrance oil. Cure for at least 24 hours before use, or 1–2 weeks for the strongest scent.

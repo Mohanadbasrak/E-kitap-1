@@ -8,7 +8,7 @@ Recipe Collection
 Sixteen <em>signature</em> recipes
 
 === b10-004 · bölüm girişi
-Everything you've learned comes together here. Each recipe is complete and ready to follow, using Cage Art Studio products: the scent formula, the weights, the dye, the wick, and the secret of that particular candle.
+Everything you've learned comes together here. Each recipe is complete and ready to follow, using Cage Art Studio products: the scent blend, the weights, the dye, the wick, and the secret of that particular candle.
 
 === b10-005 · madde
 7 jar and glass recipes, 9 silicone mold recipes.
@@ -20,7 +20,7 @@ Weights are calculated from the total capacity for the quantity given in the Con
 For molded candles, melt 10% extra wax for the second pour.
 
 === b10-008 · numara
-Read
+Read first
 
 === b10-009 · numara
 Jar
@@ -62,7 +62,7 @@ Weights are calculated from the total capacity for <strong>the quantity given in
 For molded candles, melt <strong>10% extra</strong> wax for the second pour, and add fragrance oil to all of the melted wax at the same load.
 
 === b10-022 · madde
-Percentages in the scent formulas are shares of the total fragrance oil.
+Percentages in the scent blends are shares of the total fragrance oil.
 
 === b10-023 · madde
 For dye, "a few granules" means about 0.05–0.1 g. Always do the white plate test.
@@ -74,7 +74,7 @@ Silicone molds take pre-waxed thin wick; jars take pre-tabbed cotton or wooden w
 Jar
 
 === b10-026 · ALT BAŞLIK
-Container candle <em>recipes</em>
+<em>Container candle</em> recipes
 
 === b10-027 · fotoğraf açıklaması
 Cream-colored soy candle in an amber jar
@@ -122,16 +122,16 @@ Wick · Dye
 12 cm pre-tabbed · no dye
 
 === b10-042 · madde
-Follow the standard jar steps; the scent formula is Vanilla 70%, Coffee 30%.
+Follow the standard jar steps. Scent blend: 70% Vanilla, 30% Coffee.
 
 === b10-043 · madde
 Skip the dye: the amber glass gives soy's off-white a warm tone.
 
 === b10-044 · madde
-On the first burn, burn it for about 3 hours (7 cm diameter).
+Let the first burn run for about 3 hours (7 cm diameter).
 
 === b10-045 · reçete püf noktası
-<b>The secret:</b> Vanilla darkens over time. Amber glass and an undyed cream base make that change look natural; in a white candle, it looks like yellowing.
+<b>The secret:</b> Vanilla darkens a candle's color over time. Amber glass and an undyed cream base make that change look natural; in a white candle, it looks like yellowing.
 
 === b10-046 · reçete numarası
 Recipe 02 / 16
@@ -167,7 +167,7 @@ Rose 6.9 g · Jasmine 2.9 g
 Start with a few pink granules; you're aiming for a pastel shade.
 
 === b10-057 · madde
-The scent formula is Rose 70%, Jasmine 30%. Pour with the standard jar steps.
+Scent blend: 70% Rose, 30% Jasmine. Pour with the standard jar steps.
 
 === b10-058 · reçete püf noktası
 <b>The secret:</b> Delicate floral scents are loveliest when they're light; 7% is enough. For engagement gifts, finish with a ribbon and a name card.
@@ -197,7 +197,7 @@ Coffee 8.9 g · Vanilla 2.2 g
 A little brown dye gives a deep shade; start with a few granules.
 
 === b10-067 · madde
-The scent formula is Coffee 80%, Vanilla 20%.
+Scent blend: 80% Coffee, 20% Vanilla.
 
 === b10-068 · reçete püf noktası
 <b>The secret:</b> The Teachers' Day favorite. Write on the card: "Your dedication lights our way. We're so lucky to have you."
@@ -230,7 +230,7 @@ Lavender 11.8 g · Bergamot 7.9 g
 Set the four jars side by side and center the wicks.
 
 === b10-078 · madde
-Melt and color the wax as a single batch; the scent formula is Lavender 60%, Bergamot 40%.
+Melt and color the wax as a single batch. Scent blend: 60% Lavender, 40% Bergamot.
 
 === b10-079 · madde
 Fill the jars one after another to the same level, and leave space between them as they cool.
@@ -260,10 +260,10 @@ Mango 7.8 g · Green Apple 3.3 g
 Add a single orange granule to the yellow for the color of ripe mango.
 
 === b10-088 · madde
-The scent formula is Mango 70%, Green Apple 30%.
+Scent blend: 70% Mango, 30% Green Apple.
 
 === b10-089 · reçete püf noktası
-<b>The secret:</b> Fresh scents carry beautifully in large spaces. For summer weddings, present it with a turquoise ribbon.
+<b>The secret:</b> Fresh scents carry beautifully in large spaces. For summer weddings, finish it with a turquoise ribbon.
 
 === b10-090 · reçete numarası
 Recipe 06 / 16
@@ -290,7 +290,7 @@ Stick the wooden wick, with its tab, in the exact center of the glass.
 Pour with the standard jar steps; aim for a light, fresh green.
 
 === b10-098 · madde
-Leave the wick tip at 3–5 mm before burning.
+Trim the wick tip to 3–5 mm before burning.
 
 === b10-099 · reçete püf noktası
 <b>The secret:</b> A wooden wick adds a gentle crackle and a natural look to the freshness of apple. Let a candle with a wooden wick cure a little longer before you test it; the pool may take 2–3 hours to reach the edge.
@@ -314,7 +314,7 @@ Apple Cinnamon 8.4 g · Ginger 3.5 g · Vanilla 2.1 g
 Add one or two brown granules to the red for a burgundy shade.
 
 === b10-106 · madde
-The scent formula is Apple Cinnamon 60%, Ginger 25%, Vanilla 15%.
+Scent blend: 60% Apple Cinnamon, 25% Ginger, 15% Vanilla.
 
 === b10-107 · madde
 Dark color strains the wick: watch the flame and the pool closely in the burn test.
@@ -326,7 +326,7 @@ Dark color strains the wick: watch the flame and the pool closely in the burn te
 Mold
 
 === b10-110 · ALT BAŞLIK
-Silicone mold <em>recipes</em>
+<em>Silicone mold</em> recipes
 
 === b10-111 · fotoğraf açıklaması
 Dark green molded candle with a wavy shape
@@ -362,7 +362,7 @@ Pre-waxed thin wick · green + one granule of brown
 Add a single brown granule to the green for a dark forest green.
 
 === b10-122 · madde
-The scent formula is Green Tea 60%, Sandalwood 40%.
+Scent blend: 60% Green Tea, 40% Sandalwood.
 
 === b10-123 · madde
 Pour with the standard mold steps; melt 10% extra for the second pour.
@@ -395,10 +395,10 @@ Pre-waxed thin wick · pink + one granule of red
 Add one red granule to the pink base for a livelier shade.
 
 === b10-133 · madde
-The scent formula is Strawberry 70%, Vanilla 30%.
+Scent blend: 70% Strawberry, 30% Vanilla.
 
 === b10-134 · madde
-Present two hearts in one box: for Valentine's Day, pour by January 31.
+Pack two hearts in one box. For Valentine's Day, pour by January 31.
 
 === b10-135 · reçete püf noktası
 <b>The secret:</b> Strawberry can be sharp on its own; vanilla rounds it out. The heart's pointed tip snaps while it's warm: wait for the three signs.
@@ -512,7 +512,7 @@ Sandalwood 32 g (35 g with the extra)
 Pouring 12 candles in a single mold takes a long time; if you can, work in rounds with several Mini Bubble molds.
 
 === b10-172 · madde
-Pour by November 10 and pack on November 20–23, in clear or kraft boxes.
+For Teachers' Day in Türkiye (November 24), pour by November 10 and pack November 20–23, in clear or kraft boxes.
 
 === b10-173 · reçete püf noktası
 <b>The secret:</b> Let everyone in the class choose a bubble and let the children write the card; leave melting, fragrance oil, and pouring to an adult. A light scent (6%) is ideal for a teacher's desk.
@@ -560,7 +560,7 @@ Recipe 14 / 16
 Christmas <em>Tree</em>
 
 === b10-188 · reçete etiketi
-New Year's
+Holidays
 
 === b10-189 · reçete etiketi
 Citrus and spice
@@ -578,7 +578,7 @@ Mandarin 7 g · Ginger 5 g (with 10% extra: 7.7 + 5.1 g)
 Thin wick · green + one granule of brown
 
 === b10-194 · madde
-Open the wick hole with a thick needle, without forcing it. Thread the wick, center it with the holder, and tape the outside.
+Open the wick hole with a thick needle, without forcing it. Thread the wick, center it with the holder, and tape the outside end.
 
 === b10-195 · madde
 Use a few green granules and one brown for a dark green; check it on a white plate.
@@ -623,16 +623,16 @@ None · unscented for the dinner table
 Thin wick · white or burgundy
 
 === b10-209 · madde
-Taper M1 comes slit: don't cut it. Before pouring, wrap it tightly along the slit with rubber bands or packing tape.
+Taper Candle Mold M1 comes slit: don't cut it. Before pouring, wrap rubber bands or packing tape tightly around it along the full length of the slit.
 
 === b10-210 · madde
 Stand the mold upright in a glass; pull the wick taut and center it.
 
 === b10-211 · madde
-Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold), and tap the mold. When the candle is ready, take off the wrapping, ease the slit open, and peel off the mold.
+Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold), and tap the mold. When the candle is ready, take off the bands or tape, ease the slit open, and peel off the mold.
 
 === b10-212 · reçete püf noktası
-<b>The secret:</b> At the dinner table, scent competes with the smell of the food, so tapers are poured unscented. A white and a burgundy one together suit any table.
+<b>The secret:</b> At the dinner table, scent competes with the smell of the food, so we pour our tapers unscented. A white one and a burgundy one together suit any table.
 
 === b10-213 · reçete numarası
 Recipe 16 / 16
@@ -665,7 +665,7 @@ No wick · purple, a few granules (pastel lilac)
 6 × 47 g = 282 g in total; for 10%, 282 ÷ 1.10 = 256.4 g wax, 25.6 g fragrance oil.
 
 === b10-223 · madde
-Heat to 80–85 °C and add the dye. Take it off the heat and stir in the fragrance oil for 1–2 min. Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold).
+Heat to 80–85 °C and add the dye. Take it off the heat and stir in the fragrance oil for 1–2 minutes. Pour in a thin stream, usually at 55–65 °C (up to 70 °C if the room is cold).
 
 === b10-224 · madde
 Once they've set, flex the mold from the edge and take them out. Cure in a closed box for at least 24 hours, or 1–2 weeks for the best scent.

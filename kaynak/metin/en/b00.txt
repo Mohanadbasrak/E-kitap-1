@@ -17,7 +17,7 @@ What burns in a candle is wax vapor; the wick draws liquid wax up to the flame b
 A good candle depends on the balance between wax, wick, and fragrance load.
 
 === b00-007 · madde
-Never melt wax directly over a flame, and never pour water on burning wax.
+Never melt wax over direct heat, and never pour water on burning wax.
 
 === b00-008 · madde
 There are three ways to begin: molded candles, jar candles, and gift candles.
@@ -26,7 +26,7 @@ There are three ways to begin: molded candles, jar candles, and gift candles.
 <em>Who</em> is this book for?
 
 === b00-010 · paragraf
-We wrote this guide for anyone <strong>starting from scratch</strong>. But "beginner" doesn't mean "superficial." As you turn the pages, you'll see the path from hobby to steady production, and from there to a brand of your own, one step at a time.
+We wrote this guide for anyone <strong>starting from scratch</strong>. But "for beginners" doesn't mean "watered down." As you turn the pages, you'll see the path from hobby to regular production, and from there to a brand of your own, one step at a time.
 
 === b00-011 · kart başlığı
 First-time candle makers
@@ -35,16 +35,16 @@ First-time candle makers
 You'll learn which materials to buy, how to pour your first candle, and why each step is done the way it is.
 
 === b00-013 · kart başlığı
-Makers who've tried and weren't happy
+Makers who've tried and been disappointed
 
 === b00-014 · paragraf
-Candles that sink, soot, stick in the mold, or have no scent: you'll find the cause and apply the fix.
+Candles that sink, soot, stick in the mold, or have no scent: you'll find out why it happens and how to fix it.
 
 === b00-015 · kart başlığı
 Anyone making gifts or special-occasion candles
 
 === b00-016 · paragraf
-From choosing a mold to wrapping, you'll make gift candles entirely your own.
+From choosing the mold to wrapping the finished candle, you'll make gifts that are entirely your own.
 
 === b00-017 · kart başlığı
 Anyone thinking of selling
@@ -56,7 +56,7 @@ Costs, pricing, labels, quality control, and a first-sales plan will put your bu
 <em>How</em> does a candle burn?
 
 === b00-020 · paragraf
-When a candle burns, it isn't the wax itself that burns but its <strong>vapor</strong>. The heat of the flame melts the wax around the wick and forms a <strong>melt pool</strong>. Capillary action draws the liquid wax up through the fibers of the wick, where the flame turns it to vapor and burns it. The cycle continues until the wax runs out. Put the candle out, and the pool turns solid again. When a candle "gets smaller," this is where the wax has gone.
+When a candle burns, it isn't the wax itself that burns but its <strong>vapor</strong>. The heat of the flame melts the wax around the wick and forms a <strong>melt pool</strong>. Capillary action draws the liquid wax up through the fibers of the wick, where the flame turns it to vapor and burns it. The cycle continues until the wax runs out. Put the candle out, and the pool turns solid again. When a candle "gets smaller," it's because its wax has been used up this way.
 
 === b00-021 · ekran okuyucu etiketi
 Anatomy of a candle: flame, wick, melt pool, body of wax, container
@@ -77,7 +77,7 @@ Draws up wax by capillary action
 Melt pool
 
 === b00-027 · şema yazısı · Şekil 0.1 · en çok ~39 karakter
-Reaches the edge when all is well
+Reaches the edge in a healthy burn
 
 === b00-028 · şema yazısı · Şekil 0.1 · en çok ~28 karakter
 Body of wax
@@ -122,7 +122,7 @@ The engine
 Wick
 
 === b00-042 · paragraf
-It draws melted wax to the flame. Its thickness determines how wide the melt pool gets, how tall the flame stands, and how fast the candle burns.
+It draws melted wax to the flame. Its thickness decides how wide the melt pool gets, how tall the flame stands, and how fast the candle burns.
 
 === b00-043 · kart üst etiketi
 The load
@@ -137,13 +137,13 @@ The more fragrance oil and dye you add, the more the wick has to carry. "How muc
 The one-variable rule
 
 === b00-047 · paragraf
-When you're solving a problem, change only <strong>one</strong> thing at a time. If you change the wick, the fragrance load, and the temperature together, you'll never know which one worked. Take notes, change one variable, try again: mastery lives inside that loop.
+When you're solving a problem, change only <strong>one</strong> thing at a time. If you change the wick, the fragrance load, and the temperature together, you'll never know which one worked. Take notes, change one variable, try again. That loop is where mastery comes from.
 
 === b00-048 · ALT BAŞLIK
 <em>Safety</em> first
 
 === b00-049 · paragraf
-Making candles means working with hot wax. It isn't dangerous, but it doesn't forgive carelessness. Most guides leave safety for the end. We put it up front, because you'll be standing at the stove from day one.
+Making candles means working with hot wax. Handled with care, it isn't dangerous, but it doesn't forgive carelessness. Most guides leave safety for the end. We put it up front, because you'll be standing at the stove from day one.
 
 === b00-050 · fotoğraf açıklaması
 A safe candle-pouring station set up with a thermometer, heat-resistant gloves, and a fire blanket
@@ -152,10 +152,10 @@ A safe candle-pouring station set up with a thermometer, heat-resistant gloves, 
 <b>Figure 0.2</b> A safe setup: the temperature under control with a thermometer, heat-resistant gloves and a fire blanket within reach.
 
 === b00-052 · kart başlığı
-Never put wax straight on the heat
+Never melt wax over direct heat
 
 === b00-053 · paragraf
-Always melt it in a double boiler (over hot water) or in a wax melting pot with a thermostat. The water in a double boiler never goes above 100 °C, so the wax can't overheat out of control.
+Always melt it in a double boiler (over hot water) or in a Wax Melting Pot with a thermostat. The water in a double boiler never goes above 100 °C, so the wax can't overheat out of control.
 
 === b00-054 · kart başlığı
 Measure the temperature, don't guess
@@ -167,13 +167,13 @@ A digital thermometer is your most important safety tool. Overheated wax is dang
 Never pour water on burning wax
 
 === b00-057 · paragraf
-Burning wax behaves like a grease fire: water makes the flames bigger and sends them splattering. Turn off the heat and cover the pot with a lid or a fire blanket.
+Burning wax behaves like a grease fire: water makes the flames leap higher and sends burning wax splattering. Turn off the heat and cover the pot with a lid or a fire blanket.
 
 === b00-058 · kart başlığı
-Never leave wax alone on the heat
+Never walk away from wax on the heat
 
 === b00-059 · paragraf
-Melting wax and burning candles are never left unattended. No matter who's at the door, turn off the heat first.
+Never leave melting wax or a burning candle unattended. No matter who's at the door, turn off the heat first.
 
 === b00-060 · kart başlığı
 Air out the room
@@ -185,25 +185,25 @@ Keep a window open, especially when you're melting paraffin. Keep fragrance oil 
 Protect your hands and eyes
 
 === b00-063 · paragraf
-Wear heat-resistant gloves, an apron, closed shoes, and safety glasses against splashes. Weigh fragrance oil and dye in a separate cup, with gloves on.
+Wear heat-resistant gloves, an apron, closed-toe shoes, and safety glasses to guard against splashes. Weigh fragrance oil and dye in separate cups, with gloves on.
 
 === b00-064 · kart başlığı
 Keep children and pets away
 
 === b00-065 · paragraf
-They shouldn't enter the work area while you're pouring. Candle making kits aren't toys; children may take part only with an adult supervising.
+Keep them out of the work area while you're pouring. Candle-making kits aren't toys; children may take part only with an adult supervising.
 
 === b00-066 · kart başlığı
 Candle gear never goes back to the kitchen
 
 === b00-067 · paragraf
-Use your melting pot, stirrer, and molds only for candles. Our silicone molds aren't designed for food.
+Use your pouring pot, stirrer, and molds only for candles. Our silicone molds aren't designed for food.
 
 === b00-068 · kutu etiketi
-Caution: sinks and drains
+Caution · Sinks and drains
 
 === b00-069 · paragraf
-Never pour liquid wax or waxy water down the sink; it hardens in the pipe as it cools and blocks it. Wipe up residue with paper towels, and let leftover wax cool, then throw it away or save it for your next pour.
+Never pour liquid wax or waxy water down the sink; the wax hardens as it cools and clogs the pipe. Wipe up residue with paper towels, and let leftover wax cool, then throw it away or save it for your next pour.
 
 === b00-070 · ALT BAŞLIK
 Three <em>ways</em> to begin
@@ -251,19 +251,19 @@ Chapters 06, 09, and 10
 Cage Art Studio note · Ready-made sets
 
 === b00-085 · paragraf
-If you'd rather not choose materials one by one, start with a set that has everything you need for your first candle. All three of our sets include 1 kg of wax, a digital thermometer, a metal stirring rod, and 10 wooden wick holders.
+If you'd rather not choose materials one by one, start with a set that has everything that goes into your first candle. All three of our sets include 1 kg of wax, a digital thermometer, a metal stirring rod, and 10 wooden wick holders.
 
 === b00-086 · madde
-<strong>My First Candle Starter Set</strong>: a Mini Puffy Cloud silicone mold, 1 kg of Pillar Soy Wax, 10 m of pre-waxed thin wick, pink dye granules, and 50 ml of Lavender fragrance oil. Pouring the one mold again and again makes about 25 candles.
+<strong>My First Candle Starter Set</strong>: a Mini Puffy Cloud silicone mold, 1 kg of Pillar Soy Wax, 10 m of pre-waxed thin wick, pink dye granules, and 50 ml of Lavender fragrance oil. Keep refilling the one mold and you'll get about 25 candles.
 
 === b00-087 · madde
-<strong>Jar Candle Making Kit</strong>: 1 kg of Golden Soya Wax, 10 amber jars (100 cc) with black lids, 25 pre-tabbed wicks (8 cm), a wick stickers roll, 50 ml of Sandalwood fragrance oil, and 50 ml of Mandarin fragrance oil.
+<strong>Jar Candle Making Kit</strong>: 1 kg of Golden Soya Wax, 10 amber jars (100 cc) with black lids, 25 pre-tabbed wicks (8 cm), a roll of wick stickers, 50 ml of Sandalwood fragrance oil, and 50 ml of Mandarin fragrance oil.
 
 === b00-088 · madde
 <strong>Winter Candles Set</strong>: Pine Cone and Acorn silicone molds, 1 kg of Pillar Soy Wax, 10 m of wick, brown and green dye granules, and 50 ml of Apple Cinnamon fragrance oil.
 
 === b00-089 · küçük not
-The sets don't include a scale or a double boiler, so have those ready separately. This book comes free with every order.
+The sets don't include a scale or a double boiler, so you'll need to have those on hand. This book comes free with every order.
 
 === b00-090 · ALT BAŞLIK
 The <em>road</em> ahead
@@ -272,7 +272,7 @@ The <em>road</em> ahead
 Get to know your materials (01)
 
 === b00-092 · paragraf
-Waxes, wicks, fragrance oils, dyes, containers, and equipment. Shop knowing what you're choosing and why.
+Waxes, wicks, fragrance oils, dyes, containers, and equipment, so you can shop knowing what you're choosing and why.
 
 === b00-093 · adım/madde başlığı
 Pour your first candle (02)
@@ -302,10 +302,10 @@ Blending, color mixing, layers, marbling, bubbles, tapers, wax melts, and gel ca
 Solve problems, burn it right (07–08)
 
 === b00-102 · paragraf
-Symptom, cause, and fix; safe burning and burn tests.
+Tables of symptoms, causes, and fixes; safe burning and the burn test.
 
 === b00-103 · adım/madde başlığı
-Get ready to sell, and make more (09–10)
+Get ready to sell, and get making (09–10)
 
 === b00-104 · paragraf
 Costs, pricing, labels, packaging, and 16 complete recipes.

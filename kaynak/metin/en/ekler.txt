@@ -17,7 +17,7 @@ Workshop forms you can print and copy, and a glossary of the terms used througho
 Four printable workshop forms.
 
 === ekler-007 · madde
-A candle making glossary of 37 terms.
+A glossary of 37 candle-making terms.
 
 === ekler-008 · numara
 Appendix 1
@@ -32,7 +32,7 @@ Appendix 1
 Workshop <em>forms</em>
 
 === ekler-012 · paragraf
-The only way to remember, six months from now, the recipe that worked today is to have written it down. Print these forms on A4 (choose "Print A4 / PDF" in the Contents menu at the top) and fill them in with every pour.
+You won't remember today's winning recipe six months from now unless you write it down. Print these forms on A4 (choose "Print A4 / PDF" in the Contents menu at the top) and fill them in with every pour.
 
 === ekler-013 · form başlığı
 Form 1 · My own recipe
@@ -170,7 +170,7 @@ Per candle
 Wax
 
 === ekler-058 · hücre · sütun: Neyi kapsar?
-Grams used × price per kg
+Grams used ÷ 1,000 × price per kg
 
 === ekler-059 · hücre · sütun: Kalem
 Fragrance oil
@@ -188,7 +188,7 @@ Wick + sticker
 Container / mold share
 
 === ekler-064 · hücre · sütun: Neyi kapsar?
-Price of jar or mold ÷ number of pours
+Price of the jar, or price of the mold ÷ number of pours
 
 === ekler-065 · hücre · sütun: Kalem
 Dye, labels
@@ -206,7 +206,7 @@ Box, filler, card
 Energy and equipment
 
 === ekler-070 · hücre · sütun: Neyi kapsar?
-Electricity, share of thermometer and melting pot
+Electricity, share of thermometer and Wax Melting Pot
 
 === ekler-071 · hücre · sütun: Kalem
 Labor
@@ -227,13 +227,13 @@ Appendix 2
 Double boiler
 
 === ekler-077 · terim açıklaması
-A safe method that melts wax over hot water, with indirect heat instead of a direct flame.
+A safe way to melt wax: over hot water, using indirect heat instead of direct heat.
 
 === ekler-078 · terim
 Wax warmer
 
 === ekler-079 · terim açıklaması
-A dish that melts wax melts with a tealight or an electric heater and spreads their scent.
+A dish for wax melts: heated by a tealight or an electric heater, it melts the wax and spreads the scent.
 
 === ekler-080 · terim
 Wick tab
@@ -245,7 +245,7 @@ The metal base under a wick; holds it in place at the bottom of the container.
 CLP / SEA Regulation
 
 === ekler-083 · terim açıklaması
-The EU legislation on classifying and labeling chemicals, and Türkiye's regulation aligned with it; they determine allergen labels on scented candles.
+The EU rules on classifying and labeling chemicals, and Türkiye's regulation aligned with them. Together they determine the allergen labels on scented candles.
 
 === ekler-084 · terim
 Curing (cure time)
@@ -269,7 +269,7 @@ The layer of liquid wax on top of a burning candle. In a healthy candle, it reac
 Maximum fragrance load
 
 === ekler-091 · terim açıklaması
-The highest share of fragrance oil a wax can carry without sweating; for Golden Soya Wax, 8% on average.
+The highest share of fragrance oil a wax can carry without sweating; for Golden Soya Wax, about 8%.
 
 === ekler-092 · terim
 EUH208 · H317
@@ -320,10 +320,10 @@ Second pour
 A top-up pour to fill the sinkhole, with wax ~3 °C hotter than the first pour, up to the first level only.
 
 === ekler-108 · terim
-Gel candle
+Gel candle wax
 
 === ekler-109 · terim açıklaması
-A clear candle material made of mineral oil and polymer; used in thick glass.
+A clear candle material made from mineral oil and a polymer; used in thick glass.
 
 === ekler-110 · terim
 Slit mold
@@ -437,7 +437,7 @@ The material that is both the candle's body and its fuel: soy, paraffin, gel, an
 Wax melt
 
 === ekler-147 · terim açıklaması
-A wickless wax tablet that melts in a wax warmer and gives off scent.
+A small, wickless piece of scented wax that melts in a wax warmer and gives off scent.
 
 === ekler-148 · terim
 Burn test

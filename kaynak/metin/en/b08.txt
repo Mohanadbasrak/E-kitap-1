@@ -8,7 +8,7 @@ Use, Care & Burn Testing
 Burning a candle the <em>right</em> way
 
 === b08-004 · bölüm girişi
-Even a perfectly poured candle will tunnel, soot, and run out early if it's burned the wrong way. This chapter is for testing your own candles and for explaining proper use to your customers.
+Even a perfectly poured candle will tunnel, soot, and be gone too soon if it's burned the wrong way. Use this chapter to test your own candles and to show your customers how to burn them.
 
 === b08-005 · madde
 On the first burn, allow about 1 hour for every 2.5 cm of diameter.
@@ -20,13 +20,13 @@ Trim the wick to 0.5 cm before every burn; one burn lasts 4 hours at most.
 Never pour water on a burning candle; use a snuffer or dip the wick.
 
 === b08-008 · madde
-Stop burning a container candle at 1.3 cm of wax, and a molded candle at 5 cm from the base.
+Stop when 1.3 cm of wax is left in a container candle, or 5 cm at the base of a molded candle.
 
 === b08-009 · ALT BAŞLIK
 The first <em>burn</em>
 
 === b08-010 · paragraf
-On the first burn, the melt pool has to reach the edge of the candle. If it doesn't, the candle "remembers" that boundary, opens the same narrow pool every time, and tunnels. The practical rule: <strong>about 1 hour for every 2.5 cm of diameter.</strong>
+On the first burn, the melt pool has to reach the edge of the candle. If it doesn't, the candle "remembers" that boundary, opens the same narrow pool every time, and tunnels. The rule of thumb: <strong>about 1 hour for every 2.5 cm of diameter.</strong>
 
 === b08-011 · ekran okuyucu etiketi
 The first burn: the pool reaching the edge, and the memory ring
@@ -38,7 +38,7 @@ A good first burn
 pool reached the edge
 
 === b08-014 · şema yazısı · Şekil 8.1 · en çok ~54 karakter
-Too short a first burn
+First burn cut short
 
 === b08-015 · şema yazısı · Şekil 8.1 · en çok ~59 karakter
 the candle "remembers" this ring
@@ -110,16 +110,16 @@ Wide container
 Needs two wicks
 
 === b08-038 · tablo yazısı
-<b>Table 8.1</b> First burn time by diameter. If you don't have 2–4 hours that day, don't light the candle for the first time that day.
+<b>Table 8.1</b> First burn time by diameter. If you don't have 2–4 hours to spare, save the first burn for another day.
 
 === b08-039 · ara başlık
 Candles with wooden wicks
 
 === b08-040 · madde
-Leave the wick tip at 3–5 mm before lighting. Break off the charred end with your fingers or a paper napkin.
+Before lighting, trim the wick tip to 3–5 mm. Break off the charred end with your fingers or a paper napkin.
 
 === b08-041 · madde
-Hold the lighter sideways to the wick for a few seconds; a wooden wick takes a little longer to catch than a cotton one.
+Hold the lighter at an angle to the wick for a few seconds; a wooden wick takes a little longer to catch than a cotton one.
 
 === b08-042 · madde
 On the first burn, the pool can take 2–3 hours to reach the edge. A gentle crackle is normal.
@@ -152,7 +152,7 @@ Don't burn it for more than 4 hours at a time. Let it cool for at least 2 hours 
 Never leave a burning candle unattended. Put it out before you leave the room and before you go to sleep.
 
 === b08-052 · kart başlığı
-4 · A safe distance
+4 · At a safe distance
 
 === b08-053 · paragraf
 Keep it at least 30 cm from curtains, books, and anything flammable; leave about 8 cm between two candles.
@@ -164,13 +164,13 @@ Keep it at least 30 cm from curtains, books, and anything flammable; leave about
 Windows, doors, air conditioners, and fans make the flame flicker, soot, and burn to one side.
 
 === b08-056 · kart başlığı
-6 · Level, heat-resistant surface
+6 · On a level, heat-resistant surface
 
 === b08-057 · paragraf
 Burn molded candles on a candle plate. Container candles need a level surface too.
 
 === b08-058 · kart başlığı
-7 · Children and pets
+7 · Away from children and pets
 
 === b08-059 · paragraf
 Burn it out of their reach. Don't move the candle while there's melted wax in it.
@@ -203,10 +203,10 @@ level, heat-resistant surface · away from drafts
 then 2 hours to cool
 
 === b08-069 · şekil yazısı
-<b>Figure 8.3</b> Safe burning: at least 30 cm from anything flammable, about 8 cm between two candles, and 4 hours per burn at most.
+<b>Figure 8.3</b> Safe burning: at least 30 cm from anything flammable, about 8 cm between two candles, and no more than 4 hours per burn.
 
 === b08-070 · ALT BAŞLIK
-The <em>right</em> way to put it out
+Putting a candle <em>out</em>
 
 === b08-071 · fotoğraf açıklaması
 Candle being put out with a bell-shaped snuffer
@@ -242,13 +242,13 @@ A gentle breath
 Cup your hand behind the flame and blow softly. Blowing hard splatters wax.
 
 === b08-082 · kutu etiketi
-Never water
+Never use water
 
 === b08-083 · paragraf
-Don't pour water on a burning candle: hot wax splatters, and hot glass can crack from the sudden cooling. Pinching the wick out with your fingers isn't recommended either. Afterward, check that the ember is completely out, and don't move the candle until the wax has set. Once it's cool, trim the wick and remove the trimmings.
+Don't pour water on a burning candle: hot wax splatters, and hot glass can crack from the sudden cooling. Don't pinch the wick out with your fingers either. Afterward, check that the ember is completely out, and don't move the candle until the wax has set. Once it's cool, trim the wick and remove the trimmings.
 
 === b08-084 · ALT BAŞLIK
-<em>Rescuing</em> a tunnel
+<em>Rescuing</em> a tunneled candle
 
 === b08-085 · paragraf
 For a shallow tunnel, it's usually enough to let the next burn run until the pool reaches the edge (without going over 4 hours). For a deep tunnel, the foil method helps:
@@ -257,7 +257,7 @@ For a shallow tunnel, it's usually enough to let the next burn run until the poo
 Glass containers only
 
 === b08-087 · paragraf
-This method is for candles in glass containers, not molded candles. Foil makes the glass hotter than usual, so don't use it on glass that's thin, cracked, or not heat-resistant. Set the candle on a heat-resistant base, and stay beside it.
+This method is for candles in glass containers, not molded candles. Foil makes the glass hotter than usual, so don't use it on glass that's thin, cracked, or not heat-resistant. Set the candle on a heat-resistant plate, and stay beside it.
 
 === b08-088 · adım/madde başlığı
 Wrap the foil
@@ -266,10 +266,10 @@ Wrap the foil
 Wrap aluminum foil over the mouth of the container so it covers the wall of wax at the edge. Leave an opening in the middle, wide enough that the flame won't touch the foil.
 
 === b08-090 · adım/madde başlığı
-Burn it under watch
+Keep watch while it burns
 
 === b08-091 · paragraf
-Burn the candle for 1–2 hours, in full view. The foil reflects heat to the edges and melts the wall.
+Burn the candle for 1–2 hours, keeping it in sight the whole time. The foil reflects heat to the edges and melts the wall.
 
 === b08-092 · adım/madde başlığı
 Take it off
@@ -290,7 +290,7 @@ Container candle
 1.3 <small>cm</small>
 
 === b08-098 · sayı kartı: açıklama
-Stop burning when this much wax is left at the bottom; the glass gets too hot.
+Stop burning when this much wax is left at the bottom; any lower, and the glass gets too hot.
 
 === b08-099 · sayı kartı: etiket
 Molded / pillar candle
@@ -299,13 +299,13 @@ Molded / pillar candle
 5 <small>cm</small>
 
 === b08-101 · sayı kartı: açıklama
-Stop at 5 cm from the base. If a small figure can't respect that limit, present it as decorative.
+Stop when 5 cm is left at the base. If a figure is too small for that limit, sell or give it as a decorative piece only.
 
 === b08-102 · sayı kartı: etiket
 Painted figure
 
 === b08-103 · sayı kartı: değer
-Decor
+Display only
 
 === b08-104 · sayı kartı: açıklama
 Figures with pigment or decorations aren't for burning.
@@ -317,7 +317,7 @@ To clean an empty jar: let it cool to room temperature, check it for cracks, spo
 How do you get candle wax <em>out?</em>
 
 === b08-107 · paragraf
-The first step is always the same: put the candle out, wait for the wax to cool and harden completely, and lift off the solid part without scratching. Trying to wipe up hot wax spreads the stain.
+The first step is always the same: put the candle out, wait for the wax to cool and harden completely, and lift off the solid part without scratching the surface. Trying to wipe up hot wax spreads the stain.
 
 === b08-108 · sütun başlığı
 Surface
@@ -347,7 +347,7 @@ Follow the cleaning code on the upholstery.
 Wood
 
 === b08-117 · hücre · sütun: Yöntem
-Lift the wax with an edge that won't scratch, such as a plastic card; an iron or hot water isn't a general solution.
+Lift the wax with an edge that won't scratch, such as a plastic card. Don't count on an iron or hot water as a general fix.
 
 === b08-118 · hücre · sütun: Yüzey
 Marble
@@ -359,10 +359,10 @@ Use a stain remover made for stone.
 Colored wax, fragrance oil marks
 
 === b08-121 · hücre · sütun: Yöntem
-Heat can make the mark permanent. Use a stain remover that suits the care label, and keep the iron and the dryer away until the mark is gone.
+Heat can make the mark permanent. Use a stain remover that suits the care label, and keep the iron and the clothes dryer away until the mark is gone.
 
 === b08-122 · hücre · sütun: Yüzey
-Wax melting pot
+Wax Melting Pot
 
 === b08-123 · hücre · sütun: Yöntem
 Unplug it and don't put the body in water; wipe it with a paper towel while it's still warm.
@@ -404,13 +404,13 @@ Same recipe,
 three wick sizes.
 
 === b08-136 · şema yazısı · Şekil 8.5 · en çok ~23 karakter
-Burn 4 h, cool 5 h,
+Burn 4 hours, cool 5
 
 === b08-137 · şema yazısı · Şekil 8.5 · en çok ~21 karakter
-for 4 cycles.
+hours, for 4 cycles.
 
 === b08-138 · şekil yazısı
-<b>Figure 8.5</b> The burn test: pour three samples of the same recipe. The right wick is in the sample whose flame and pool match the measurements.
+<b>Figure 8.5</b> The burn test: pour three samples of the same recipe. The right wick is the one whose flame and pool match the measurements.
 
 === b08-139 · adım/madde başlığı
 Three wicks, one recipe
@@ -440,13 +440,13 @@ Every hour, note the height of the flame, the diameter and depth of the pool, an
 Cool and repeat
 
 === b08-148 · paragraf
-Cool for at least 5 hours, trim the wick, and burn again. Keep up the cycle until about 6 mm is left at the bottom (only for a test sample, under supervision and on a heat-resistant base; in normal use the limit is 1.3 cm). Don't decide before the 4th cycle.
+Cool for at least 5 hours, trim the wick, and burn again. Keep up the cycle until about 6 mm is left at the bottom (only for a test sample, under supervision and on a heat-resistant plate; in normal use the limit is 1.3 cm). Don't decide before the 4th cycle.
 
 === b08-149 · adım/madde başlığı
 Decide
 
 === b08-150 · paragraf
-Settle on the wick size first, then judge the hot throw. If the wax, fragrance oil, load, dye, or container changes, test again. In steady production, retest at least twice a year.
+Settle on the wick size first, then judge the hot throw. If the wax, fragrance oil, load, dye, or container changes, test again. If you make candles regularly, retest at least twice a year.
 
 === b08-151 · sütun başlığı
 Check
@@ -512,22 +512,22 @@ None
 Soot, constant smoke
 
 === b08-172 · tablo yazısı
-<b>Table 8.3</b> Judging the burn test. A thin ring left at the edge is acceptable if it melts by the 3rd or 4th burn. You'll find a test log form in the appendices.
+<b>Table 8.3</b> Judging the burn test. A thin ring left at the edge is acceptable if it melts by the 3rd or 4th burn. You'll find the burn test log in the appendices.
 
 === b08-173 · kutu etiketi
 Curing doesn't replace testing
 
 === b08-174 · paragraf
-Even a well-cured candle burns badly with the wrong wick. If the candle starts to run, tips over, or the flame grows out of control, stop the test immediately.
+Even a well-cured candle burns badly with the wrong wick. If wax starts running down the candle too early, if the candle tips over, or if the flame grows out of control, stop the test immediately.
 
 === b08-175 · ALT BAŞLIK
-A <em>care card</em> for your customer
+A <em>care card</em> for your customers
 
 === b08-176 · paragraf
-Add a short care card to every candle you sell or give. You can use the text below as it is:
+Add a short care card to every candle you sell or give. You can use the text below as is:
 
 === b08-177 · form başlığı
-To enjoy your candle for longer
+Enjoy your candle longer
 
 === b08-178 · paragraf
 <strong>First burn:</strong> Let it burn until the melt pool reaches the edge (about 1 hour for every 2.5 cm of diameter, 4 hours at most).
@@ -536,7 +536,7 @@ To enjoy your candle for longer
 <strong>Every burn:</strong> Trim the wick to 0.5 cm. Burn for 4 hours at most, and let it cool for 2 hours before lighting it again.
 
 === b08-180 · paragraf
-<strong>Safety:</strong> Never leave a burning candle out of your sight. Burn it on a level, heat-resistant surface, away from children, pets, and anything flammable. Keep it out of drafts. Don't put it out with water.
+<strong>Safety:</strong> Never leave a burning candle unattended. Burn it on a level, heat-resistant surface, away from children, pets, and anything flammable. Keep it out of drafts. Don't put it out with water.
 
 === b08-181 · paragraf
 <strong>The end:</strong> Stop burning a container candle when 1.3 cm of wax is left at the bottom, and a molded candle when 5 cm is left at the base. Burn molded candles on a heat-resistant plate. If there are decorations, remove them before burning.

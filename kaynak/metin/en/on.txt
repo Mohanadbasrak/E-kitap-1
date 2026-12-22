@@ -65,7 +65,7 @@ Workshop handbook · Make and sell candles from scratch
 Candle Making <em>From Scratch to Art</em>
 
 === on-023 · kapak alt yazısı
-From choosing materials to working with silicone molds, from measuring to troubleshooting, from your first candle to your first sale: everything you need, in one book.
+Choosing materials, using silicone molds, measuring, troubleshooting, and every step from your first candle to your first sale: everything you need, in one book.
 
 === on-024 · madde
 <b>11</b> chapters
@@ -104,7 +104,7 @@ About This Edition
 Candle Making <em>From Scratch to Art</em>
 
 === on-036 · giriş paragrafı
-A From-Scratch Guide to Making and Selling Candles: a hands-on handbook built on Cage Art Studio's workshop experience.
+A From-Scratch Guide to Making and Selling Candles: a practical handbook built on Cage Art Studio's workshop experience.
 
 === on-037 · terim
 Publisher
@@ -140,7 +140,7 @@ hello@cagearts.com · WhatsApp +90 850 309 45 24
 © 2026 Cage Art Studio. All rights reserved. No part of this book may be reproduced or distributed without the publisher's written permission.
 
 === on-048 · paragraf
-<strong>Disclaimer.</strong> This book is for information and education. Taking the necessary safety precautions when working with hot wax and open flame is the reader's responsibility. The temperatures, ratios, and times given here come from our work with Cage Art Studio products; for other brands, follow the manufacturer's technical information. On legal matters such as selling, labeling, and tax, rely on current regulations and consult a professional when needed.
+<strong>Disclaimer.</strong> This book is for information and education. Taking the necessary safety precautions when working with hot wax and open flame is the reader's responsibility. The temperatures, ratios, and times given here come from our work with Cage Art Studio products; for other brands, go by the manufacturer's specifications. On legal matters such as selling, labeling, and tax, rely on current regulations and consult a professional when needed.
 
 === on-049 · üst etiket
 Your roadmap
@@ -173,19 +173,19 @@ Preface
 A candle is <em>a moment</em>
 
 === on-059 · giriş paragrafı
-Candles are among humanity's oldest sources of light. But light is no longer the reason we burn them. We light a candle today to slow a moment down and give a room some soul.
+Candles are among humanity's oldest sources of light, but we no longer burn them to see by. Today we light a candle to slow down for a moment and give a room some soul.
 
 === on-060 · paragraf
-At Cage Art Studio, we make molds in our own workshop from first-grade, soft, clear silicone. Every day we melt wax, pour it, demold candles, and burn them, and along the way we've answered questions from thousands of customers. This book gathers those questions and their answers. We wrote it so you can skip the mistakes we've already seen and get it right the first time.
+At Cage Art Studio, we make molds in our own workshop from premium, soft, clear silicone. Every day we melt wax, pour it, demold candles, and burn them, and along the way we've answered questions from thousands of customers. This book gathers those questions and their answers. We wrote it so you can skip the mistakes we've already seen and get a good result on your first try.
 
 === on-061 · paragraf
 We don't just want to answer "How do you make a candle?" We also want to share the thinking behind hot wax, the right wick, and a balanced scent. A rule you memorize fades; a craft you understand stays with you for life. That's why every number here comes with a reason, and every step with a why.
 
 === on-062 · paragraf
-Maybe you opened this book for a hobby, or maybe you dream of building your own brand. Either way, everything you need is in these pages. You can pour your first candle, solve your problems, and make your first sale without turning to another source.
+Maybe you opened this book looking for a hobby, or maybe you dream of building your own brand. Either way, everything you need is in these pages. You can pour your first candle, fix what goes wrong, and make your first sale without turning to another source.
 
 === on-063 · kutu etiketi
-A small wish
+A word before you begin
 
 === on-064 · paragraf
 Your first candle may not be perfect, and it doesn't have to be. What matters is that you start, watch closely, and take notes. Every pour makes the next one better. Welcome.
@@ -197,7 +197,7 @@ Your first candle may not be perfect, and it doesn't have to be. What matters is
 How to use this book
 
 === on-067 · ALT BAŞLIK
-Read it through once, <em>then</em> keep it by your side
+Read it through once, then <em>keep it by your side</em>
 
 === on-068 · madde
 <strong>Go in order.</strong> The chapters build on each other: get to know your materials (01), pour your first candle (02), master the mold (03), then move on to measuring, scent, techniques, and selling.
@@ -206,7 +206,7 @@ Read it through once, <em>then</em> keep it by your side
 <strong>Save the Pocket Card.</strong> The numbers you'll reach for most often in the workshop are together on the next page. Take a screenshot, or print it and hang it by your workbench.
 
 === on-070 · madde
-<strong>If something goes wrong, go to 07.</strong> Look up the symptom in the Troubleshooting Atlas and you'll find the cause and the fix.
+<strong>If something goes wrong, turn to Chapter 07.</strong> Look up the symptom in the Troubleshooting Atlas and you'll find the cause and the fix.
 
 === on-071 · madde
 <strong>Use the calculators.</strong> When you're reading on a screen, the built-in calculators work out mold, fragrance, dye, and cost figures in seconds.
@@ -227,7 +227,7 @@ Safety risks, or mistakes that can ruin a candle. Don't skip these.
 Good to know
 
 === on-077 · paragraf
-The background to a topic: the answer to "why?"
+Background on a topic: the answer to "why?"
 
 === on-078 · paragraf
 Notes specific to our products and molds.
@@ -242,7 +242,7 @@ Pocket Card
 Key numbers <em>at a glance</em>
 
 === on-082 · giriş paragrafı
-The numbers you'll ask for most often in the workshop. You'll find the details and the reasons in the chapters.
+These are the numbers you'll need most often in the workshop. The details, and the reasons behind them, are in the chapters.
 
 === on-083 · sayı kartı: etiket
 Heating (soy)
@@ -278,7 +278,7 @@ Paraffin
 ~70 <small>°C</small>
 
 === on-094 · sayı kartı: açıklama
-For pouring paraffin wax pellets; 77–82 °C for pillar candles. Never take paraffin above 93 °C.
+Pouring temperature for paraffin wax pellets; 77–82 °C for pillar candles. Never take paraffin above 93 °C.
 
 === on-095 · sayı kartı: etiket
 Fragrance oil
@@ -296,7 +296,7 @@ Dye
 0.7–1 <small>g/kg</small>
 
 === on-100 · sayı kartı: açıklama
-Dye granules. 10 g of dye colors 10–15 kg of wax.
+Dye granules. 10 g will color 10–15 kg of wax.
 
 === on-101 · sayı kartı: etiket
 Mold capacity
@@ -323,7 +323,7 @@ Demolding
 3–5 <small>hours</small>
 
 === on-109 · sayı kartı: açıklama
-Usually 3–5 hours with Pillar Soy Wax (depending on the mold's size).
+With Pillar Soy Wax, usually 3–5 hours, depending on the size of the mold.
 
 === on-110 · sayı kartı: etiket
 Before burning
@@ -341,7 +341,7 @@ Wick length
 0.5 <small>cm</small>
 
 === on-115 · sayı kartı: açıklama
-Cotton wicks, before every burn; wooden wicks, 3–5 mm.
+Trim cotton wicks to this length before every burn; trim wooden wicks to 3–5 mm.
 
 === on-116 · sayı kartı: etiket
 One burn
@@ -356,4 +356,4 @@ Then let it cool for at least 2 hours. On the first burn, let the melt pool reac
 Three golden rules
 
 === on-120 · paragraf
-<strong>1.</strong> Never melt wax directly over a flame. <strong>2.</strong> Don't guess the temperature; measure it with a thermometer. <strong>3.</strong> Never pour water on burning wax. Turn off the heat and cover the pot with a lid.
+<strong>1.</strong> Never melt wax over direct heat. <strong>2.</strong> Don't guess the temperature; measure it with a thermometer. <strong>3.</strong> Never pour water on burning wax. Turn off the heat and cover the pot with a lid.

@@ -11,7 +11,7 @@ Every flaw has a <em>name</em>
 Running into problems isn't failure; it's part of making candles. The good news is that almost every problem has a symptom you can recognize, a known cause, and a clear fix. Use this chapter like a dictionary.
 
 === b07-005 · madde
-First, work out whether the problem appeared while cooling or while burning.
+First, work out whether the problem appeared while the candle was cooling or while it was burning.
 
 === b07-006 · madde
 Change only one variable per test.
@@ -26,7 +26,7 @@ Frosting and wet spots on the glass are cosmetic; they don't affect the burn.
 <em>How</em> to diagnose
 
 === b07-010 · paragraf
-When something goes wrong, start with this question: <strong>Did the problem appear while the candle was cooling or while it was burning?</strong> Problems that form during cooling (sinkholes, bubbles, cracks, frosting) come from pouring and cooling. Problems that form during burning (tunneling, soot, mushrooming) come from the wick and the burning conditions. Two different symptoms won't yield to the same treatment.
+When something goes wrong, start with this question: <strong>Did the problem appear while the candle was cooling or while it was burning?</strong> Problems that form during cooling (sinkholes, bubbles, cracks, frosting) come from pouring and cooling. Problems that form during burning (tunneling, soot, mushrooming) come from the wick and the burning conditions. What fixes one won't fix the other.
 
 === b07-011 · ekran okuyucu etiketi
 Comparison of a healthy burn, tunneling, and a mushroomed wick
@@ -38,13 +38,13 @@ Healthy
 Tunneling
 
 === b07-014 · şema yazısı · Şekil 7.1 · en çok ~35 karakter
-Mushroom · soot
+Mushrooming · soot
 
 === b07-015 · şekil yazısı
-<b>Figure 7.1</b> In a healthy burn, the pool reaches the edge. In a tunnel, the wick sinks down the middle and leaves a wall of wax around it. With a mushroomed wick, the flame grows, the tip blackens, and the glass turns sooty.
+<b>Figure 7.1</b> In a healthy burn, the pool reaches the edge. In a tunneling candle, the wick sinks down the middle and leaves a wall of wax around it. With a mushroomed wick, the flame grows, the tip blackens, and the glass turns sooty.
 
 === b07-016 · paragraf
-Change one variable at a time. Note the result, then go on to the next step. If you change the wick, the fragrance oil, and the temperature together, you won't know which one worked.
+Change one variable at a time, note the result, and only then go on to the next. Change the wick, the fragrance oil, and the temperature all at once, and you'll never know which one worked.
 
 === b07-017 · arama kutusu ipucu
 Type a symptom: sinkhole, soot, no scent, stuck…
@@ -53,22 +53,22 @@ Type a symptom: sinkhole, soot, no scent, stuck…
 Search problems
 
 === b07-019 · arama sonucu yok mesajı
-No problem matches this search. Try a shorter word or see Table 7.1.
+Nothing matches that search. Try a shorter word or see Table 7.1.
 
 === b07-020 · ALT BAŞLIK
-Pouring and surface <em>problems</em>
+<em>Pouring and surface</em> problems
 
 === b07-021 · arama sözcükleri
-sinkhole sink hole sinking sunken dip dent crater hollow hole around wick middle center caved in second pour repour
+my candle sinkhole sink hole sinking sinks sank sunken top dip dent crater hollow cavity hole around wick hole in middle center caved in collapsed second pour repour
 
 === b07-022 · sorun kartı başlığı
-Sinking or a hole around the wick<small>Appears while cooling</small>
+Sinkhole or sinking around the wick<small>Appears while cooling</small>
 
 === b07-023 · sorun kartı etiketi · 12 yerde
 Symptom
 
 === b07-024 · paragraf
-A hollow around the wick, or a hidden cavity under the surface.
+A sinkhole around the wick, or a hidden hollow under the surface.
 
 === b07-025 · sorun kartı etiketi · 24 yerde
 Why does it happen?
@@ -80,22 +80,22 @@ Wax shrinks as it cools, and the area around the wick sets last. Pouring too hot
 How do you fix it?
 
 === b07-028 · paragraf
-In a mold: poke relief holes in thick candles, heat the wax you kept back to ~3 °C hotter, and do a second pour up to the first level only. In a jar: pierce the hollow with a skewer and pour a thin layer of hot wax, about 3 mm.
+In a mold: poke relief holes in thick candles, heat the wax you kept back to ~3 °C hotter than the first pour, and do a second pour up to the first level only. In a jar: pierce the sinkhole with a skewer and pour a thin layer of hot wax, about 3 mm.
 
 === b07-029 · sorun kartı etiketi · 22 yerde
 To prevent it
 
 === b07-030 · paragraf
-Set aside 10% of the wax from the same batch at the start; stick to the pouring temperature; cool slowly at 20–24 °C, and don't use the refrigerator.
+At the start, set aside 10% extra wax from the same batch; stick to the pouring temperature; cool slowly at 20–24 °C, and don't use the refrigerator.
 
 === b07-031 · arama sözcükleri
-air bubbles bubble holes pinholes pits pores holes in base bottom trapped air
+my candle air bubbles bubble bubbly holes hole pinholes pits pitted pores craters gaps base bottom trapped air
 
 === b07-032 · sorun kartı başlığı
 Air bubbles and holes<small>On the surface or the base</small>
 
 === b07-033 · paragraf
-Small holes on the surface, gaps in the base; the pattern hasn't come out crisp.
+Small holes on the surface, gaps in the base, or a pattern that hasn't come out crisp.
 
 === b07-034 · paragraf
 Fast stirring, pouring too fast or from too high, pouring too cold, or a drop of water left in the mold.
@@ -107,7 +107,7 @@ Melt the surface with a heat gun or hair dryer in short, circular passes. If the
 Stir slowly, pour in a thin stream down the side of the mold, tap the mold gently after pouring, and make sure the mold is completely dry.
 
 === b07-037 · arama sözcükleri
-frosting frosted white crystals crystal white spots patches bloom haze powdery soy
+my candle frosting frosted white crystals crystallized white spots patches white film residue bloom haze cloudy chalky powdery soy
 
 === b07-038 · sorun kartı başlığı
 Frosting (white crystals)<small>In soy wax</small>
@@ -122,19 +122,19 @@ The natural crystallization of soy wax. Hard stirring, fast cooling, temperature
 It's cosmetic and doesn't affect scent or burn. Warming the surface briefly with a heat gun can improve the look.
 
 === b07-042 · paragraf
-Stir slowly, warm the container to below 38 °C, try lowering the pouring temperature in 3 °C steps, and cool at 21–24 °C. In 100% soy you can't prevent it completely, and it isn't proof of purity either.
+Stir slowly, warm the container (but keep it below 38 °C), try lowering the pouring temperature in 3 °C steps, and cool at 21–24 °C. In 100% soy you can't prevent it completely, and it isn't proof of purity either.
 
 === b07-043 · arama sözcükleri
-wet spots wet spot wet look patches glass jar pulling away separating adhesion not sticking to glass air pocket
+my candle wet spots wet spot wet look patches glass jar pulling pulled away from glass separating adhesion not sticking won't stick won&apos;t stick wont stick air pocket
 
 === b07-044 · sorun kartı başlığı
-Wet-looking spots on the glass<small>In jar and glass candles</small>
+Wet-looking spots on the glass<small>In jars and glasses</small>
 
 === b07-045 · paragraf
 Areas that look wet against the glass, where the wax has pulled away.
 
 === b07-046 · paragraf
-Wax shrinking away from the glass as it cools; cold glass and uneven cooling.
+Wax shrinks away from the glass as it cools. Cold glass and uneven cooling make it worse.
 
 === b07-047 · paragraf
 They don't affect the burn. They're hard to fix in a finished candle; a label or frosted glass hides them.
@@ -143,7 +143,7 @@ They don't affect the burn. They're hard to fix in a finished candle; a label or
 Warm the container to about 38 °C before pouring, pour slowly, and cool the jars on a wire rack, 10 cm apart, in a room above 20 °C.
 
 === b07-049 · arama sözcükleri
-rough surface bumpy lumpy uneven top dull ugly top cottage cheese not smooth
+my candle rough surface bumpy lumpy uneven top dull ugly not smooth cottage cheese textured porous
 
 === b07-050 · sorun kartı başlığı
 Rough, bumpy surface
@@ -161,7 +161,7 @@ Melt the surface with a heat gun, or pour a thin top layer, about 3 mm.
 Raise the pouring temperature by 3–6 °C and work in a room at 20–22 °C.
 
 === b07-055 · arama sözcükleri
-crack cracks cracked cracking split freezer fridge refrigerator
+my candle crack cracks cracked cracking split splitting freezer fridge refrigerator
 
 === b07-056 · sorun kartı başlığı
 Cracks
@@ -179,7 +179,7 @@ Close fine cracks with a heat gun. For a deep crack, open it with a skewer and p
 Cool candles slowly at room temperature and keep them at a steady 18–25 °C for 48 hours after pouring. Never use the freezer.
 
 === b07-061 · arama sözcükleri
-sweating sweat oil droplets oily surface wet top beads leaking fragrance oil seeping
+my candle sweating sweats sweat beads of oil oily droplets greasy wet top surface leaking seeping fragrance oil
 
 === b07-062 · sorun kartı başlığı
 Sweating (oil on the surface)
@@ -197,13 +197,13 @@ Blot the oil with a paper towel and melt the surface briefly with a heat gun; th
 Keep fragrance oil at 6–10% (4–6% in paraffin pillars), add it at 80–85 °C, and store candles at 18–25 °C.
 
 === b07-067 · arama sözcükleri
-lines rings jump lines layer lines steps horizontal ridges matte dull patches paraffin cold pour
+my candle lines rings jump lines layer lines pour lines steps ridges horizontal bands dull matte patches paraffin cold pour
 
 === b07-068 · sorun kartı başlığı
-Pour lines and dull patches<small>In molded candles</small>
+Layer lines and dull patches<small>In molded candles</small>
 
 === b07-069 · paragraf
-Horizontal rings around the candle, a look of having set in layers, matte areas.
+Horizontal rings around the candle, as if it had set in layers, and dull, matte areas.
 
 === b07-070 · paragraf
 The wax was poured too cold, or the mold stood on a cold surface.
@@ -215,7 +215,7 @@ You can't fix it afterward; melt the candle down and pour again.
 Raise the pouring temperature by a few degrees, and don't stand the mold on cold marble or metal.
 
 === b07-073 · arama sözcükleri
-color spots specks speckles dots undissolved dye granules unmelted dye
+my candle color colored spots specks speckles dots dye granules undissolved unmelted clumps
 
 === b07-074 · sorun kartı başlığı
 Colored specks and spots
@@ -233,31 +233,31 @@ Melt the candle again and dissolve the dye fully.
 Add the dye at 80–85 °C and stir until no granules are left at the bottom of the pot.
 
 === b07-079 · ALT BAŞLIK
-Mold <em>problems</em>
+<em>Mold</em> problems
 
 === b07-080 · arama sözcükleri
-stuck sticking sticks won't come out wont release from mold hard to remove demold unmold
+my candle stuck in mold sticking sticks won't come out won&apos;t come out wont come out won't release won&apos;t release wont release can't get out can&apos;t cant hard to remove demold unmold
 
 === b07-081 · sorun kartı başlığı
 Candle sticks or won't come out of the mold
 
 === b07-082 · paragraf
-The candle hasn't cooled fully; container wax (soft) or gel was used; too much fragrance oil; the mold is dirty or damp; the wax was poured too cold and set in layers.
+The candle hasn't cooled all the way, or it was made with soft container wax or gel. Too much fragrance oil, a dirty or damp mold, or wax poured so cold that it set in layers can also make it stick.
 
 === b07-083 · paragraf
 Wait a little longer, then stretch the mouth of the mold to let air in. If the candle won't let go, put the mold in the refrigerator for about 5 minutes. Never use the freezer.
 
 === b07-084 · paragraf
-Use Pillar Soy Wax or paraffin with 10% stearic acid, and keep fragrance oil at 6–8% in molds. Pour at the usual 55–65 °C (up to 70 °C if the room is cold). Clean and dry the mold after every pour. If an uncut mold is a real struggle, you can slit it in the back or side with a craft knife before the next pour, while it's empty, and wrap it along the slit with rubber bands or packing tape before you pour (Section 3.3).
+Use Pillar Soy Wax or paraffin with 10% stearic acid, and keep fragrance oil at 6–8% in molds. Pour Pillar Soy Wax at its usual 55–65 °C (up to 70 °C if the room is cold). Clean and dry the mold after every pour. If an uncut mold is a real struggle, you can slit it in the back or side with a craft knife before the next pour, while it's empty. Then, before you pour, wrap rubber bands or packing tape around it along the full length of the slit (Section 3.3).
 
 === b07-085 · arama sözcükleri
-broke broken snapped breaking tip broke off thin part chipped
+my candle broke broken breaks breaking snapped tip broke off fell off chipped thin part
 
 === b07-086 · sorun kartı başlığı
 Candle broke or a thin tip snapped
 
 === b07-087 · paragraf
-The candle was taken out while still warm inside; it was pulled out; the wax was too soft.
+The candle was taken out while it was still warm inside, it was pulled instead of peeled, or a soft wax was used.
 
 === b07-088 · paragraf
 Melt the candle down and pour again. Gluing it with warm wax doesn't give a clean result.
@@ -266,7 +266,7 @@ Melt the candle down and pour again. Gluing it with warm wax doesn't give a clea
 Wait for the three signs (mold not warm, base hard, second pour set). Peel the mold off the candle, and support the thin areas.
 
 === b07-090 · arama sözcükleri
-seam line seam mark slit line cut mark
+my candle seam line seam mark slit line cut mark visible line
 
 === b07-091 · sorun kartı başlığı
 A line at the slit (seam mark)
@@ -281,7 +281,7 @@ Soften the fine line with a warm cloth or a heat gun.
 Match the edges exactly, and wrap the bands or tape evenly without overtightening. Always keep the slit at the back or side.
 
 === b07-095 · arama sözcükleri
-leak leaking leaks dripping wax seeping slit wick hole
+my mold leak leaking leaks leaky dripping wax seeping coming out slit wick hole
 
 === b07-096 · sorun kartı başlığı
 Wax is leaking from the mold
@@ -296,13 +296,13 @@ Wrap the slit tightly again with bands or tape, and put fresh tape over the outs
 Open the wick hole with the wick threading needle, no wider than it needs to be, and use the same hole for every pour. Pour with the mold on a tray.
 
 === b07-100 · arama sözcükleri
-torn tear ripped rip old mold worn out yellowed not stretchy
+my mold torn tear tearing ripped rip split cracked old worn out yellowed lost stretch not stretchy replace
 
 === b07-101 · sorun kartı başlığı
 Torn or worn-out mold
 
 === b07-102 · paragraf
-Demolding too early or pulling on thin parts; scraping with a sharp tool; storing in the sun.
+Demolding too early, pulling on thin parts, scraping with a sharp tool, or storing the mold in the sun.
 
 === b07-103 · paragraf
 Small tears usually don't affect a pour. If a tear keeps growing, or the mold has lost its stretch, replace the mold.
@@ -311,16 +311,16 @@ Small tears usually don't affect a pour. If a tear keeps growing, or the mold ha
 Peel the mold off, and don't force the thin areas. Store it on a level, cool shelf out of the sun (Section 3.9).
 
 === b07-105 · ALT BAŞLIK
-Burning <em>problems</em>
+<em>Burning</em> problems
 
 === b07-106 · fotoğraf açıklaması
 Smoke rising from a wick that has just been put out
 
 === b07-107 · şekil yazısı
-<b>Figure 7.2</b> When you blow out a candle, the ember on the wick smolders and smoke rises. A snuffer or dipping the wick prevents it (Section 8.3).
+<b>Figure 7.2</b> When you blow out a candle, the ember on the wick smolders and smoke rises. Using a snuffer or dipping the wick prevents it (Section 8.3).
 
 === b07-108 · arama sözcükleri
-tunnel tunneling tunnelling burning down the middle hole in middle wax left on sides edges memory ring
+my candle tunnel tunneling tunnelling burning down the middle hole in middle wax left on sides edges not melting to the edge memory ring
 
 === b07-109 · sorun kartı başlığı
 Tunneling
@@ -329,7 +329,7 @@ Tunneling
 The candle burns down the middle and leaves a thick wall of wax at the edges.
 
 === b07-111 · paragraf
-The first burn was too short (put out before the pool reached the edge); a thin wick; drafts; too much fragrance oil.
+The first burn was too short: the candle was put out before the pool reached the edge. A thin wick, drafts, and too much fragrance oil can cause it too.
 
 === b07-112 · paragraf
 For a shallow tunnel, let the next burn run until the pool reaches the edge (without going over 4 hours). For a deep tunnel in a glass container, use the foil method (Section 8.4).
@@ -338,7 +338,7 @@ For a shallow tunnel, let the next burn run until the pool reaches the edge (wit
 On the first burn, allow about 1 hour for every 2.5 cm of diameter. In your next batch, use a wick one size stronger, or two wicks.
 
 === b07-114 · arama sözcükleri
-soot smoke smoking black glass jar turning black flickering flame
+my candle soot sooty smoke smokes smoking smoky black glass jar turning black flickering flickers flame
 
 === b07-115 · sorun kartı başlığı
 Soot and blackened glass
@@ -347,16 +347,16 @@ Soot and blackened glass
 Black smoke, darkening at the top of the glass, a flickering flame.
 
 === b07-117 · paragraf
-Incomplete burning: a long or mushroomed wick; a draft; a wick too thick for the container; fragrance oil above 10%; too much dye, or a pigment; bits of match or wick in the pool.
+The wax isn't burning completely. The wick may be too long, mushroomed, or too thick for the container, or the candle may be in a draft. Fragrance oil above 10%, too much dye, a pigment, or bits of match or wick in the pool will do it too.
 
 === b07-118 · paragraf
 Put the candle out and let it cool, trim the wick to 0.5 cm, and remove the carbon ball. Stop the draft and take any debris out of the pool. Light it again and check that the flame settles down.
 
 === b07-119 · paragraf
-If it's a candle you made: a wick one size thinner, fragrance oil at 10% at most, and no more than 1 g of dye per 1 kg. Soy soot is whitish and paraffin soot is black; the right wick prevents both.
+If you made the candle yourself, go one wick size thinner, keep fragrance oil at 10% at most, and use no more than 1 g of dye per 1 kg of wax. Soy soot is whitish and paraffin soot is black; the right wick prevents both.
 
 === b07-120 · arama sözcükleri
-mushroom mushrooming carbon ball buildup black wick tip blob on wick
+my wick mushroom mushrooming mushroomed carbon ball buildup black wick tip blob clump
 
 === b07-121 · sorun kartı başlığı
 Mushrooming (a carbon ball on the wick tip)
@@ -371,28 +371,28 @@ Once the candle is cool, break off the ball and trim the wick to 5–6 mm.
 Go one wick size thinner and cut back on fragrance oil and dye. A little mushrooming is normal with some cotton wicks; if the flame is calm, there's no problem.
 
 === b07-125 · arama sözcükleri
-flame small dying drowning drowned wick goes out keeps going out won't stay lit weak flame
+my candle flame small tiny weak dying dies drowning drowns drowned wick goes out keeps going out won't stay lit won&apos;t stay lit wont stay lit won't burn won&apos;t burn wont burn
 
 === b07-126 · sorun kartı başlığı
 Flame shrinks, drowns, or goes out
 
 === b07-127 · paragraf
-The wick is too thin; too much fragrance oil or dye; mica or a decoration has gotten into the pool; the wick was cut too short.
+The wick is too thin or was cut too short, there's too much fragrance oil or dye, or mica or a decoration has gotten into the pool.
 
 === b07-128 · paragraf
-Take the foreign matter out of the pool, and don't cut the wick shorter than 5 mm. If the flame is very small, leave the wick a little longer before lighting it.
+Clear any debris out of the pool, and don't cut the wick shorter than 5 mm. If the flame is very small, leave the wick a little longer before lighting it.
 
 === b07-129 · paragraf
 Use a wick one size stronger, keep fragrance oil under 10%, and don't put mica or glitter inside the candle.
 
 === b07-130 · arama sözcükleri
-big flame high flame tall flame too large flickering burns fast melting too quickly deep pool hot glass
+my candle flame too big high tall large huge flickering burns too fast melting too quickly deep pool hot glass jar
 
 === b07-131 · sorun kartı başlığı
 Flame too big, pool too deep
 
 === b07-132 · paragraf
-The flame is over 5 cm, the pool is deeper than 13 mm, the candle melts fast, and the glass gets too hot.
+The flame is over 5 cm tall, the pool is deeper than 13 mm, the candle melts fast, and the glass gets too hot.
 
 === b07-133 · paragraf
 The wick is too thick for the diameter of the container, or too long.
@@ -404,7 +404,7 @@ Put the candle out at once. When it's cool, trim the wick to 0.5 cm, remove the 
 Next time, choose a wick one size thinner and confirm it with a burn test.
 
 === b07-136 · arama sözcükleri
-uneven burn one side one sided lopsided crooked burning draft off center wick
+my candle uneven burn burns unevenly burning unevenly not burning evenly one side one sided lopsided crooked tilted leaning wick off center draft
 
 === b07-137 · sorun kartı başlığı
 Uneven, one-sided burn
@@ -416,10 +416,10 @@ Moving air (a draft, air conditioning, a door), or a wick that isn't centered.
 Stop the draft at its source (window, door, air conditioner, fan). If you need to move the candle, put it out first and wait until the wax has set. If the wick is leaning, straighten it gently toward the center right after you put the candle out, while the wax is still soft.
 
 === b07-140 · paragraf
-Fix the wick dead center with a holder when you pour, and leave the holder on until the wax has set completely.
+Secure the wick in the exact center with a holder when you pour, and leave the holder on until the wax has set completely.
 
 === b07-141 · arama sözcükleri
-smoke when blown out black smoke after blowing out extinguish ember smolder smell
+my candle smoke smoking when blown out black smoke white smoke after blowing out extinguish snuff ember smolder smell
 
 === b07-142 · sorun kartı başlığı
 Black smoke when put out
@@ -431,22 +431,22 @@ When you blow out a wick, its ember goes on smoldering.
 Use a candle snuffer or the wick-dipping method (Section 8.3).
 
 === b07-145 · ALT BAŞLIK
-Scent and color <em>problems</em>
+<em>Scent and color</em> problems
 
 === b07-146 · arama sözcükleri
-no scent no smell weak scent doesn't smell cant smell faint fragrance scent throw hot throw cold throw
+my candle no scent no smell weak scent doesn't smell doesn&apos;t smell doesnt smell can't smell can&apos;t smell cant smell won't smell won&apos;t smell faint fragrance scent throw hot throw cold throw
 
 === b07-147 · sorun kartı başlığı
 Candle has little or no scent
 
 === b07-148 · paragraf
-Too little fragrance oil, or oil added without measuring; added to cool wax; a short cure; a narrow pool; a large room.
+Too little fragrance oil (or oil that was never measured), oil added to cool wax, a short cure, a narrow pool, or a large room.
 
 === b07-149 · paragraf
 Give it 1–2 weeks first. Next time, add the fragrance oil at 80–85 °C, stir for 2 minutes, go up to 8%, and weigh in grams. For a detailed diagnosis, see Table 5.2.
 
 === b07-150 · arama sözcükleri
-yellow yellowing yellowed turned yellow white candle vanilla vanillin discoloration changed color
+my candle yellow yellowing yellowed turned yellow brown white candle vanilla vanillin discolored discoloration changed color
 
 === b07-151 · sorun kartı başlığı
 White candle turned yellow
@@ -455,13 +455,13 @@ White candle turned yellow
 Oxidation of vanillin and some citrus notes, overheating, sunlight.
 
 === b07-153 · paragraf
-It can't be reversed. It's cosmetic and doesn't affect the burn. Mask it with a cream or caramel shade.
+It can't be reversed, but it's only cosmetic and doesn't affect the burn. Next time, a cream or caramel shade will mask it.
 
 === b07-154 · paragraf
 Choose warm shades for vanilla scents, use a tiny amount of white dye, don't hold wax above 85 °C, and store candles out of the sun (Section 5.7).
 
 === b07-155 · arama sözcükleri
-faded fading color fade lost color lighter pale sun bleached
+my candle faded fading fade lost color lighter pale dull sun bleached
 
 === b07-156 · sorun kartı başlığı
 Color has faded
@@ -473,10 +473,10 @@ Sun and strong light; light shades fade fastest.
 A faded candle won't get its color back.
 
 === b07-159 · paragraf
-Store candles lidded, somewhere dark and cool; in a shop window, choose a corner out of the sun.
+Store candles with the lid on, somewhere dark and cool; in a shop window, choose a corner out of the sun.
 
 === b07-160 · ALT BAŞLIK
-Quick diagnosis <em>table</em>
+<em>Quick</em> diagnosis table
 
 === b07-161 · paragraf
 In a hurry? Start from the symptom:
@@ -497,7 +497,7 @@ Sinkhole in the middle (cooling)
 Shrinkage, hot pour
 
 === b07-167 · hücre · sütun: İlk deneme
-Second pour, ~3 °C hotter
+Do a second pour, ~3 °C hotter
 
 === b07-168 · hücre · sütun: Gördüğünüz
 Tunnel down the middle (burning)
@@ -524,7 +524,7 @@ Drowning flame
 Thin wick, too much load
 
 === b07-176 · hücre · sütun: İlk deneme
-Stronger wick, less fragrance oil
+Use a stronger wick, less fragrance oil
 
 === b07-177 · hücre · sütun: Gördüğünüz
 White crystals
@@ -566,25 +566,25 @@ Cool at room temperature
 Oil on the surface
 
 === b07-190 · hücre · sütun: Muhtemel sebep
-Too much fragrance oil, or added cool
+Too much fragrance oil, or oil added to cool wax
 
 === b07-191 · hücre · sütun: İlk deneme
-6–10%, added at 80–85 °C
+Add 6–10%, at 80–85 °C
 
 === b07-192 · hücre · sütun: Gördüğünüz
 Won't come out of the mold
 
 === b07-193 · hücre · sütun: Muhtemel sebep
-Too early / soft wax
+Taken out too early, or soft wax
 
 === b07-194 · hücre · sütun: İlk deneme
-Wait; 5 min in the fridge
+Wait; 5 min in the refrigerator
 
 === b07-195 · hücre · sütun: Gördüğünüz
 No scent
 
 === b07-196 · hücre · sütun: Muhtemel sebep
-Cure time, adding temperature
+Short cure, or oil added to cool wax
 
 === b07-197 · hücre · sütun: İlk deneme
 Wait 1–2 weeks

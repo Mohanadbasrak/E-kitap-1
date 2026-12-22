@@ -20,13 +20,13 @@ Fragrance oil is always calculated as a percentage of the wax weight.
 1 kg of wax + 8% fragrance oil fills about 7 glasses of 150 g each.
 
 === b04-008 · madde
-Burn time isn't guessed; it's measured on a scale.
+To find out how long a candle burns, weigh it; don't guess.
 
 === b04-009 · ALT BAŞLIK
 Six basic <em>formulas</em>
 
 === b04-010 · paragraf
-We give measurements in grams wherever we can; we don't work by eye. Repeatable quality starts with taking out that uncertainty. The most common reason people can't make the same recipe twice is that they never wrote down the amounts. Every calculation rests on these six formulas:
+We give measurements in grams wherever we can and never work by eye, because you can't repeat a guess. The most common reason people can't make the same recipe twice is that they never wrote down the amounts. Every calculation rests on these six formulas:
 
 === b04-011 · formül
 Capacity (g) = Water (g) × <em>0.82</em>
@@ -38,7 +38,7 @@ How much candle the mold or container holds. If the product page gives a capacit
 Wax = Total ÷ (1 + <em>load</em>)
 
 === b04-014 · formül açıklaması
-Capacity is wax plus fragrance oil. For 8% fragrance oil divide the total by 1.08; for 6%, by 1.06.
+Capacity is wax plus fragrance oil. For 8% fragrance oil, divide the total by 1.08; for 6%, by 1.06.
 
 === b04-015 · formül
 Fragrance oil = Wax × <em>load</em>
@@ -68,13 +68,13 @@ For molded paraffin candles only. Never add it to soy wax.
 Round down
 
 === b04-024 · paragraf
-When you work out "How many candles will I get?", always round down. 7.6 candles is 7 candles. A half-filled candle doesn't sell.
+When you work out how many candles you'll get, always round down. An answer of 7.6 means 7 candles. An underfilled candle doesn't sell.
 
 === b04-025 · ALT BAŞLIK
-Fragrance oil <em>chart</em>
+<em>Fragrance oil</em> chart
 
 === b04-026 · paragraf
-Once you know the wax weight, the amount of fragrance oil is fixed. The 8% column in the middle is the recommended balance for most candles. Stay within 6–8% for molded candles and 6–10% for jar candles. Golden Soya Wax has a maximum fragrance load of 8% on average: start at 6–7% and test your way up to 8%.
+Once you know the wax weight, the amount of fragrance oil is fixed. The 8% column in the middle is the recommended balance for most candles. Stay within 6–8% for molded candles and 6–10% for jar candles. Golden Soya Wax tops out at about 8%: start at 6–7% and test your way up to 8%.
 
 === b04-027 · sütun başlığı · 2 yerde
 Wax
@@ -170,10 +170,10 @@ Fragrance load
 Soy container candle (Golden, Natural, American)
 
 === b04-058 · hücre · sütun: Esans oranı
-6–10% · 8% on average for Golden
+6–10% · about 8% for Golden
 
 === b04-059 · hücre · sütun: Ürün türü
-Silicone mold candle (Pillar Soy Wax)
+Molded candle (Pillar Soy Wax)
 
 === b04-060 · hücre · sütun: Esans oranı
 6–8%
@@ -197,10 +197,10 @@ Gel candle
 3–5% · gel-compatible fragrance oil only, flash point at least 77 °C
 
 === b04-067 · tablo yazısı
-<b>Table 4.2</b> Fragrance loads by type of product. If you blend two fragrance oils, their total stays in the same range.
+<b>Table 4.2</b> Fragrance loads by type of product. If you blend two fragrance oils, keep their total in the same range.
 
 === b04-068 · ALT BAŞLIK
-<em>Ready-made</em> amounts for jars and molds
+<em>No-math</em> amounts for jars and molds
 
 === b04-069 · paragraf
 If you know the capacity of your container or mold (it's on the product page), you can read the wax and fragrance oil straight from this table. Amounts are for one candle; add the extra for the pot separately.
@@ -323,10 +323,10 @@ Candle glass
 <b>Table 4.3</b> Wax and fragrance oil by total capacity (grams). For molded candles, use the 6–8% columns.
 
 === b04-109 · ALT BAŞLIK
-Temperature <em>chart</em>
+<em>Temperature</em> chart
 
 === b04-110 · paragraf
-Temperature is the invisible variable in candle making, and the most decisive one. The values below are for Cage Art Studio products. If you're using another brand of wax, follow the manufacturer's technical information.
+You can't see temperature, but no variable in candle making matters more. The values below are for Cage Art Studio products. If you're using another brand of wax, go by the manufacturer's specifications.
 
 === b04-111 · sütun başlığı
 Heating · dye · fragrance oil
@@ -404,7 +404,7 @@ Thick glass; gels at 50–60 °C
 <b>Table 4.4</b> Temperatures by product. Dye goes in at the heating temperature; fragrance oil goes in once the pot is off the heat.
 
 === b04-136 · sayı kartı: etiket
-Cooling room
+Room temperature while cooling
 
 === b04-137 · sayı kartı: değer
 20–24 <small>°C</small>
@@ -428,13 +428,13 @@ Warming the container
 &lt; 38 <small>°C</small>
 
 === b04-144 · sayı kartı: açıklama
-Fewer of the wet spots and frosting that cold glass brings.
+Cuts down on the wet spots and frosting that cold glass causes.
 
 === b04-145 · kutu etiketi
 The flash point myth
 
 === b04-146 · paragraf
-Adding fragrance oil to wax at 80–85 °C won't set it alight, and it won't "burn off" the scent. The flash point is the temperature at which fragrance oil vapor can catch fire from an <em>open flame</em>. What really weakens scent is keeping wax hot for a long time, or cooling and reheating it over and over. The flash point matters most in gel candles: for gel, use fragrance oils with a flash point of at least 77 °C.
+Adding fragrance oil to wax at 80–85 °C won't make it catch fire, and it won't "burn off" the scent. The flash point is the temperature at which fragrance oil vapor can catch fire from an <em>open flame</em>. What really weakens scent is keeping wax hot for a long time, or cooling and reheating it over and over. The flash point matters most in gel candles: for gel, use fragrance oils with a flash point of at least 77 °C.
 
 === b04-147 · ALT BAŞLIK
 How many candles does 1 kg of wax <em>make?</em>
@@ -497,7 +497,7 @@ Heart (96 g)
 11 × 96 = 1,056 g
 
 === b04-167 · küçük not
-The math: Candles = (Wax × 1.08) ÷ Capacity, rounded down. To allow for the pot and the second pour, it's safer to plan on 1 candle fewer. Capacities of popular molds are in Table 3.2; for molds not listed there, use the water method (Section 3.5).
+The math: Candles = (Wax × 1.08) ÷ Capacity, rounded down. To allow for the pot and the second pour, it's safer to plan on 1 fewer candle. Capacities of popular molds are in Table 3.2; for molds not listed there, use the water method (Section 3.5).
 
 === b04-168 · ara başlık
 How many candles from <em>the wax I have?</em>
@@ -536,7 +536,7 @@ Wax used
 Wax left over
 
 === b04-180 · küçük not
-Wax left in the pot isn't included; for large runs, plan on 1 candle fewer.
+Wax left in the pot isn't included; for large runs, plan on 1 fewer candle.
 
 === b04-181 · yalnız baskıda görünen formül notu
 Formula: Candles = Wax × (1 + load) ÷ Capacity (rounded down) · Fragrance oil needed = Candles × Capacity − Wax used
@@ -569,7 +569,7 @@ Wax and fragrance oil
 Extra
 
 === b04-191 · paragraf
-These are molded candles, so add 10%: 3,125 × 1.10 ≈ 3,440 g wax. Scent the extra at the same rate too: 3,440 × 0.08 ≈ 275 g fragrance oil. That way the second pour smells the same.
+These are molded candles, so add 10%: 3,125 × 1.10 ≈ 3,440 g wax. Scent the extra at the same load too: 3,440 × 0.08 ≈ 275 g fragrance oil. That way the second pour smells the same.
 
 === b04-192 · adım/madde başlığı
 Dye
@@ -587,19 +587,19 @@ For each candle, the height of the mold plus a few centimeters: about 12 cm for 
 Time
 
 === b04-197 · paragraf
-With a single mold, 25 pours take days; with 5 identical molds, you're done in 5 rounds. For each round, prepare fresh wax to the same recipe (same grams, same load, same dye) and write it in the batch record. Don't cool and reheat scented wax between rounds; the scent wears out.
+With a single mold, 25 pours take days; with 5 identical molds, you're done in 5 rounds. For each round, prepare fresh wax to the same recipe (same grams, same load, same dye) and write it in the batch record. Don't cool and reheat scented wax between rounds; every reheating weakens the scent.
 
 === b04-198 · sütun başlığı
-Model (8% fragrance oil)
+Candle (8% fragrance oil)
 
 === b04-199 · sütun başlığı
-12 pcs.
+12 candles
 
 === b04-200 · sütun başlığı
-25 pcs.
+25 candles
 
 === b04-201 · sütun başlığı
-50 pcs.
+50 candles
 
 === b04-202 · hücre · sütun: Model (%8 esans)
 Mini Bubble · 47 g
@@ -653,13 +653,13 @@ Candle glass · 150 g
 <b>Table 4.5</b> Larger orders: wax + fragrance oil (grams), not counting the extra. Add 5–10% when you melt, and plan a few spare candles.
 
 === b04-219 · ara başlık
-How much <em>material</em> do I need?
+How much <em>of everything</em> do I need?
 
 === b04-220 · form etiketi
 What are you making?
 
 === b04-221 · seçenek
-Silicone mold candle · Pillar Soy Wax
+Molded candle · Pillar Soy Wax
 
 === b04-222 · seçenek
 Jar / glass · Golden Soya Wax
@@ -701,13 +701,13 @@ Dye granules
 Pouring
 
 === b04-235 · küçük not
-Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. Demolding usually takes 3–5 hours (depending on the mold's size).
+Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. Candles are usually ready to demold in 3–5 hours (depending on the mold's size).
 
 === b04-236 · yalnız baskıda görünen formül notu
-Formula: Wax = Capacity × Quantity ÷ (1 + load) × (1 + extra) · Fragrance oil = Wax × load · Dye = Wax (kg) × 0.7–1 g · Stearic acid for paraffin = Wax × 0.10
+Formula: Wax = Capacity × Quantity ÷ (1 + load) × (1 + extra) · Fragrance oil = Wax × load · Dye = Wax (kg) × 0.7–1 g · Stearic acid (paraffin only) = Paraffin × 0.10
 
 === b04-237 · ALT BAŞLIK
-How many hours does a candle <em>burn?</em>
+How long does a candle <em>burn?</em>
 
 === b04-238 · paragraf
 It's one of the questions customers ask most. The exact time depends on the wick, the fragrance oil, the room, and burning habits. Instead of guessing, <strong>measure it by weight</strong>:
@@ -716,7 +716,7 @@ It's one of the questions customers ask most. The exact time depends on the wick
 Weigh it cold
 
 === b04-240 · paragraf
-Weigh the candle with its container and write it down (e.g., 320 g). Know what the empty container weighs too (e.g., 200 g); the net fill is 120 g.
+Weigh the candle with its container and write it down (e.g., 320 g). You also need the weight of the empty container (e.g., 200 g); the net fill is 120 g.
 
 === b04-241 · adım/madde başlığı
 Burn it and time it
@@ -740,10 +740,10 @@ Do the math
 Theoretical time ≈ Net fill ÷ (<em>g/hour</em>)
 
 === b04-248 · formül açıklaması
-Stop burning a container candle when about 1.3 cm of wax is left at the bottom (Section 8.5); that part never burns. Don't put the theoretical figure on your label: add up real burns, and print the lower end.
+Stop burning a container candle when about 1.3 cm of wax is left at the bottom (Section 8.5); that part never burns. Don't put the theoretical figure on your label: time real burns, add up the hours, and print the lower end of the range.
 
 === b04-249 · kutu etiketi
 Three habits that stretch burn time
 
 === b04-250 · paragraf
-Trim the wick to 0.5 cm before every burn, keep the candle away from drafts, and don't burn it for more than 4 hours at a time. Trimming the wick regularly makes a candle last noticeably longer. Choosing a thinner wick isn't a general solution, though: the candle goes out or tunnels.
+Trim the wick to 0.5 cm before every burn, keep the candle away from drafts, and don't burn it for more than 4 hours at a time. Trimming the wick regularly makes a candle last noticeably longer. A thinner wick isn't a shortcut, though: the candle will go out or tunnel.
