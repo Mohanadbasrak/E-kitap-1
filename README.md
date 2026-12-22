@@ -87,6 +87,7 @@ Kitabın tamamı İngilizceye ve Arapçaya çevrildi. Çeviri sırasında Türk�
 - **"Elimdeki wax" formülü (Bölüm 04):** Kullanılan wax'ın nasıl bulunduğu yazıldı; not, ikinci döküm payını da anıyor.
 - **Form 4 (Ekler):** Wax satırı "gram ÷ 1.000 × kg fiyatı". Döküm sayısına yalnızca kalıbın fiyatı bölünüyor.
 - **Mini Bubble'ın malzeme maliyeti (Bölüm 09):** Yaklaşık 34 TL yerine 37 TL; kalıpta kullanılan Pillar Soy Wax ve ince fitille hesaplandı.
+- **Mini Bubble'ın ölçüsü (Tablo 3.2):** Kitaptan çıkarıldı. Kenarı 3,5 cm olan bir mum 47 g gelemez; kalıp ölçülünce doğru değer yazılacak.
 - **Örnek etikette yanma süresi (Şekil 9.4):** 150 g mum için ~30 yerine ~20 saat.
 - **Reçeteler (Bölüm 10):** Zencefil 4,6 g, üçlü yılbaşı seti yaklaşık 200 g.
 - **Su yöntemi (Şekil 3.4):** 451 g'ın wax ile esansın toplamı olduğu yazıldı.
@@ -329,4 +330,5 @@ Kitapta değişiklik yaparken şu kurallara uyun:
 - Bazı blog yazıları e-kitabı "12 reçete" ile tanıtıyor. 2.0.0 sürümünde 16 reçete var; ilgili yazılar güncellenebilir.
 - "Evde mum yapıp satmak" yazısındaki alerjen tablosu "hassaslaştırıcıların toplamı %1" diyor. Kitapta eşikler tek bileşen için verildi; blogdaki satır da buna göre güncellenebilir.
 - Maliyet örneğindeki fiyatlar Ekim 2026 tarihlidir. Fiyatlar değiştikçe Tablo 9.1'in güncellenmesi gerekir.
+- Mini Bubble'ın ürün sayfasında 3,5 × 3,5 cm ve ~47 g yazıyor; ikisi birlikte doğru olamaz. Bitmiş bir mum ölçülüp tartılınca ölçü Tablo 3.2'ye (`b03-141`) yazılmalı, ağırlık farklı çıkarsa 47 g geçen yerler de güncellenmeli (`kaynak/metin/en/notlar.md`).
 - Baskıdaki içindekiler sayfa numaraları Chrome'un A4 çıktısına göre ölçülmüştür. İçerik değişirse `pdf.py --olc` ile yeniden ölçün.
