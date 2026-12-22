@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr" data-fs="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* Dil ve yazı boyutu sayfa çizilmeden önce belirlenir: bağlantıdaki ?lang= → okurun son seçimi → Türkçe */
+(function(h){
+  var d = (/[?&]lang=(tr|en|ar)(?![a-z])/i.exec(location.search) || [])[1], f;
+  try { d = d || localStorage.getItem('cas-dil'); f = localStorage.getItem('cas-fs'); } catch(e){}
+  d = String(d).toLowerCase(); if (d !== 'en' && d !== 'ar') d = 'tr';
+  if (/^[sml]$/.test(f)) h.setAttribute('data-fs', f);
+  if (d !== 'tr'){ h.lang = d; h.dir = d === 'ar' ? 'rtl' : 'ltr'; h.className = 'bekle'; }
+})(document.documentElement);
+</script>
+<title>⟦program-baslik⟧</title>
+<meta name="description" content="⟦program-aciklama⟧">
+<meta name="theme-color" content="#1F1A16">
+<meta name="author" content="Cage Art Studio">
+<meta name="book-version" content="2.0.0">
+<meta property="og:title" content="⟦program-baslik⟧">
+<meta property="og:description" content="⟦program-paylasim⟧ Türkçe · English · العربية">
+<meta property="og:type" content="book">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600..800&family=Inter+Tight:wght@400..700&family=El+Messiri:wght@500..700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">

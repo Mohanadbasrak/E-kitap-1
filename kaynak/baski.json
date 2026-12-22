@@ -1,0 +1,22 @@
+{
+ "tr": {
+  "b00": "tight",
+  "b03": "tight",
+  "b04": "tight",
+  "b08": "tight"
+ },
+ "en": {
+  "b00": "tight",
+  "b03": "tight",
+  "b07": "tighter",
+  "b08": "tight",
+  "ekler": "tighter"
+ },
+ "ar": {
+  "b00": "tight",
+  "b04": "tight",
+  "b07": "tighter",
+  "b08": "tight",
+  "ekler": "tighter"
+ }
+}

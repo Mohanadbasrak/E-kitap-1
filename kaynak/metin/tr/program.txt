@@ -1,0 +1,65 @@
+=== program-baslik · tarayıcı sekmesindeki başlık
+Mum Yapımı — Sıfırdan Sanata · Cage Art Studio
+
+=== program-aciklama · arama motorlarında görünen açıklama · en çok ~170 karakter
+Cage Art Studio'nun sıfırdan mum yapımı ve satış rehberi: wax, fitil, esans, silikon kalıp kullanımı, ölçü tabloları, sorun giderme, reçeteler ve ilk satış. Sürüm 2.0.0.
+
+=== program-paylasim · bağlantı paylaşıldığında görünen açıklama
+Sıfırdan mum yapımı ve satış rehberi — malzemeden kalıba, ölçüden ilk satışa tek kitap.
+
+=== program-kosu · baskıda ve PDF'te her sayfanın üstünde yazan kitap adı
+Mum Yapımı — Sıfırdan Sanata
+
+=== program-sema · telefonda geniş şemaların altındaki ipucu
+Şemayı yana kaydırabilirsiniz →
+
+=== program-son · üst çubuk başlığı (kitabın son sayfasında)
+<b>Son</b> · Kapanış
+
+=== program-kaldiginiz · kitaba geri dönen okura bildirim; {bolum} yerine alt başlık gelir
+Kaldığınız yer: {bolum}
+
+=== program-sifirla · kontrol listelerinin altındaki düğme
+Listeyi sıfırla
+
+=== program-adet · hesaplayıcı sonucu, mum sayısı; çoğul biçimler | ile ayrılır
+other: {n} adet
+
+=== program-cok-az · hesaplayıcı sonucu, jel mumda boya miktarı
+çok az
+
+=== program-gram · hesaplayıcı sonucu
+{n} g
+
+=== program-lira · hesaplayıcı sonucu
+{n} TL
+
+=== program-dok-kalip · hesaplayıcı sonucu, döküm sıcaklığı
+55–65 °C
+
+=== program-dok-kap · hesaplayıcı sonucu, döküm sıcaklığı
+55–60 °C
+
+=== program-dok-parafin · hesaplayıcı sonucu, döküm sıcaklığı
+~70 °C
+
+=== program-dok-jel · hesaplayıcı sonucu, döküm sıcaklığı
+85–95 °C
+
+=== program-not-kalip · hesaplayıcı notu: silikon kalıp mumu
+Pillar Soy Wax genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. Kalıp mumunda esans %6–8 yeterlidir. Kalıptan çıkarma genellikle 3–5 saat (kalıbın boyutuna göre); yakmadan önce en az 24 saat.
+
+=== program-not-kap · hesaplayıcı notu: kap içi mum
+Golden Soya Wax 80–85 °C'ye ısıtılır, kavanoza 55–60 °C'de dökülür. Esans doyum oranı ortalama %8. Yakmadan önce en az 24 saat; en güçlü koku için 1–2 hafta.
+
+=== program-not-parafin · hesaplayıcı notu: parafin; {par} ve {st} yerine hesaplanan gram gelir
+Parafin {par} g + stearik asit {st} g (parafinin %10'u). 85–88 °C'ye ısıtın, 93 °C'yi aşmayın. Boncuk parafin ~70 °C'de, sütun mumları 77–82 °C'de dökülür. Sütunda esans %4–6.
+
+=== program-not-melt · hesaplayıcı notu: wax melt
+Wax melt için Pillar Soy Wax ve %9–10 esans. Kullanmadan önce en az 24 saat, en güçlü koku için 1–2 hafta dinlendirin.
+
+=== program-not-jel · hesaplayıcı notu: jel mum
+Jel mum 90–95 °C'de erir. Yalnızca jele uygun, parlama noktası en az 77 °C olan esans (%3–5) ve kalın, ısıya dayanıklı cam kullanın. Boya çok az, tercihen sıvı.
+
+=== program-dil · dil düğmesinin ekran okuyucu etiketi
+Dil seçin

@@ -1,0 +1,929 @@
+=== b03-001 · üst çubukta kısa bölüm adı
+Silikon Kalıp
+
+=== b03-002 · üst etiket
+Silikon Kalıp Ustalığı
+
+=== b03-003 · BÖLÜM BAŞLIĞI
+Kalıbın <em>dilini</em> öğrenin
+
+=== b03-004 · bölüm girişi
+Kavanoz mumu işlevseldir, kalıp mumu ise küçük bir heykel. Bu bölüm, silikon kalıbınızdan her seferinde pürüzsüz ve detaylı bir mum çıkarmanın yolunu anlatıyor: doğru hazırlık, doğru sıcaklık, doğru çıkarma ve doğru bakım.
+
+=== b03-005 · madde
+Mum kalıpta ters dökülür: dipteki fitil deliği mumun tepesi olur.
+
+=== b03-006 · madde
+Yalnızca <strong>Şamdan M1–M11 ve Hayalet Şamdan</strong> kesik gelir; diğer kalıplar kesiksizdir.
+
+=== b03-007 · madde
+Kesim dökümden önce, arka ya da yan yüzden, maket bıçağıyla yapılır; sonra kalıp para lastiği ya da koli bandıyla sarılır.
+
+=== b03-008 · madde
+Kalıp kapasitesi: su (g) × 0,82. İkinci döküm için %10 fazla wax ayırın.
+
+=== b03-009 · madde
+Kalıptan çıkarma genellikle <strong>3–5 saat</strong> sürer (kalıbın boyutuna göre); dondurucu kullanılmaz.
+
+=== b03-010 · ALT BAŞLIK
+Silikon kalıbı <em>tanıyın</em>
+
+=== b03-011 · paragraf
+Cage Art Studio kalıpları, kendi atölyemizde <strong>birinci kalite, yumuşak ve şeffaf silikondan</strong> üretilir. Silikonun esnekliği en ince detayı bile mumun yüzeyine aktarır ve mumu incitmeden bırakır. Silikon mumu kendiliğinden bıraktığı için mum dökümünde ayırıcıya gerek yoktur.
+
+=== b03-012 · ekran okuyucu etiketi
+Silikon kalıp kesiti: kalıbın dibi mumun tepesi, kalıbın ağzı mumun tabanı olur
+
+=== b03-013 · şema yazısı · Şekil 3.1 · en çok ~33 karakter
+Ahşap ip fitil tutucu
+
+=== b03-014 · şema yazısı · Şekil 3.1 · en çok ~43 karakter
+Fitili ortalar ve gerer
+
+=== b03-015 · şema yazısı · Şekil 3.1 · en çok ~29 karakter
+Kalıbın ağzı = mumun tabanı
+
+=== b03-016 · şema yazısı · Şekil 3.1 · en çok ~34 karakter
+Döküm buradan yapılır
+
+=== b03-017 · şema yazısı · Şekil 3.1 · en çok ~20 karakter
+Wax
+
+=== b03-018 · şema yazısı · Şekil 3.1 · en çok ~36 karakter
+Kenardan ince akışla dökülür
+
+=== b03-019 · şema yazısı · Şekil 3.1 · en çok ~36 karakter
+Fitil deliği + bant
+
+=== b03-020 · şema yazısı · Şekil 3.1 · en çok ~36 karakter
+Kalıbın dibi = mumun tepesi
+
+=== b03-021 · şema yazısı · Şekil 3.1 · en çok ~68 karakter
+Silikon
+
+=== b03-022 · şema yazısı · Şekil 3.1 · en çok ~70 karakter
+Yumuşak, şeffaf
+
+=== b03-023 · şekil yazısı
+<b>Şekil 3.1</b> Mum kalıpta ters dökülür. Kalıbın dibindeki fitil deliği, mumun tepesine denk gelir.
+
+=== b03-024 · kart başlığı
+Obje ölçüsü ve kapasite
+
+=== b03-025 · paragraf
+Her kalıbın ürün sayfasında, kalıptan çıkan <strong>objenin</strong> ölçüleri ve tahmini mum miktarı yazar. Kalıbın dış ölçüsü değil, objenin ölçüsü esas alınır.
+
+=== b03-026 · kart başlığı
+Hangi wax?
+
+=== b03-027 · paragraf
+Silikon kalıp için <strong>sert wax</strong> kullanın: Pillar Soy Wax ya da %10 stearik asitli parafin. Kavanoz wax'ı ve jel mum kalıpta yapışır ve şekil tutmaz.
+
+=== b03-028 · kart başlığı
+Sıcaklık
+
+=== b03-029 · paragraf
+Mumun 55–95 °C arasındaki döküm sıcaklıkları kalıbı zorlamaz. Yine de kalıbı ocağa, fırına ya da aleve yaklaştırmayın.
+
+=== b03-030 · kart başlığı
+Başka neler dökülür?
+
+=== b03-031 · paragraf
+Kalıplarımız mum, sabun, beton, alçı, taş tozu, kokulu taş ve epoksi dökümlerine uygundur. Erimiş metal ve gıda için kullanılmaz; kalıplar gıda için tasarlanmamıştır.
+
+=== b03-032 · kutu etiketi
+Silikon mu, polikarbon mu?
+
+=== b03-033 · paragraf
+Polikarbon kalıplar sert, şeffaf plastiktir. Parlak, düz kenarlı sütun mumlar verir; esnemez. Mum soğuyup büzüşünce kalıp ters çevrilir ve mum kendi ağırlığıyla kayar. Silikon ise esner; girintili, figürlü ve dokulu formların tamamı ancak silikonla dökülür. Cage Art Studio, tüm formlar için silikon kalıp üretir.
+
+=== b03-034 · ALT BAŞLIK
+İlk kullanımdan <em>önce</em>
+
+=== b03-035 · paragraf
+Kalıp elinize ulaştığında yapacağınız birkaç dakikalık hazırlık, hem ilk dökümün kalitesini hem kalıbın ömrünü belirler.
+
+=== b03-036 · adım/madde başlığı
+Yıkayıp kurulayın
+
+=== b03-037 · paragraf
+Kalıbı ılık sabunlu suyla yıkayın ve girintiler dâhil tamamen kurulayın. Tek bir su damlası mumda leke ve boşluk bırakır.
+
+=== b03-038 · adım/madde başlığı
+Kesik kalıpları sabitleyin
+
+=== b03-039 · paragraf
+Şamdan M1–M11 ve Hayalet Şamdan kalıplarımız kesik gönderilir; diğer kalıplarımız kesiksizdir. Kesik kalıbı dökümden önce para lastiği ya da koli bandıyla sıkıca sarın (Bölüm 3.3).
+
+=== b03-040 · adım/madde başlığı
+Düz bir zemine koyun
+
+=== b03-041 · paragraf
+Kalıbı tezgâhta düz ve sabit duracak şekilde yerleştirin; gerekirse bir kutu ya da destekle dik tutun. Dolu kalıbı taşımayın.
+
+=== b03-042 · adım/madde başlığı
+Plastik aparatlara dikkat edin
+
+=== b03-043 · paragraf
+Bazı kalıplarla gelen plastik destek aparatları (maçalar) yüksek sıcaklığa dayanıklı değildir: sıcak suyla yıkamayın, güneşte bırakmayın.
+
+=== b03-044 · ALT BAŞLIK
+Kesik ve kesiksiz kalıplar: <em>kesim</em>
+
+=== b03-045 · paragraf
+Bazı modeller kalıptan kesmeden çıkar; bazılarında ise bir kesik, mumu çok daha rahat çıkarmanızı sağlar. Her kalıbın kesilmesi gerekmez; bu, modele ve kullanımınıza göre değişir.
+
+=== b03-046 · kutu etiketi
+Cage Art Studio notu · Hangi kalıp kesik gelir?
+
+=== b03-047 · paragraf
+<strong>Yalnızca Şamdan M1–M11 ve Hayalet Şamdan kalıplarımız kesik gönderilir.</strong> Bunları siz kesmeyin; dökümden önce çevresini para lastiği ya da koli bandıyla sarmanız yeterlidir. Diğer tüm kalıplarımız kesiksiz gelir.
+
+=== b03-048 · ekran okuyucu etiketi
+Kesim: arka ya da yan yüzden, döküm ağzından başlayan düz kesik; ardından kalıp lastik ya da bantla sarılır
+
+=== b03-049 · şema yazısı · Şekil 3.2 · en çok ~39 karakter
+1 · KESİM
+
+=== b03-050 · şema yazısı · Şekil 3.2 · en çok ~32 karakter
+2 · SARMA
+
+=== b03-051 · şekil yazısı
+<b>Şekil 3.2</b> <strong>1 · Kesim:</strong> arka ya da yan yüzden, kalın bir bölgeden; döküm ağzından başlayıp maket bıçağıyla düz kesin; böylece ön yüz temiz kalır. <strong>2 · Sarma:</strong> dökmeden önce kalıbı kesik boyunca para lastiği ya da koli bandıyla sarın. Kesim her zaman kalıp boşken, dökümden önce yapılır.
+
+=== b03-052 · ara başlık
+Adım adım kesim
+
+=== b03-053 · adım/madde başlığı
+Kalıbınızı tanıyın
+
+=== b03-054 · paragraf
+Şamdan M1–M11 ya da Hayalet Şamdan ise kesmeyin, 5. adıma geçin. Diğer kalıplarda kesmeye karar verdiyseniz devam edin.
+
+=== b03-055 · adım/madde başlığı
+Yeri seçin
+
+=== b03-056 · paragraf
+Kesimi modelin <strong>arka ya da yan yüzünden</strong>, kalın bir bölgesinden yapın. Böylece mumun ön yüzü temiz kalır.
+
+=== b03-057 · adım/madde başlığı
+Dökmeden önce kesin
+
+=== b03-058 · paragraf
+<strong>Maket bıçağıyla</strong>, döküm ağzından başlayıp modelin hattını izleyerek kesin. Genelde düz bir kesim en iyisidir. Kalıbı düz bir zemine koyun, bıçağı kendinizden uzağa doğru çekin.
+
+=== b03-059 · adım/madde başlığı
+Açıp kontrol edin
+
+=== b03-060 · paragraf
+Kesiği hafifçe aralayın; kalıbın içine kadar açıldığını görün. Sonra kenarları tam hizalayın.
+
+=== b03-061 · adım/madde başlığı
+Çevresini tamamen sarın
+
+=== b03-062 · paragraf
+Dökmeden önce kalıbın çevresini kesik boyunca <strong>para lastiği ya da koli bandıyla</strong> sarın. Sıkı kapanmayan kesikten wax sızar. Aşırı sıkmayın; kalıbın şeklini bozar.
+
+=== b03-063 · adım/madde başlığı
+Dökün, soğutun, kesikten açın
+
+=== b03-064 · paragraf
+Mum tamamen soğuyunca lastiği ya da bandı çıkarın, kesiği açın ve kalıbı mumdan sıyırın.
+
+=== b03-065 · sütun başlığı
+Soru
+
+=== b03-066 · sütun başlığı
+Cevap
+
+=== b03-067 · hücre · sütun: Soru
+Kalıbım kesik geldi, normal mi?
+
+=== b03-068 · hücre · sütun: Cevap
+Şamdan M1–M11 ve Hayalet Şamdan için evet: mumu rahat çıkarmanız için kesik gönderilir. Dökümden önce lastik ya da bantla sarın.
+
+=== b03-069 · hücre · sütun: Soru
+Kalıbı kesmem şart mı?
+
+=== b03-070 · hücre · sütun: Cevap
+Hayır. Birçok model kesmeden çıkar. Kesmeye karar verirseniz kesimi dökümden önce, kalıp boşken yapın.
+
+=== b03-071 · hücre · sütun: Soru
+Kesik kalıptan mum akar mı?
+
+=== b03-072 · hücre · sütun: Cevap
+Çevresi lastik ya da bantla tamamen sarılırsa akmaz.
+
+=== b03-073 · hücre · sütun: Soru
+Kesik mumda iz bırakır mı?
+
+=== b03-074 · hücre · sütun: Cevap
+Kesik yerinde ince bir çizgi kalabilir. Bu yüzden ön yüzden değil, arkadan ya da yandan kesilir. Kenarları tam hizalamak çizgiyi en aza indirir.
+
+=== b03-075 · tablo yazısı
+<b>Tablo 3.1</b> Kalıp kesimi hakkında sık sorulanlar.
+
+=== b03-076 · ALT BAŞLIK
+Kalıba fitil <em>takmak</em>
+
+=== b03-077 · paragraf
+Kalıp mumlarında <strong>Mumlanmış İnce Mum Fitili</strong> kullanılır; çıtçıtlı fitil kalıba uygun değildir. Fitilin kalınlığını mumun en geniş yeri belirler.
+
+=== b03-078 · adım/madde başlığı
+Fitil deliğini açın
+
+=== b03-079 · paragraf
+Delik kapalıysa kalın bir iğne ya da ince bir ahşap şişle, yavaşça ve kuvvet uygulamadan açın. Ani kuvvet kalıbı yırtabilir. Her dökümde aynı deliği kullanın.
+
+=== b03-080 · adım/madde başlığı
+Fitili geçirin
+
+=== b03-081 · paragraf
+Kancalı fitil geçirme iğnesini kalıbın dibindeki fitil noktasından içeri itin, fitili kancaya takıp geri çekin. Fitil kalıbın içinden geçer. Fitili kalıp boyundan birkaç santim uzun kesin.
+
+=== b03-082 · adım/madde başlığı
+Dış ucu sabitleyin
+
+=== b03-083 · paragraf
+Kalıbın dışında kalan ucu küçük bir bant parçasıyla sabitleyin. Bant hem fitili tutar hem de delikten sızıntıyı önler. Kalıbı bir tepsiye koyun.
+
+=== b03-084 · adım/madde başlığı
+Ortalayın ve gerin
+
+=== b03-085 · paragraf
+Ağız tarafındaki ucu ahşap ip fitil tutucudan geçirin ve tutucuyu kalıbın ağzına yatırın. Fitil gergin ve tam ortada olsun.
+
+=== b03-086 · ekran okuyucu etiketi
+Kalıba fitil takma: delik açma, fitili geçirme, bant ve tutucuyla sabitleme
+
+=== b03-087 · şema yazısı · Şekil 3.3 · en çok ~63 karakter
+1 · Fitil deliği
+
+=== b03-088 · şema yazısı · Şekil 3.3 · en çok ~60 karakter
+Kalın iğneyle yavaşça açılır.
+
+=== b03-089 · şema yazısı · Şekil 3.3 · en çok ~54 karakter
+2 · Fitili geçirme
+
+=== b03-090 · şema yazısı · Şekil 3.3 · en çok ~63 karakter
+Kancalı iğne dipteki delikten girer,
+
+=== b03-091 · şema yazısı · Şekil 3.3 · en çok ~61 karakter
+fitili takıp geri çeker.
+
+=== b03-092 · şema yazısı · Şekil 3.3 · en çok ~47 karakter
+3 · Sabitleme
+
+=== b03-093 · şema yazısı · Şekil 3.3 · en çok ~56 karakter
+Dışarıdaki uç bantlanır; ağızda ahşap
+
+=== b03-094 · şema yazısı · Şekil 3.3 · en çok ~68 karakter
+fitil tutucu fitili ortalar ve gerer.
+
+=== b03-095 · şekil yazısı
+<b>Şekil 3.3</b> Kalıba fitil takmanın üç adımı. Fitil gergin ve tam ortada olmalıdır.
+
+=== b03-096 · paragraf
+Fitil deliğini gereğinden büyük açmayın; büyük delikten wax sızar. Sızıntı olursa dışarıdaki bandı yenileyin. Fitil deliğini sıcak silikonla kapatmayın.
+
+=== b03-097 · ALT BAŞLIK
+Kalıp kaç gram mum <em>alır?</em>
+
+=== b03-098 · paragraf
+Her kalıbın sayfasında tahmini mum miktarı yazar. Kendiniz ölçmek isterseniz yöntem basittir: kalıbın aldığı <strong>suyu</strong> tartın ve 0,82 ile çarpın. Katsayı yaklaşıktır; wax sudan hafiftir, bu yüzden aynı hacme daha az gram sığar.
+
+=== b03-099 · adım/madde başlığı
+Sıfırlayın
+
+=== b03-100 · paragraf
+Boş kalıbı (fitil deliği bantla kapalı) teraziye koyup darasını alın.
+
+=== b03-101 · adım/madde başlığı
+Suyla doldurun
+
+=== b03-102 · paragraf
+Kalıbı döküm seviyesine kadar suyla doldurun ve suyun gramını okuyun.
+
+=== b03-103 · adım/madde başlığı
+Hesaplayın
+
+=== b03-104 · paragraf
+Su (g) × 0,82 ≈ gereken mum (g). Örneğin 500 g su → yaklaşık 410 g mum.
+
+=== b03-105 · adım/madde başlığı
+Kurulayın
+
+=== b03-106 · paragraf
+Suyu boşaltın ve kalıbı tamamen kurutun. Islak kalıba döküm yapılmaz.
+
+=== b03-107 · ekran okuyucu etiketi
+Su yöntemi: 500 g su çarpı 0,82 eşittir yaklaşık 410 g mum, artı yüzde 10
+
+=== b03-108 · şema yazısı · Şekil 3.4 · en çok ~14 karakter
+500 g
+
+=== b03-109 · şema yazısı · Şekil 3.4 · en çok ~35 karakter
+kalıp + su
+
+=== b03-110 · şema yazısı · Şekil 3.4 · en çok ~9 karakter
+× 0,82
+
+=== b03-111 · şema yazısı · Şekil 3.4 · en çok ~61 karakter
+≈ 410 g mum
+
+=== b03-112 · şema yazısı · Şekil 3.4 · en çok ~8 karakter
++ %10
+
+=== b03-113 · şema yazısı · Şekil 3.4 · en çok ~15 karakter
+~451 g
+
+=== b03-114 · şema yazısı · Şekil 3.4 · en çok ~22 karakter
+toplam (wax + esans)
+
+=== b03-115 · şekil yazısı
+<b>Şekil 3.4</b> Su yöntemi: kalıbın aldığı suyu tartın, 0,82 ile çarpın, ikinci döküm için %10 ekleyin.
+
+=== b03-116 · formül
+Mum (g) = Su (g) × <em>0,82</em>
+
+=== b03-117 · formül
+Eritilecek wax = Mum ÷ 1,08 × <em>1,10</em>
+
+=== b03-118 · formül açıklaması
+%8 esans için toplamı 1,08'e bölün (%6 ise 1,06). İkinci döküm için aynı partiden %10 fazla wax ayırın.
+
+=== b03-119 · ara başlık
+Kalıbım için <em>kaç gram?</em>
+
+=== b03-120 · form etiketi
+Kalıbın aldığı su (g)
+
+=== b03-121 · form etiketi
+Esans oranı (%)
+
+=== b03-122 · seçenek
+%6
+
+=== b03-123 · seçenek
+%7
+
+=== b03-124 · seçenek
+%8
+
+=== b03-125 · form etiketi
+Kaç döküm?
+
+=== b03-126 · etiket
+Toplam mum
+
+=== b03-127 · öne çıkan bilgi
+Eritilecek wax
+
+=== b03-128 · etiket
+Esans
+
+=== b03-129 · etiket
+Granül boya
+
+=== b03-130 · küçük not
+Eritilecek wax, ikinci döküm için %10 payı içerir; esans bu wax'ın tamamına göre hesaplanır. Sonuçlar yaklaşıktır: kalıbın formu ve wax türü küçük farklar yaratır.
+
+=== b03-131 · yalnız baskıda görünen formül notu
+Formül: Su × 0,82 = Mum · Mum ÷ 1,08 = Wax · Wax × 1,10 = Eritilecek wax · Eritilecek wax × 0,08 = Esans
+
+=== b03-132 · sütun başlığı
+Kalıp
+
+=== b03-133 · sütun başlığı
+Obje ölçüsü
+
+=== b03-134 · sütun başlığı
+Yaklaşık mum
+
+=== b03-135 · sütun başlığı
+1 kg wax'tan
+
+=== b03-136 · hücre · sütun: Kalıp
+Mini Puffy Bulut
+
+=== b03-137 · hücre · sütun: Obje ölçüsü
+7 × 3,7 cm
+
+=== b03-138 · hücre · sütun: Yaklaşık mum
+38 g
+
+=== b03-139 · hücre · sütun: 1 kg wax'tan
+26 adet
+
+=== b03-140 · hücre · sütun: Kalıp
+Mini Bubble
+
+=== b03-141 · hücre · sütun: Obje ölçüsü
+3,5 × 3,5 cm
+
+=== b03-142 · hücre · sütun: Yaklaşık mum
+47 g
+
+=== b03-143 · hücre · sütun: 1 kg wax'tan
+21 adet
+
+=== b03-144 · hücre · sütun: Kalıp
+Büyük Bubble
+
+=== b03-145 · hücre · sütun: Obje ölçüsü
+6 × 6 cm
+
+=== b03-146 · hücre · sütun: Yaklaşık mum
+135 g
+
+=== b03-147 · hücre · sütun: 1 kg wax'tan · 2 yerde
+7 adet
+
+=== b03-148 · hücre · sütun: Kalıp
+Bubble Kabak
+
+=== b03-149 · hücre · sütun: Obje ölçüsü
+6 × 6,2 cm
+
+=== b03-150 · hücre · sütun: Yaklaşık mum
+146 g
+
+=== b03-151 · hücre · sütun: 1 kg wax'tan · 2 yerde
+6 adet
+
+=== b03-152 · hücre · sütun: Kalıp
+Silindir Bubble
+
+=== b03-153 · hücre · sütun: Obje ölçüsü
+8,7 × 6,2 cm
+
+=== b03-154 · hücre · sütun: Yaklaşık mum
+190 g
+
+=== b03-155 · hücre · sütun: 1 kg wax'tan · 2 yerde
+5 adet
+
+=== b03-156 · hücre · sütun: Kalıp
+Şamdan M1 · M2 · M3 · M4
+
+=== b03-157 · hücre · sütun: Obje ölçüsü
+21,2 × 2,2 cm (M3: 21,2 × 2,6)
+
+=== b03-158 · hücre · sütun: Yaklaşık mum
+63 · 55 · 71 · 51 g
+
+=== b03-159 · hücre · sütun: 1 kg wax'tan
+14–19 adet
+
+=== b03-160 · hücre · sütun: Kalıp
+Şamdan M5 · M6 · M7 · M8
+
+=== b03-161 · hücre · sütun: Obje ölçüsü
+21,2 × 2,2 cm
+
+=== b03-162 · hücre · sütun: Yaklaşık mum
+41 · 59 · 42 · 62 g
+
+=== b03-163 · hücre · sütun: 1 kg wax'tan
+16–24 adet
+
+=== b03-164 · hücre · sütun: Kalıp
+Hayalet Şamdan
+
+=== b03-165 · hücre · sütun: Obje ölçüsü
+22 × 3,8 cm
+
+=== b03-166 · hücre · sütun: Yaklaşık mum
+95 g
+
+=== b03-167 · hücre · sütun: 1 kg wax'tan
+10 adet
+
+=== b03-168 · hücre · sütun: Kalıp
+Küçük Kalp · Kalp
+
+=== b03-169 · hücre · sütun: Yaklaşık mum
+49 · 96 g
+
+=== b03-170 · hücre · sütun: 1 kg wax'tan
+20 · 10 adet
+
+=== b03-171 · hücre · sütun: Kalıp
+Kozalak M2
+
+=== b03-172 · hücre · sütun: Obje ölçüsü
+9 × 6 cm
+
+=== b03-173 · hücre · sütun: Yaklaşık mum
+106 g
+
+=== b03-174 · hücre · sütun: 1 kg wax'tan
+9 adet
+
+=== b03-175 · hücre · sütun: Kalıp
+Meşe Palamudu
+
+=== b03-176 · hücre · sütun: Obje ölçüsü
+7 × 6,9 cm
+
+=== b03-177 · hücre · sütun: Yaklaşık mum
+145 g
+
+=== b03-178 · hücre · sütun: Kalıp
+Hediye Paketi
+
+=== b03-179 · hücre · sütun: Yaklaşık mum
+138 g
+
+=== b03-180 · hücre · sütun: Kalıp
+Swiral Küre
+
+=== b03-181 · hücre · sütun: Obje ölçüsü
+7,3 × 8 cm
+
+=== b03-182 · hücre · sütun: Yaklaşık mum
+184 g
+
+=== b03-183 · hücre · sütun: Kalıp
+Silindir 5×10 · 6×7,5 · 7×10
+
+=== b03-184 · hücre · sütun: Yaklaşık mum
+157 · 174 · 313 g
+
+=== b03-185 · hücre · sütun: 1 kg wax'tan
+6 · 5 · 3 adet
+
+=== b03-186 · hücre · sütun: Kalıp
+Orta Boy Sütun
+
+=== b03-187 · hücre · sütun: Obje ölçüsü
+14 × 7,1 cm
+
+=== b03-188 · hücre · sütun: Yaklaşık mum
+393 g
+
+=== b03-189 · hücre · sütun: 1 kg wax'tan
+2 adet
+
+=== b03-190 · hücre · sütun: Kalıp
+Büyük Spiral
+
+=== b03-191 · hücre · sütun: Obje ölçüsü
+18 × 9 cm
+
+=== b03-192 · hücre · sütun: Yaklaşık mum
+557 g
+
+=== b03-193 · hücre · sütun: 1 kg wax'tan
+1 adet
+
+=== b03-194 · tablo yazısı
+<b>Tablo 3.2</b> Sık kullanılan kalıpların yaklaşık kapasiteleri. "1 kg wax'tan" sütunu esanssız ve tam adet olarak verilmiştir. Listede olmayan kalıplar için su yöntemini kullanın.
+
+=== b03-195 · ALT BAŞLIK
+Döküm ve <em>ikinci</em> döküm
+
+=== b03-196 · paragraf
+Silikon kalıpta döküm akışını Proje A'da (Bölüm 2.3) adım adım uyguladınız. Burada sıcaklıkları, kalın mumlarda yapılması gerekenleri ve ikinci dökümün mantığını toparlıyoruz.
+
+=== b03-197 · sütun başlığı
+Aşama
+
+=== b03-198 · sütun başlığı
+Pillar Soy Wax
+
+=== b03-199 · sütun başlığı
+Parafin + %10 stearik
+
+=== b03-200 · hücre · sütun: Aşama
+Isıtma
+
+=== b03-201 · hücre · sütun: Pillar Soy Wax
+80–85 °C
+
+=== b03-202 · hücre · sütun: Parafin + %10 stearik
+85–88 °C · 93 °C'yi asla aşmayın
+
+=== b03-203 · hücre · sütun: Aşama
+Boya
+
+=== b03-204 · hücre · sütun: Pillar Soy Wax
+Tamamen erimiş wax'a, ısıtma sıcaklığında
+
+=== b03-205 · hücre · sütun: Parafin + %10 stearik
+Aynı
+
+=== b03-206 · hücre · sütun: Aşama
+Esans
+
+=== b03-207 · hücre · sütun: Pillar Soy Wax
+Ocaktan alınca · %6–8 · 2 dk
+
+=== b03-208 · hücre · sütun: Parafin + %10 stearik
+Ocaktan alınca · sütunda %4–6
+
+=== b03-209 · hücre · sütun: Aşama
+İlk döküm
+
+=== b03-210 · hücre · sütun: Pillar Soy Wax / Döküm · 2 yerde
+Genellikle 55–65 °C; oda soğuksa 70 °C'ye kadar
+
+=== b03-211 · hücre · sütun: Parafin + %10 stearik
+Boncuk ~70 °C · sütun 77–82 °C
+
+=== b03-212 · hücre · sütun: Aşama
+İkinci döküm
+
+=== b03-213 · hücre · sütun: Pillar Soy Wax / Parafin + %10 stearik · 2 yerde
+İlkinden ~3 °C sıcak, ilk seviyeye kadar
+
+=== b03-214 · hücre · sütun: Aşama
+Kalıptan çıkarma
+
+=== b03-215 · hücre · sütun: Pillar Soy Wax
+Genellikle 3–5 saat (kalıbın boyutuna göre)
+
+=== b03-216 · hücre · sütun: Parafin + %10 stearik
+Tamamen soğuyunca
+
+=== b03-217 · tablo yazısı
+<b>Tablo 3.3</b> Silikon kalıpta sıcaklık ve süreler.
+
+=== b03-218 · ara başlık
+Neden ikinci döküm?
+
+=== b03-219 · paragraf
+Wax soğurken hacmi azalır. En son donan yer fitil çevresidir; bu yüzden özellikle kalın mumlarda fitilin etrafında bir çukur ya da yüzeyin altında gizli bir boşluk oluşur. İkinci döküm bu boşluğu doldurur.
+
+=== b03-220 · ekran okuyucu etiketi
+Çökme ve ikinci döküm: çukur, ilk döküm seviyesine kadar doldurulur
+
+=== b03-221 · şema yazısı · Şekil 3.5 · en çok ~34 karakter
+Soğuma çukuru
+
+=== b03-222 · şema yazısı · Şekil 3.5 · en çok ~89 karakter
+~3 °C sıcak
+
+=== b03-223 · şema yazısı · Şekil 3.5 · en çok ~65 karakter
+İkinci döküm
+
+=== b03-224 · şema yazısı · Şekil 3.5 · en çok ~26 karakter
+ilk döküm seviyesi
+
+=== b03-225 · şema yazısı · Şekil 3.5 · en çok ~28 karakter
+Aynı partiden ayrılan
+
+=== b03-226 · şema yazısı · Şekil 3.5 · en çok ~28 karakter
+%10 wax ile, yalnızca
+
+=== b03-227 · şema yazısı · Şekil 3.5 · en çok ~29 karakter
+ilk seviyeye kadar.
+
+=== b03-228 · şekil yazısı
+<b>Şekil 3.5</b> Wax soğurken büzülür; fitil çevresinde çukur ve iç boşluk oluşur. İkinci döküm bu boşluğu doldurur.
+
+=== b03-229 · adım/madde başlığı
+Payı baştan ayırın
+
+=== b03-230 · paragraf
+Gereken wax'ın %10 fazlasını eritin ve aynı partiden ayırın. Böylece renk ve koku birebir tutar.
+
+=== b03-231 · adım/madde başlığı
+Havalandırma delikleri (kalın mumlarda)
+
+=== b03-232 · paragraf
+Yüzeyde ince bir kabuk oluşunca, fitil çevresine ve kenarlardan uzak birkaç delik açın (bir şişle, mumun yaklaşık ¾ derinliğine kadar). Bu, içeride hapsolan boşluğun açığa çıkmasını sağlar. Çökme yoksa bu adımı atlayın.
+
+=== b03-233 · adım/madde başlığı
+Doldurun
+
+=== b03-234 · paragraf
+Ayırdığınız wax'ı ilk dökümden yaklaşık 3 °C sıcak ısıtın ve çukuru <strong>yalnızca ilk döküm seviyesine kadar</strong> doldurun. Taşarsa wax kalıbın kenarına sızar ve mumda dış çizgi bırakır.
+
+=== b03-235 · kutu etiketi
+İpucu · Yüzey 30 dakikada tutmalı
+
+=== b03-236 · paragraf
+Döküm sonrası yaklaşık 30 dakikada yüzey katılaşmaya başlamalıdır. Daha uzun sürüyorsa wax çok sıcak dökülmüştür. Bir sonraki dökümde sıcaklığı 3 °C'lik adımlarla düşürün.
+
+=== b03-237 · ALT BAŞLIK
+Kalıptan <em>çıkarma</em>
+
+=== b03-238 · paragraf
+Kalıptan çıkarma, kalıbın ömrünü en çok etkileyen adımdır. Silikon esnektir ama ince parçalarından zorlanırsa yırtılabilir. Pillar Soy Wax ile mum <strong>genellikle 3–5 saat (kalıbın boyutuna göre)</strong> sonra çıkmaya hazırdır.
+
+=== b03-239 · kart üst etiketi
+İşaret 1
+
+=== b03-240 · kart başlığı
+Kalıp ılık değil
+
+=== b03-241 · paragraf
+Kalıbın dışına dokunduğunuzda sıcaklık hissetmiyorsunuz.
+
+=== b03-242 · kart üst etiketi
+İşaret 2
+
+=== b03-243 · kart başlığı
+Taban sert
+
+=== b03-244 · paragraf
+Kalıbın ağzındaki yüzey (mumun tabanı) tırnakla iz bırakmıyor.
+
+=== b03-245 · kart üst etiketi
+İşaret 3
+
+=== b03-246 · kart başlığı
+İkinci döküm dondu
+
+=== b03-247 · paragraf
+Tamamlama dökümü de tamamen katılaştı.
+
+=== b03-248 · fotoğraf açıklaması
+Eller, esnek silikon kalıbı geometrik mumun üzerinden sıyırarak çıkarıyor
+
+=== b03-249 · şekil yazısı
+<b>Şekil 3.6</b> Mumu çekmeyin; kalıbı mumun üzerinden sıyırın.
+
+=== b03-250 · adım/madde başlığı
+Sabitleyicileri sökün
+
+=== b03-251 · paragraf
+Lastiği ya da bandı, delikteki bandı ve fitil tutucuyu çıkarın.
+
+=== b03-252 · adım/madde başlığı
+Kenarları gevşetin
+
+=== b03-253 · paragraf
+Kalıbın ağzını parmaklarınızla dışa doğru esnetin. Araya hava girince mum gevşer ve kendiliğinden ayrılmaya başlar.
+
+=== b03-254 · adım/madde başlığı
+Kalıbı sıyırın
+
+=== b03-255 · paragraf
+Mumu çekmek yerine kalıbı, çorap çıkarır gibi mumun üzerinden yavaşça sıyırın. Mumu fitilinden asarak çekmeyin. Sıyırmaya başladıktan sonra fitil deliğinin olduğu ucu dışarıdan içeri doğru hafifçe iterseniz mum yukarı kayar.
+
+=== b03-256 · adım/madde başlığı
+Kesik kalıplarda
+
+=== b03-257 · paragraf
+Kesiği iki yana açın ve kalıbı mumdan ayırın.
+
+=== b03-258 · adım/madde başlığı
+Takılırsa kısa süre soğutun
+
+=== b03-259 · paragraf
+Mum bırakmıyorsa kalıbı buzdolabında <strong>yaklaşık 5 dakika</strong> bekletin; wax biraz daha çekip ayrılır. <strong>Dondurucuya asla koymayın:</strong> dış ve iç arasındaki gerilim mumu çatlatır.
+
+=== b03-260 · adım/madde başlığı
+Bitirin
+
+=== b03-261 · paragraf
+Fitili tepeden 0,5 cm, tabandan sıfır kesin. Kalıbı hemen temizleyin. Mumu yakmadan önce en az 24 saat bekletin.
+
+=== b03-262 · ekran okuyucu etiketi
+Kalıbı mumun üzerinden çorap gibi sıyırarak çıkarma
+
+=== b03-263 · şema yazısı · Şekil 3.7 · en çok ~42 karakter
+mumun tabanı
+
+=== b03-264 · şema yazısı · Şekil 3.7 · en çok ~60 karakter
+Çorap gibi sıyırın
+
+=== b03-265 · şema yazısı · Şekil 3.7 · en çok ~67 karakter
+Kalıbın ağzını dışa esnetin, araya hava girsin.
+
+=== b03-266 · şema yazısı · Şekil 3.7 · en çok ~60 karakter
+Mumu çekmeyin; kalıbı mumun üzerinden aşağı sıyırın.
+
+=== b03-267 · şema yazısı · Şekil 3.7 · en çok ~66 karakter
+Fitilden asmayın, ince uçları destekleyin.
+
+=== b03-268 · şema yazısı · Şekil 3.7 · en çok ~46 karakter
+Takılırsa ~5 dk buzdolabı · dondurucu yok
+
+=== b03-269 · şekil yazısı
+<b>Şekil 3.7</b> Kalıptan çıkarma: kalıp mumun üzerinden ters çevrilerek sıyrılır.
+
+=== b03-270 · kutu etiketi
+Kalıbı günlerce bekletmeyin
+
+=== b03-271 · paragraf
+"Ertesi gün çıkarırım" alışkanlığı kalıbın ömrünü kısaltır. Mum hazır olduğunda, yani genellikle 3–5 saat (kalıbın boyutuna göre) içinde çıkarın. Erken çıkarılan mum ise kırılır ya da şekli bozulur: üç işareti bekleyin.
+
+=== b03-272 · kutu etiketi
+Kesiksiz kalıp çok mu zorluyor?
+
+=== b03-273 · paragraf
+Bir kalıptan mumu çıkarmak her seferinde çok zorlanıyorsa, <strong>bir sonraki dökümden önce, kalıp boşken</strong> arka ya da yan yüzüne maket bıçağıyla küçük bir kesik atabilirsiniz (Bölüm 3.3). Kesik, dökümden önce lastik ya da bantla kapatılır ve çıkarmayı belirgin şekilde kolaylaştırır.
+
+=== b03-274 · ALT BAŞLIK
+Kalıp nasıl <em>temizlenir?</em>
+
+=== b03-275 · paragraf
+Temiz kalıp her zaman daha temiz bir yüzey verir. Bu adımları her dökümden sonra uygularsanız kalıbınızı uzun süre ilk günkü gibi kullanırsınız.
+
+=== b03-276 · adım/madde başlığı
+Kalıntıları silin
+
+=== b03-277 · paragraf
+Yıkamadan önce kalıbı kâğıt havluyla silip döküm artıklarını alın.
+
+=== b03-278 · adım/madde başlığı
+Ilık sabunlu suyla yıkayın
+
+=== b03-279 · paragraf
+Musluk suyu ve az bulaşık deterjanı yeterlidir. İnatçı artıklar için kalıbı sabunlu suda en az 30 dakika bekletin.
+
+=== b03-280 · adım/madde başlığı
+Yumuşak süngerle ovun
+
+=== b03-281 · paragraf
+Yumuşak sünger ya da bezle nazikçe ovun.
+
+=== b03-282 · adım/madde başlığı
+İyice durulayın
+
+=== b03-283 · paragraf
+Deterjan izi kalmayana kadar bol suyla durulayın; kalan deterjan sonraki mumun yüzeyinde iz bırakabilir.
+
+=== b03-284 · adım/madde başlığı
+Tamamen kurulayın
+
+=== b03-285 · paragraf
+Temiz bir bezle kurulayın; derin girintilerde su kalmadığından emin olun. Güneşte, fırında ya da sıcak havayla kurutmayın.
+
+=== b03-286 · madde
+<strong>Bulaşık makinesi yok.</strong> Yüksek sıcaklık ve güçlü deterjan silikona kalıcı zarar verir.
+
+=== b03-287 · madde
+<strong>Solvent ve çözücü yok.</strong> Aseton, tiner ve benzeri kimyasallar kullanmayın; gerektiğinde ıslak mendil yeterlidir.
+
+=== b03-288 · madde
+<strong>Yağ ve vazelin yok.</strong> Yağ bazlı ayırıcılar ve vazelin silikonu şişirip yumuşatabilir; mumda da iz bırakır.
+
+=== b03-289 · madde
+<strong>Sert fırça, metal ped, bıçak yok.</strong> Silikonda çizik bırakır, sivri alet yırtar.
+
+=== b03-290 · ALT BAŞLIK
+Saklama ve kalıp <em>ömrü</em>
+
+=== b03-291 · paragraf
+Doğru saklama kalıbın ömrünü uzatır. Yanlış bir alışkanlık ise yıllarca kullanılacak bir kalıbı birkaç ayda bozabilir.
+
+=== b03-292 · kart başlığı
+Düz zeminde
+
+=== b03-293 · paragraf
+Doğal formunu koruyacak şekilde düz bir yüzeyde saklayın; katlamayın, bükmeyin.
+
+=== b03-294 · kart başlığı
+Üst üste koymayın
+
+=== b03-295 · paragraf
+İstiflenen kalıplar ezilir ve şekli bozulur; yan yana yerleştirin.
+
+=== b03-296 · kart başlığı
+Sıkıştırmayın
+
+=== b03-297 · paragraf
+Poşete sıkıştırıp kutuya koymayın, ağır eşyaların altında bırakmayın.
+
+=== b03-298 · kart başlığı
+Güneşten uzak
+
+=== b03-299 · paragraf
+Uzun süre güneş ışığı silikonun sararmasına ve esnekliğini kaybetmesine yol açar.
+
+=== b03-300 · kart başlığı
+Serin ve kuru
+
+=== b03-301 · paragraf
+Aşırı sıcak ya da soğuk mekânlardan uzak, kuru bir rafta tutun.
+
+=== b03-302 · kart başlığı
+Düzenli raf
+
+=== b03-303 · paragraf
+Boyutlarına göre gruplayın; mutfak eşyalarından ayrı tutun.
+
+=== b03-304 · paragraf
+Doğru kullanım ve temizlikle bir kalıptan <strong>yüzlerce döküm</strong> alabilirsiniz. Ömrü döktüğünüz malzemeye bağlıdır: mum kalıbı yıpratmaz, beton ve epoksi ince detayları zamanla daha hızlı aşındırır. Kalıbı yenileme zamanının geldiğini şu işaretlerden anlarsınız:
+
+=== b03-305 · madde
+Eskisi gibi esnemiyor, ince kenarları çatlıyor.
+
+=== b03-306 · madde
+Temizliğe rağmen mum yapışmaya başladı.
+
+=== b03-307 · madde
+Büyüyen bir yırtık var ya da detaylar belirgin şekilde aşındı.
+
+=== b03-308 · küçük not
+Küçük yırtıklar dökümü genellikle etkilemez. Yüzeydeki hafif matlaşma tek başına yenileme sebebi değildir.
+
+=== b03-309 · kutu etiketi
+Cage Art Studio notu · Kendi tasarımınız
+
+=== b03-310 · paragraf
+Markanıza özel bir form mu istiyorsunuz? Tasarımınızı bize iletin; <strong>Özel Silikon Kalıp Hizmeti</strong> ile kalıbınızı atölyemizde üretelim.

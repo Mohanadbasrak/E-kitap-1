@@ -1,12 +1,20 @@
 # Mum Yapımı — Sıfırdan Sanata
 
-**Cage Art Studio** tarafından hazırlanan *Sıfırdan Mum Yapımı ve Satış Rehberi* e-kitabı.
+**Cage Art Studio** tarafından hazırlanan *Sıfırdan Mum Yapımı ve Satış Rehberi* e-kitabı. Türkçe, İngilizce ve Arapça, aynı bağlantıda.
 
-- **Canlı sürüm:** https://mohanadbasrak.github.io/E-kitap-1/ (GitHub Pages, `main` dalından yayınlanır)
-- **Güncel sürüm:** 2.0.0 · Kasım 2026
-- **Biçim:** Tek dosya `index.html` (fotoğraflar dosyanın içine gömülüdür, ek dosya gerekmez)
+- **Canlı sürüm** (GitHub Pages, `main` dalından yayınlanır):
+
+  | Dil | Bağlantı |
+  |---|---|
+  | Türkçe | https://mohanadbasrak.github.io/E-kitap-1/ |
+  | İngilizce | https://mohanadbasrak.github.io/E-kitap-1/?lang=en |
+  | Arapça | https://mohanadbasrak.github.io/E-kitap-1/?lang=ar |
+
+- **Güncel sürüm:** 2.0.0 (Türkçe Kasım 2026, İngilizce ve Arapça Aralık 2026)
+- **Biçim:** Tek dosya `index.html`. Üç dilin metni ve fotoğraflar dosyanın içindedir, ek dosya gerekmez.
 
 > `main` dalına yapılan her push canlı kitabı değiştirir. Değişiklikleri önce ayrı bir dalda hazırlayın.
+> `index.html` dosyasını elle değiştirmeyin; `kaynak/` klasöründeki metinlerden kurulur (aşağıda "Kitabı düzenleme").
 
 ---
 
@@ -14,13 +22,94 @@
 
 | Ortam | Nasıl? |
 |---|---|
+| Dil değiştirme | Üst çubuktaki dil düğmesi (TR / EN / AR). Okuduğunuz yer, hesaplayıcılara yazdığınız sayılar ve işaretlediğiniz listeler korunur. Seçiminiz hatırlanır. Dil bağlantıları kapakta ve İçindekiler menüsünde de vardır. |
 | Telefon / tablet | Bağlantıyı açın. Üstteki **İçindekiler** düğmesi tüm bölümlere götürür. **Aa** yazı boyutunu değiştirir. Kitap, kaldığınız bölümü hatırlar. |
 | Bilgisayar | Aynı bağlantı. Hesaplayıcılar sayfanın içinde çalışır. |
-| A4 baskı / PDF | İçindekiler menüsündeki **A4 yazdır / PDF** düğmesi ya da tarayıcının Yazdır komutu. Chrome ile 111 sayfa çıkar. İçindekiler sayfa numaralıdır; her sayfada üst bilgi ve sayfa numarası bulunur. Hesaplayıcılar baskıda formül kutusuna dönüşür. |
+| A4 baskı / PDF | İçindekiler menüsündeki **A4 yazdır / PDF** düğmesi ya da tarayıcının Yazdır komutu. Açık olan dilde basılır. Chrome ile Türkçe 111, İngilizce 114, Arapça 113 sayfa çıkar. İçindekiler sayfa numaralıdır; her sayfada üst bilgi ve sayfa numarası bulunur. Hesaplayıcılar baskıda formül kutusuna dönüşür. |
+
+---
+
+## Kitabı düzenleme
+
+Kitabın metni, tasarımı ve fotoğrafları `kaynak/` klasöründedir. Bir cümleyi değiştirmek için ilgili dosyayı düzenleyip kitabı yeniden kurun:
+
+```
+kaynak/metin/tr|en|ar/*.txt   üç dilin metni; bölüm bölüm, her paragraf ayrı girdi
+kaynak/gorsel/                fotoğraflar
+kaynak/iskelet.html           sayfa düzeni ve şemalar (üç dilde ortak)
+kaynak/stil.css, kitap.js     tasarım, dil seçimi ve hesaplayıcılar
+kaynak/SOZLUK.md, CEVIRI.md   terimler ve çeviri kuralları
+```
+
+1. Metni değiştirin. Aynı girdiyi (örneğin `b03-222`) üç dilde de güncelleyin.
+2. Çeviriyi denetleyin: `python3 kaynak/denetle.py en` ve `python3 kaynak/denetle.py ar`.
+3. Kitabı kurun: `python3 kaynak/derle.py`.
+4. Baskı sayfalarını ölçüp yeniden kurun: `python3 kaynak/pdf.py tr --olc` (sonra `en` ve `ar`), ardından yine `python3 kaynak/derle.py`.
+5. PDF almak için: `python3 kaynak/pdf.py en --cikti kitap-en.pdf`.
+
+Ölçüm ve PDF için Node.js, Playwright ve Python'da `pypdf` ile `Pillow` gerekir.
 
 ---
 
 ## Sürüm geçmişi
+
+### [2.0.0 · İngilizce ve Arapça] — 2026-12-22
+
+Kitabın tamamı İngilizceye ve Arapçaya çevrildi. Çeviri sırasında Türkçe metin de satır satır okundu; bulunan hatalar üç dilde birlikte düzeltildi (aşağıda).
+
+- **Aynı bağlantıda üç dil.** Üst çubuğa dil düğmesi eklendi. Dil değişince okunan yer korunur; hesaplayıcılara girilen sayılar, işaretlenen listeler ve açık kartlar taşınır. Her dilin kendi bağlantısı da var (`?lang=en`, `?lang=ar`).
+- **Eksiksiz çeviri.** Metin, 34 fotoğrafın açıklaması, 22 şemanın yazıları, tablolar, hesaplayıcılar, sorun arama kutusu, formlar ve sözlük üç dilde. Sözlük her dilde kendi alfabesine göre sıralı.
+- **Arapça sağdan sola.** Sayfa düzeni, menü ve şemaların okuma yönü Arapçaya göre çevrildi.
+- **Yazı tipleri cagearts.com ile aynı:** Türkçe ve İngilizcede Manrope ve Inter Tight; Arapçada sitenin Arapça sayfalarındaki El Messiri ve IBM Plex Sans Arabic.
+- **Türkiye'ye özgü bilgiler** (etiket mevzuatı, vergi, TL fiyatları, özel günler) çeviride Türkiye'ye ait olduğu belirtilerek verildi.
+- **Baskı:** Her dil A4 olarak basılabilir; içindekiler numaraları her dil için ayrı ölçüldü.
+- **Kaynak dosyalar:** Kitap artık `kaynak/` klasöründeki metin dosyalarından kuruluyor.
+- **Küçük düzeltmeler (üç dilde):** Sayfa kenarında beliren ince gri çizgi giderildi. Bölüm bağlantıları doğru başlığa iniyor. Dik fotoğraflar yüklenirken sayfa kaymıyor. Önsözdeki alt başlığın sözcük aralığı ve etiket şemasındaki boş çubuk düzeltildi. Proje A ve B kartlarında başlık kartın ortasından değil başından başlıyor. İki ve üç sütunlu tablolar artık telefon ekranına sığıyor; daha geniş olanların altında "yana kaydırın" ipucu var. Sayı ile birimi ("0,1 g", "55–65 °C") ve aralıklar ("%6–8", "M1–M11") satır sonunda ayrılmıyor. Sorun aramada kesme işaretinin biçimi fark etmiyor. "Kaldığınız yerden devam edin" kutusu telefonda dağılmıyor, arama kutusundaki ipucu ekrana sığıyor. Bölüm 10'un açılışında reçete numaraları yazıyor (1–7 kap, 8–16 kalıp).
+
+#### Türkçe metindeki düzeltmeler
+
+**Etiket ve mevzuat (Bölüm 09)**
+
+- **Telefon numarası:** Etiketteki üretici bilgilerine eklendi; yönetmelik ad ve adresle birlikte telefonu da istiyor. Örnek etiket (Şekil 9.4) de güncellendi.
+- **SEA Yönetmeliği'nin künyesi:** Yönetmelik 11.12.2013 tarihli ve 28848 mükerrer sayılı Resmî Gazete'de. Kitapta yazan 10.12.2020 / 31330 mükerrer ise onu değiştiren yönetmelik. İkisi de yazıldı.
+- **H317 cümlesi** resmî metindeki gibi: "Alerjik cilt reaksiyonlarına yol açabilir." Türkiye'de satılan mumda bu ifadelerin Türkçe yazılacağı eklendi.
+
+**Güvenlik**
+
+- Yanan iki mumun arası her yerde "en az 8 cm"; bazı yerlerde "yaklaşık" deniyordu.
+- Gönderim kontrolünde yanıcı süsler hem paketin dışında olmalı hem de yakmadan önce çıkarılacağı yazmalı. Eskiden biri yetiyordu.
+- Mika, sedef ve simin yalnızca dekoratif mumun dışında kullanılacağı açıkça yazıldı.
+- Benmaride de termometreyle izleme, dökerken eldiven ve hediye paketlerini yanan mumdan uzak tutma uyarıları eklendi (Bölüm 00, Şekil 0.2 ve 9.9).
+
+**Hesap ve ölçüler**
+
+- **Stearik hesabı (Bölüm 04, baskıdaki formül):** "Wax × 0,10" yerine "Wax ÷ 11 (parafinin %10'u)". Ekrandaki hesaplayıcı zaten doğruydu.
+- **"Elimdeki wax" formülü (Bölüm 04):** Kullanılan wax'ın nasıl bulunduğu yazıldı; not, ikinci döküm payını da anıyor.
+- **Form 4 (Ekler):** Wax satırı "gram ÷ 1.000 × kg fiyatı". Döküm sayısına yalnızca kalıbın fiyatı bölünüyor.
+- **Mini Bubble'ın malzeme maliyeti (Bölüm 09):** Yaklaşık 34 TL yerine 37 TL; kalıpta kullanılan Pillar Soy Wax ve ince fitille hesaplandı.
+- **Örnek etikette yanma süresi (Şekil 9.4):** 150 g mum için ~30 yerine ~20 saat.
+- **Reçeteler (Bölüm 10):** Zencefil 4,6 g, üçlü yılbaşı seti yaklaşık 200 g.
+- **Su yöntemi (Şekil 3.4):** 451 g'ın wax ile esansın toplamı olduğu yazıldı.
+
+**Yapım bilgisi**
+
+- **Esans karıştırma süresi** her yerde 2 dakika; bazı yerlerde "1–2 dakika" yazıyordu.
+- **Esans harmanları (Bölüm 05):** Jel mumda ve parafin sütunda sınırın daha düşük olduğu hatırlatıldı.
+- **Soğutma ve ılıtma:** Oda her yerde 20–24 °C, cam kap yaklaşık 38 °C. Bölüm 04'teki not, ılık camın yararını söyleyecek biçimde düzeltildi.
+- **Kesim (Bölüm 03, Şekil 3.2 ve soru tablosu):** "İlk dökümden önce" yerine "dökümden önce, kalıp boşken". Sonradan kesilen kalıplar için de geçerli olduğu artık açık.
+- **Fitil takma (Bölüm 02 ve Şekil 3.3):** Şema yazısı adımlarla aynı: kancalı iğne dipteki delikten girer, fitili takıp geri çeker.
+- **Döküm sıcaklığı:** Bölüm 02'nin özet kutusunda 55–60 °C'nin Golden Soya Wax için, Bölüm 07'de 55–65 °C'nin Pillar Soy Wax için olduğu yazıldı. "Eridiği anda dökmeyin" uyarısındaki 45–50 °C kaldırıldı; asıl hata, wax'ı ısıtmadan dökmek.
+- **Dinlendirme (Bölüm 02):** Kapağın 24 saat dolunca kapatılacağı yazıldı.
+- **Fitil boyu (Bölüm 07 ve 08):** 0,5 cm pamuk fitil, 3–5 mm ahşap fitil için.
+- **Yanma testi (Bölüm 08):** En az 4 döngü. 2,5 cm'yi geçen alev uygun sayılmıyor; havuz kenara ulaşmalı ya da en çok 6 mm uzağında kalmalı.
+- **Ombre reçetesi (Bölüm 10):** Esans, kitabın kuralına uygun olarak boyadan sonra ekleniyor.
+
+**Fotoğraf ve şemalar**
+
+- Fotoğraf açıklamaları fotoğrafta görünenle eşleştirildi (Şekil 1.4, 1.6, 1.8, 2.3–2.5, 5.1, 5.4, 8.2, 8.4, 9.7). Bubble mumun biçimi "kürelerden oluşan küp" diye tarif edildi.
+- Şekil 9.1'de iki çubuk aynı ölçekte çizildi. Şekil 8.5'te ince fitilli mumun havuzu artık kenara ulaşmıyor. Şekil 5.2 ve 8.3'te yazılar çizimin kenarına değmiyor.
+
+**Yazım:** "Stearin", "%100 doğal", "mumun çapı / kabın iç çapı" gibi birkaç küçük düzeltme.
 
 ### [2.0.0] — 2026-11-19
 
@@ -223,7 +312,7 @@ Kitapta değişiklik yaparken şu kurallara uyun:
 **Kitapta yer almayacaklar**
 - Jesmonite ve "vakumlu döküm" vurgusu.
 - Fitil yapımı ve silikon kalıp yapımı (öğretilmez).
-- Etsy ve "toptan" kelimesi.
+- Etsy ve "toptan" kelimesi (çevirilerde "wholesale" ve "بالجملة").
 - Taş tozu, beton ve alçı karışım oranları.
 
 **Kaynaklar**
@@ -240,4 +329,4 @@ Kitapta değişiklik yaparken şu kurallara uyun:
 - Bazı blog yazıları e-kitabı "12 reçete" ile tanıtıyor. 2.0.0 sürümünde 16 reçete var; ilgili yazılar güncellenebilir.
 - "Evde mum yapıp satmak" yazısındaki alerjen tablosu "hassaslaştırıcıların toplamı %1" diyor. Kitapta eşikler tek bileşen için verildi; blogdaki satır da buna göre güncellenebilir.
 - Maliyet örneğindeki fiyatlar Ekim 2026 tarihlidir. Fiyatlar değiştikçe Tablo 9.1'in güncellenmesi gerekir.
-- Baskıdaki içindekiler sayfa numaraları Chrome'un A4 çıktısına göre hesaplanmıştır. İçerik değişirse bu numaraları yeniden hesaplayın.
+- Baskıdaki içindekiler sayfa numaraları Chrome'un A4 çıktısına göre ölçülmüştür. İçerik değişirse `pdf.py --olc` ile yeniden ölçün.

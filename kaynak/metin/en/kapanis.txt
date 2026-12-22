@@ -1,0 +1,32 @@
+=== kapanis-001 · ekran okuyucu etiketi
+Closing
+
+=== kapanis-002 · BAŞLIK
+Wishing you plenty of <em>light</em>
+
+=== kapanis-003 · paragraf
+You've finished the book; now it's your turn. Everything you've learned will come to life when you pour your first candle, blend your first scent, and make your first sale. Don't wait for perfect; keep making candles. You'll get a little better with every pour.
+
+=== kapanis-004 · paragraf
+If you have questions, we're always here.
+
+=== kapanis-005 · düğme
+cagearts.com
+
+=== kapanis-006 · düğme
+hello@cagearts.com
+
+=== kapanis-007 · düğme
+WhatsApp · +90 850 309 45 24
+
+=== kapanis-008 · küçük not
+Candle Making — From Scratch to Art · Version 2.0.0 · © 2026 Cage Art Studio
+
+=== kapanis-009 · ekran okuyucu etiketi
+Back to top
+
+=== kapanis-010 · bildirim
+Pick up where you left off
+
+=== kapanis-011 · düğme
+Continue

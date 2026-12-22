@@ -1,0 +1,359 @@
+=== on-001 · bağlantı
+İçeriğe geç
+
+=== on-002 · ekran okuyucu etiketi
+Cage Art Studio — başa dön
+
+=== on-003 · üst çubuk başlığı (kapakta)
+<b>Mum Yapımı</b> · Sıfırdan Sanata
+
+=== on-004 · ekran okuyucu etiketi
+Yazı boyutunu değiştir
+
+=== on-005 · ipucu balonu
+Yazı boyutu
+
+=== on-006 · düğme
+Aa
+
+=== on-007 · düğme
+İçindekiler
+
+=== on-008 · ekran okuyucu etiketi · 2 yerde
+İçindekiler
+
+=== on-009 · BAŞLIK
+İçindekiler
+
+=== on-010 · numara · 2 yerde
+Ö
+
+=== on-011 · bağlantı
+Önsöz ve kullanım
+
+=== on-012 · numara · 2 yerde
+C
+
+=== on-013 · bağlantı
+Cep Kartı: ölçüler tek bakışta
+
+=== on-014 · numara · 2 yerde
+EK
+
+=== on-015 · menü satırı
+Ek 1 · Atölye formları
+
+=== on-016 · menü satırı
+Ek 2 · Terimler sözlüğü
+
+=== on-017 · düğme
+A4 yazdır / PDF
+
+=== on-018 · sürüm
+Sürüm 2.0.0
+
+=== on-019 · ekran okuyucu etiketi
+Kapak
+
+=== on-020 · sürüm
+Sürüm 2.0
+
+=== on-021 · üst etiket
+Atölye kitabı · Sıfırdan mum yapımı ve satış rehberi
+
+=== on-022 · KİTABIN ADI
+Mum Yapımı <em>Sıfırdan Sanata</em>
+
+=== on-023 · kapak alt yazısı
+Malzeme seçiminden silikon kalıba, ölçüden sorun gidermeye, ilk mumunuzdan ilk satışınıza kadar ihtiyacınız olan her şey tek kitapta.
+
+=== on-024 · madde
+<b>11</b> bölüm
+
+=== on-025 · madde
+<b>16</b> reçete
+
+=== on-026 · madde
+<b>81</b> tablo ve şekil
+
+=== on-027 · madde
+<b>4</b> hesaplayıcı
+
+=== on-028 · düğme
+Okumaya başla
+
+=== on-029 · düğme
+İçindekiler
+
+=== on-030 · fotoğraf açıklaması
+Krem küre, terrakota geometrik, yeşil katmanlı ve mermer desenli kalıp mumları
+
+=== on-031 · kapak altı
+cagearts.com
+
+=== on-032 · kapak altı
+© 2026 Cage Art Studio
+
+=== on-033 · ekran okuyucu etiketi
+Künye
+
+=== on-034 · üst etiket
+Künye
+
+=== on-035 · BAŞLIK
+Mum Yapımı <em>Sıfırdan Sanata</em>
+
+=== on-036 · giriş paragrafı
+Sıfırdan Mum Yapımı ve Satış Rehberi — Cage Art Studio'nun atölye deneyimiyle hazırlanmış, uygulamalı el kitabı.
+
+=== on-037 · terim
+Yayıncı
+
+=== on-038 · terim açıklaması
+Cage Art Studio · cagearts.com
+
+=== on-039 · terim
+Sürüm
+
+=== on-040 · terim açıklaması
+2.0.0 · Kasım 2026
+
+=== on-041 · terim
+Önceki sürüm
+
+=== on-042 · terim açıklaması
+1.0.0
+
+=== on-043 · terim
+Atölye
+
+=== on-044 · terim açıklaması
+2019'dan beri İstanbul'da; silikon kalıplarımızı kendi atölyemizde tasarlıyor ve üretiyoruz.
+
+=== on-045 · terim
+İletişim
+
+=== on-046 · terim açıklaması
+hello@cagearts.com · WhatsApp 0850 309 45 24
+
+=== on-047 · paragraf
+© 2026 Cage Art Studio. Tüm hakları saklıdır. Bu kitabın tamamı ya da bir bölümü, yayıncının yazılı izni olmadan çoğaltılamaz ve dağıtılamaz.
+
+=== on-048 · paragraf
+<strong>Sorumluluk notu.</strong> Bu kitap bilgilendirme ve eğitim amaçlıdır. Sıcak wax ve açık alevle çalışırken gerekli güvenlik önlemlerini almak okuyucunun sorumluluğundadır. Verilen sıcaklık, oran ve süreler Cage Art Studio ürünleriyle yapılan uygulamalara dayanır; başka marka ürünlerde üreticinin teknik bilgisini esas alın. Satış, etiketleme ve vergi gibi yasal konularda güncel mevzuatı esas alın, gerektiğinde bir uzmana danışın.
+
+=== on-049 · üst etiket
+Yol haritası
+
+=== on-050 · BAŞLIK
+İçindekiler
+
+=== on-051 · küçük not
+Bir başlığa dokunarak doğrudan o bölüme gidebilirsiniz. Okurken üstteki <b>İçindekiler</b> düğmesi her zaman yanınızda.
+
+=== on-052 · içindekiler satırı
+Önsöz · Bu kitap nasıl kullanılır
+
+=== on-053 · içindekiler satırı
+Cep Kartı: <em>ölçüler tek bakışta</em>
+
+=== on-054 · menü satırı
+Ek 1 Atölye formları
+
+=== on-055 · menü satırı
+Ek 2 Terimler sözlüğü
+
+=== on-056 · ekran okuyucu etiketi
+Önsöz
+
+=== on-057 · üst etiket
+Önsöz
+
+=== on-058 · BAŞLIK
+Bir mum, <em>bir an</em> demektir
+
+=== on-059 · giriş paragrafı
+Mum, insanlığın en eski aydınlatma araçlarından biridir. Ama bugün onu yakmamızın sebebi artık ışık değil: bir mum yakmak, bir anı yavaşlatmak ve bir mekâna ruh katmaktır.
+
+=== on-060 · paragraf
+Cage Art Studio olarak kendi atölyemizde birinci kalite, yumuşak ve şeffaf silikondan kalıplar üretiyor; her gün wax eritiyor, döküyor, kalıptan çıkarıyor ve yakıyoruz. Bu süreçte binlerce müşterimizin sorularını yanıtladık. Bu kitap o soruların ve cevapların toplamıdır: sizin aynı hataları tekrarlamamanız, ilk denemede doğru sonuca ulaşmanız için yazıldı.
+
+=== on-061 · paragraf
+Amacımız yalnızca "mum nasıl yapılır?" sorusunu yanıtlamak değil. Sıcak wax'ın, doğru fitilin ve dengeli bir kokunun ardındaki mantığı da anlatmak istiyoruz. Çünkü ezberlenen bir kural unutulur, anlaşılan bir zanaat ise ömür boyu kalır. Bu yüzden her sayı bir sebeple, her adım bir gerekçeyle birlikte yazıldı.
+
+=== on-062 · paragraf
+Bu kitabı belki bir hobi olarak, belki kendi markanızı kurma hayaliyle açtınız. Hangisi olursa olsun, ihtiyacınız olan bilgilerin tamamı bu sayfalarda. Başka bir kaynağa ihtiyaç duymadan ilk mumunuzu dökebilir, sorunlarınızı çözebilir ve ilk satışınızı yapabilirsiniz.
+
+=== on-063 · kutu etiketi
+Küçük bir dilek
+
+=== on-064 · paragraf
+İlk mumunuz kusursuz olmayabilir; olması da gerekmez. Önemli olan başlamak, gözlemlemek ve not almak. Her döküm bir sonrakini daha iyi yapar. Hoş geldiniz.
+
+=== on-065 · imza
+— Cage Art Studio Atölyesi
+
+=== on-066 · üst etiket
+Bu kitap nasıl kullanılır?
+
+=== on-067 · ALT BAŞLIK
+Baştan sona okuyun, <em>sonra</em> el kitabı gibi kullanın
+
+=== on-068 · madde
+<strong>Sırayla ilerleyin.</strong> Bölümler birbirinin üzerine kurulur: malzemeyi tanıyın (01), ilk mumunuzu dökün (02), kalıpta ustalaşın (03), sonra ölçü, koku, teknik ve satış bölümlerine geçin.
+
+=== on-069 · madde
+<strong>Cep Kartı'nı kaydedin.</strong> Hemen aşağıdaki sayfada atölyede en çok ihtiyaç duyacağınız sayılar bir arada. Ekran görüntüsünü alın ya da yazdırıp tezgâhınızın yanına asın.
+
+=== on-070 · madde
+<strong>Sorun yaşarsanız 07'ye gidin.</strong> Sorun Giderme Atlası'nda belirtiyi arayın; sebebini ve çözümünü bulun.
+
+=== on-071 · madde
+<strong>Hesaplayıcıları kullanın.</strong> Ekranda okurken kalıp, esans, boya ve maliyet hesaplarını sayfanın içindeki hesaplayıcılarla saniyeler içinde yapabilirsiniz.
+
+=== on-072 · madde
+<strong>Formları çoğaltın.</strong> Ekler bölümündeki tarif, parti ve yanma testi formlarını yazdırıp her dökümde doldurun.
+
+=== on-073 · ara başlık
+Sayfalardaki işaretler
+
+=== on-074 · paragraf
+İşinizi kolaylaştıran atölye püf noktaları.
+
+=== on-075 · paragraf
+Güvenlik ya da ürünü bozabilecek hatalar. Atlamayın.
+
+=== on-076 · kutu etiketi
+Bilgi
+
+=== on-077 · paragraf
+Konunun arka planı, "neden" sorusunun cevabı.
+
+=== on-078 · paragraf
+Ürünlerimize ve kalıplarımıza özel bilgiler.
+
+=== on-079 · ekran okuyucu etiketi
+Cep Kartı
+
+=== on-080 · üst etiket
+Cep Kartı
+
+=== on-081 · BAŞLIK
+Ölçüler <em>tek bakışta</em>
+
+=== on-082 · giriş paragrafı
+Atölyede en sık soracağınız sayılar. Ayrıntıları ve gerekçeleri ilgili bölümlerde bulacaksınız.
+
+=== on-083 · sayı kartı: etiket
+Isıtma (soya)
+
+=== on-084 · sayı kartı: değer
+80–85 <small>°C</small>
+
+=== on-085 · sayı kartı: açıklama
+Boya ve esans da bu sıcaklıkta eklenir.
+
+=== on-086 · sayı kartı: etiket
+Kalıba döküm
+
+=== on-087 · sayı kartı: değer
+55–65 <small>°C</small>
+
+=== on-088 · sayı kartı: açıklama
+Pillar Soy Wax. Oda soğuksa 70 °C'ye kadar çıkabilirsiniz.
+
+=== on-089 · sayı kartı: etiket
+Kavanoza döküm
+
+=== on-090 · sayı kartı: değer
+55–60 <small>°C</small>
+
+=== on-091 · sayı kartı: açıklama
+Golden Soya Wax. Doğal Soya Wax'ta ürün talimatını izleyin.
+
+=== on-092 · sayı kartı: etiket
+Parafin
+
+=== on-093 · sayı kartı: değer
+~70 <small>°C</small>
+
+=== on-094 · sayı kartı: açıklama
+Boncuk parafin dökümü; sütun mumunda 77–82 °C. Parafini 93 °C'nin üstüne çıkarmayın.
+
+=== on-095 · sayı kartı: etiket
+Esans
+
+=== on-096 · sayı kartı: değer
+%6–10
+
+=== on-097 · sayı kartı: açıklama
+Wax ağırlığına göre: 1 kg wax'a 60–100 g. Kalıp mumunda %6–8 yeterli.
+
+=== on-098 · sayı kartı: etiket
+Boya
+
+=== on-099 · sayı kartı: değer
+0,7–1 <small>g/kg</small>
+
+=== on-100 · sayı kartı: açıklama
+Granül boya. 10 g boya 10–15 kg wax'ı renklendirir.
+
+=== on-101 · sayı kartı: etiket
+Kalıp kapasitesi
+
+=== on-102 · sayı kartı: değer
+su × 0,82
+
+=== on-103 · sayı kartı: açıklama
+Kalıbı dolduran suyun gramı × 0,82 ≈ gereken mum. Üstüne %10 ikinci döküm payı.
+
+=== on-104 · sayı kartı: etiket
+Stearik asit
+
+=== on-105 · sayı kartı: değer
+%10
+
+=== on-106 · sayı kartı: açıklama
+Yalnızca parafine: 1 kg parafine 100 g. Soya wax'a eklenmez.
+
+=== on-107 · sayı kartı: etiket
+Kalıptan çıkarma
+
+=== on-108 · sayı kartı: değer
+3–5 <small>saat</small>
+
+=== on-109 · sayı kartı: açıklama
+Pillar Soy Wax ile genellikle 3–5 saat (kalıbın boyutuna göre).
+
+=== on-110 · sayı kartı: etiket
+Yakmadan önce
+
+=== on-111 · sayı kartı: değer
+24 <small>saat</small>
+
+=== on-112 · sayı kartı: açıklama
+En az 24 saat bekleyin. En güçlü koku için soyada 1–2 hafta.
+
+=== on-113 · sayı kartı: etiket
+Fitil boyu
+
+=== on-114 · sayı kartı: değer
+0,5 <small>cm</small>
+
+=== on-115 · sayı kartı: açıklama
+Pamuk fitil her yakıştan önce; ahşap fitil 3–5 mm.
+
+=== on-116 · sayı kartı: etiket
+Tek yakış
+
+=== on-117 · sayı kartı: değer
+≤ 4 <small>saat</small>
+
+=== on-118 · sayı kartı: açıklama
+Sonra en az 2 saat soğutun. İlk yakışta havuz kenara ulaşsın.
+
+=== on-119 · kutu etiketi
+Üç altın kural
+
+=== on-120 · paragraf
+<strong>1.</strong> Wax'ı asla doğrudan ateşte eritmeyin. <strong>2.</strong> Sıcaklığı tahmin etmeyin, termometreyle ölçün. <strong>3.</strong> Yanan wax'a asla su dökmeyin; ocağı kapatıp kabın üstünü kapakla örtün.

@@ -1,0 +1,23 @@
+# Bilinçli tercihler: id · kısa sebep
+on-042 · künyede özgün baskı bilgisi (CEVIRI.md bölüm 5)
+b01-028 · blok biçimi; döküm kalıbı değil
+b01-085 · şemada kısa yazım; yandaki Golden Soya Wax adına değmesin diye "شمع" atıldı
+b01-146 · fitil, kartın başlığında; cümle "ondan" söz ediyor
+b01-208 · "بركة ذوبان" belirsiz tamlama, terim aynı
+b02-139 · "بركة ذوبانها" iyelikli biçim, terim aynı
+b02-140 · "بركة ذوبان" belirsiz tamlama, terim aynı
+b04-066 · "نقطة وميضه" iyelikli biçim, terim aynı
+b06-037 · "2 katı" Arapçada "ضعف" sözcüğüyle söylenir
+b06-121 · "شمع إذابة معطر" belirsiz biçim, terim aynı
+b06-145 · "قاعدته المعدنية" iyelikli biçim, terim aynı
+b08-094 · "شمع إذابة معطرًا" belirsiz biçim, terim aynı
+b08-136 · "5" bir sonraki satıra geçti; cümle iki satırda bütün
+b08-137 · "5" bir önceki satırdan geldi; cümle iki satırda bütün
+b09-209 · "شمع إذابة معطرًا" belirsiz biçim, terim aynı
+b09-284 · Arap ülkelerindeki tarih SOZLUK.md bölüm 8'e göre eklendi
+b10-096 · "بقاعدته" iyelikli biçim, terim aynı
+ekler-133 · "بركة ذوبان الشمعة" tamlama, terim aynı
+program-not-jel · "نقطة وميضه" iyelikli biçim, terim aynı
+b09-056 · "2 katı" Arapçada "ضعف" sözcüğüyle söylenir
+b08-148 · sıra sayısı sözcükle yazıldı ("الدورة الرابعة")
+b08-172 · sıra sayıları sözcükle yazıldı ("الثالث أو الرابع")

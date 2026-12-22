@@ -1,0 +1,542 @@
+=== b08-001 · üst çubukta kısa bölüm adı
+Doğru Yakma
+
+=== b08-002 · üst etiket
+Kullanım, Bakım & Yanma Testi
+
+=== b08-003 · BÖLÜM BAŞLIĞI
+Mumu <em>doğru</em> yakmak
+
+=== b08-004 · bölüm girişi
+Mükemmel dökülmüş bir mum bile yanlış yakılırsa tünel açar, is yapar ve erken biter. Bu bölüm hem kendi mumlarınızı test etmeniz hem de müşterinize doğru kullanımı anlatmanız içindir.
+
+=== b08-005 · madde
+İlk yakışta her 2,5 cm çap için yaklaşık 1 saat yakın.
+
+=== b08-006 · madde
+Fitili her yakıştan önce 0,5 cm'ye kesin; tek yakış en fazla 4 saat sürer.
+
+=== b08-007 · madde
+Yanan muma su dökülmez; söndürücü ya da fitil daldırma kullanılır.
+
+=== b08-008 · madde
+Kap mumu dipte 1,3 cm, kalıp mumu tabanda 5 cm kalınca bırakılır.
+
+=== b08-009 · ALT BAŞLIK
+İlk <em>yakış</em>
+
+=== b08-010 · paragraf
+İlk yakışta erime havuzu mumun kenarına kadar ulaşmalıdır. Ulaşmazsa mum bu sınırı "hatırlar" ve her yakışta aynı dar havuzu açarak tünel oluşturur. Pratik kural: <strong>her 2,5 cm çap için yaklaşık 1 saat.</strong>
+
+=== b08-011 · ekran okuyucu etiketi
+İlk yakış: havuzun kenara ulaşması ve hafıza halkası
+
+=== b08-012 · şema yazısı · Şekil 8.1 · en çok ~41 karakter
+Doğru ilk yakış
+
+=== b08-013 · şema yazısı · Şekil 8.1 · en çok ~46 karakter
+havuz kenara ulaştı
+
+=== b08-014 · şema yazısı · Şekil 8.1 · en çok ~54 karakter
+Kısa ilk yakış
+
+=== b08-015 · şema yazısı · Şekil 8.1 · en çok ~59 karakter
+mum bu sınırı "hatırlar"
+
+=== b08-016 · şema yazısı · Şekil 8.1 · en çok ~21 karakter
+2,5 cm çap
+
+=== b08-017 · şema yazısı · Şekil 8.1 · en çok ~30 karakter
+≈ 1 saat
+
+=== b08-018 · şema yazısı · Şekil 8.1 · en çok ~39 karakter
+en fazla 4 saat
+
+=== b08-019 · şekil yazısı
+<b>Şekil 8.1</b> Üstten bakış: ilk yakışta havuz kenara ulaşmazsa mum her yakışta aynı dar havuzu açar ve tünel oluşur.
+
+=== b08-020 · sütun başlığı
+Mumun çapı
+
+=== b08-021 · sütun başlığı
+İlk yakış
+
+=== b08-022 · sütun başlığı
+Not
+
+=== b08-023 · hücre · sütun: Mumun çapı
+5 cm
+
+=== b08-024 · hücre · sütun: İlk yakış
+~2 saat
+
+=== b08-025 · hücre · sütun: Not
+Küçük kavanoz, bubble
+
+=== b08-026 · hücre · sütun: Mumun çapı
+6,4 cm
+
+=== b08-027 · hücre · sütun: İlk yakış
+~2,5 saat
+
+=== b08-028 · hücre · sütun: Not
+150 g cam bardak
+
+=== b08-029 · hücre · sütun: Mumun çapı
+7 cm
+
+=== b08-030 · hücre · sütun: İlk yakış
+~3 saat
+
+=== b08-031 · hücre · sütun: Not
+250 cc kavanoz
+
+=== b08-032 · hücre · sütun: Mumun çapı
+9 cm
+
+=== b08-033 · hücre · sütun: İlk yakış
+~3,5 saat
+
+=== b08-034 · hücre · sütun: Not
+Geniş kap
+
+=== b08-035 · hücre · sütun: Mumun çapı
+10 cm ve üzeri
+
+=== b08-036 · hücre · sütun: İlk yakış
+4 saat sınırı
+
+=== b08-037 · hücre · sütun: Not
+İki fitil gerekir
+
+=== b08-038 · tablo yazısı
+<b>Tablo 8.1</b> Çapa göre ilk yakış süresi. O gün 2–4 saatiniz yoksa mumu ilk kez o gün yakmayın.
+
+=== b08-039 · ara başlık
+Ahşap fitilli mumlarda
+
+=== b08-040 · madde
+Fitil ucunu yakmadan önce 3–5 mm bırakın; kararmış ucu parmakla ya da peçeteyle kırarak temizleyin.
+
+=== b08-041 · madde
+Çakmağı fitile yan tutup birkaç saniye bekleyin; ahşap fitil pamuktan biraz geç tutuşur.
+
+=== b08-042 · madde
+İlk yakışta havuzun kenara ulaşması 2–3 saat sürebilir. Hafif çıtırtı normaldir.
+
+=== b08-043 · ALT BAŞLIK
+Her yakışta <em>yedi</em> kural
+
+=== b08-044 · fotoğraf açıklaması
+Kavanoz mumun fitili makasla kısaltılıyor
+
+=== b08-045 · şekil yazısı
+<b>Şekil 8.2</b> Her yakıştan önce, mum soğukken fitili kısaltın: pamuk fitilde 0,5 cm, ahşap fitilde 3–5 mm.
+
+=== b08-046 · kart başlığı
+1 · Fitili kesin
+
+=== b08-047 · paragraf
+Her yakıştan önce, mum soğukken pamuk fitili 0,5 cm'ye (5–6 mm), ahşap fitili 3–5 mm'ye kısaltın. Kırpıntıyı havuza düşürmeyin.
+
+=== b08-048 · kart başlığı
+2 · En fazla 4 saat
+
+=== b08-049 · paragraf
+Tek seferde 4 saatten uzun yakmayın. Yeniden yakmadan önce en az 2 saat soğumasını bekleyin.
+
+=== b08-050 · kart başlığı
+3 · Gözünüzün önünde
+
+=== b08-051 · paragraf
+Yanan mumu gözetimsiz bırakmayın. Odadan çıkarken ve uyumadan önce söndürün.
+
+=== b08-052 · kart başlığı
+4 · Güvenli mesafe
+
+=== b08-053 · paragraf
+Perde, kitap ve yanıcı eşyalardan en az 30 cm uzakta; iki mumun arasında en az 8 cm bırakın.
+
+=== b08-054 · kart başlığı
+5 · Cereyandan uzak
+
+=== b08-055 · paragraf
+Pencere, kapı, klima ve vantilatör alevi titretir, is yaptırır ve tek taraflı yaktırır.
+
+=== b08-056 · kart başlığı
+6 · Düz ve ısıya dayanıklı zemin
+
+=== b08-057 · paragraf
+Kalıp mumlarını bir mum tabağında yakın. Kap mumları da düz bir zeminde durmalıdır.
+
+=== b08-058 · kart başlığı
+7 · Çocuk ve evcil hayvan
+
+=== b08-059 · paragraf
+Ulaşamayacakları yerde yakın. Erimiş wax varken mumu taşımayın.
+
+=== b08-060 · kart başlığı
+Yapmayın
+
+=== b08-061 · paragraf
+Mumu gece lambası olarak kullanmayın, araç içinde yakmayın, havuza kibrit ya da süs düşürmeyin, suyla söndürmeyin.
+
+=== b08-062 · ekran okuyucu etiketi
+Güvenli mesafe şeması
+
+=== b08-063 · şema yazısı · Şekil 8.3 · en çok ~11 karakter
+perde
+
+=== b08-064 · şema yazısı · Şekil 8.3 · en çok ~39 karakter
+en az 30 cm
+
+=== b08-065 · şema yazısı · Şekil 8.3 · en çok ~38 karakter
+en az 8 cm
+
+=== b08-066 · şema yazısı · Şekil 8.3 · en çok ~108 karakter
+düz, ısıya dayanıklı zemin · cereyandan uzak
+
+=== b08-067 · şema yazısı · Şekil 8.3 · en çok ~25 karakter
+≤ 4 saat
+
+=== b08-068 · şema yazısı · Şekil 8.3 · en çok ~27 karakter
+sonra 2 saat soğuma
+
+=== b08-069 · şekil yazısı
+<b>Şekil 8.3</b> Güvenli yakma: yanıcı eşyalardan en az 30 cm, iki mum arasında en az 8 cm; tek yakış en fazla 4 saat.
+
+=== b08-070 · ALT BAŞLIK
+Söndürmenin <em>doğru</em> yolu
+
+=== b08-071 · fotoğraf açıklaması
+Koni biçimli söndürücü kaldırılırken fitilden duman yükseliyor
+
+=== b08-072 · şekil yazısı
+<b>Şekil 8.4</b> Söndürücü sıcak wax'ı sıçratmaz. Erken kaldırılırsa fitil böyle tüter; alevin üstünde birkaç saniye tutun.
+
+=== b08-073 · kart üst etiketi
+En temiz
+
+=== b08-074 · kart başlığı
+Mum söndürücü
+
+=== b08-075 · paragraf
+Çan biçimli söndürücüyü alevin üstüne birkaç saniye tutun. Duman ve sıçrama olmaz.
+
+=== b08-076 · kart üst etiketi
+Dumansız
+
+=== b08-077 · kart başlığı
+Fitil daldırma
+
+=== b08-078 · paragraf
+Ucu kıvrık metal bir çubukla fitili erime havuzuna yatırın, hemen kaldırıp dik ve ortada bırakın. Fitil wax'la kaplandığı için bir sonraki yakış kolaylaşır. Havuz oluşmadıysa söndürücü kullanın.
+
+=== b08-079 · kart üst etiketi
+Pratik
+
+=== b08-080 · kart başlığı
+Hafif üfleme
+
+=== b08-081 · paragraf
+Alevin arkasına elinizi siper edip hafifçe üfleyin. Sert üfleme wax sıçratır.
+
+=== b08-082 · kutu etiketi
+Su asla
+
+=== b08-083 · paragraf
+Yanan muma su dökmeyin: sıcak wax sıçrar, sıcak cam ani soğumayla çatlayabilir. Parmakla söndürmek de önerilmez. Söndürdükten sonra közün tamamen söndüğünü kontrol edin; wax donana kadar mumu taşımayın. Mum soğuyunca fitili kesin ve kırpıntıları alın.
+
+=== b08-084 · ALT BAŞLIK
+Tüneli <em>kurtarmak</em>
+
+=== b08-085 · paragraf
+Hafif bir tünelde, bir sonraki yakışta havuz kenara ulaşana kadar (4 saati aşmadan) yakmak çoğu zaman yeterlidir. Derin tünelde ise folyo yöntemi işe yarar:
+
+=== b08-086 · adım/madde başlığı
+Yalnızca cam kapta
+
+=== b08-087 · paragraf
+Bu yöntem kalıp mumlarında değil, cam kap mumlarında uygulanır. Folyo camı normalden çok ısıtır: ince, çatlak ya da ısıya dayanıksız camda uygulamayın; mumu ısıya dayanıklı bir altlığa koyun ve yanından ayrılmayın.
+
+=== b08-088 · adım/madde başlığı
+Folyoyu sarın
+
+=== b08-089 · paragraf
+Alüminyum folyoyu kabın ağzına, kenardaki wax duvarını örtecek şekilde sarın. Ortada alevin değmeyeceği genişlikte bir açıklık bırakın.
+
+=== b08-090 · adım/madde başlığı
+Gözetimle yakın
+
+=== b08-091 · paragraf
+Mumu 1–2 saat, gözünüzün önünde yakın. Folyo ısıyı kenarlara yansıtır ve duvarı eritir.
+
+=== b08-092 · adım/madde başlığı
+Çıkarın
+
+=== b08-093 · paragraf
+Mumu söndürün; folyo soğuyunca bir bezle çıkarın.
+
+=== b08-094 · küçük not
+Tünel çok derinse kenardaki wax'ı kazıyıp wax melt olarak buhurdanlıkta kullanabilirsiniz.
+
+=== b08-095 · ALT BAŞLIK
+Mum ne zaman <em>bitmiş</em> sayılır?
+
+=== b08-096 · sayı kartı: etiket
+Kap mumu
+
+=== b08-097 · sayı kartı: değer
+1,3 <small>cm</small>
+
+=== b08-098 · sayı kartı: açıklama
+Dipte bu kadar wax kalınca yakmayı bırakın; cam aşırı ısınır.
+
+=== b08-099 · sayı kartı: etiket
+Kalıp / sütun mumu
+
+=== b08-100 · sayı kartı: değer
+5 <small>cm</small>
+
+=== b08-101 · sayı kartı: açıklama
+Tabanda 5 cm kalınca bırakın. Bu sınırı uygulayamadığınız küçük figürleri dekoratif sunun.
+
+=== b08-102 · sayı kartı: etiket
+Boyalı figür
+
+=== b08-103 · sayı kartı: değer
+Dekor
+
+=== b08-104 · sayı kartı: açıklama
+Pigmentli, süslü figürler yakılmaz.
+
+=== b08-105 · paragraf
+Biten kavanozu temizlemek için: kavanozu oda sıcaklığına soğutun, çatlak olup olmadığına bakın, kalan wax'ı çizmeden kaşıkla alın, kâğıt havluyla silin ve ılık sabunlu suyla yıkayın. Kaynar su dökmeyin. Mum kullanımına uygunluğunu bilmediğiniz bir kavanozu alevsiz amaçlarla (kalemlik, saklama kabı) değerlendirin.
+
+=== b08-106 · ALT BAŞLIK
+Mum lekesi nasıl <em>çıkar?</em>
+
+=== b08-107 · paragraf
+Her durumda ilk adım aynıdır: mumu söndürün, wax'ın tamamen soğuyup katılaşmasını bekleyin ve katı kısmı çizmeden kaldırın. Sıcak wax'ı silmeye çalışmak lekeyi yayar.
+
+=== b08-108 · sütun başlığı
+Yüzey
+
+=== b08-109 · sütun başlığı
+Yöntem
+
+=== b08-110 · hücre · sütun: Yüzey
+Kumaş
+
+=== b08-111 · hücre · sütun: Yöntem
+Yalnızca bakım etiketi izin veriyorsa: lekenin altına ve üstüne emici kâğıt koyup ılık ütüyle bastırın; ütü wax'a değmesin, kâğıdın temiz yerine geçin. İpek, yün, kadife ve baskılı kumaşlarda uzmana danışın.
+
+=== b08-112 · hücre · sütun: Yüzey
+Halı
+
+=== b08-113 · hücre · sütun: Yöntem
+Lifleri çekmeden katı wax'ı alın. Ütü yöntemini yalnızca halı üreticisi izin veriyorsa, önce küçük ve görünmeyen bir alanda deneyin.
+
+=== b08-114 · hücre · sütun: Yüzey
+Koltuk
+
+=== b08-115 · hücre · sütun: Yöntem
+Döşemenin temizlik koduna uyun.
+
+=== b08-116 · hücre · sütun: Yüzey
+Ahşap
+
+=== b08-117 · hücre · sütun: Yöntem
+Plastik bir kart gibi çizmeyen bir kenarla kaldırın; ütü ve sıcak su genel çözüm değildir.
+
+=== b08-118 · hücre · sütun: Yüzey
+Mermer
+
+=== b08-119 · hücre · sütun: Yöntem
+Taşa uygun bir leke çıkarıcı kullanın.
+
+=== b08-120 · hücre · sütun: Yüzey
+Renkli wax, esans izi
+
+=== b08-121 · hücre · sütun: Yöntem
+Isı izi kalıcılaştırabilir. Bakım etiketine uygun leke çıkarıcı kullanın; iz kaybolmadan ütü ve çamaşır kurutma makinesi kullanmayın.
+
+=== b08-122 · hücre · sütun: Yüzey
+Eritme kazanı
+
+=== b08-123 · hücre · sütun: Yöntem
+Fişi çekin, gövdeyi suya sokmayın; ılıkken kâğıt havluyla silin.
+
+=== b08-124 · tablo yazısı
+<b>Tablo 8.2</b> Wax lekeleri. Wax'lı suyu lavaboya dökmeyin.
+
+=== b08-125 · ALT BAŞLIK
+Profesyonel yanma <em>testi</em>
+
+=== b08-126 · paragraf
+Fitilin gerçekten doğru olup olmadığını yalnızca yanma testi söyler. Satacağınız ya da hediye edeceğiniz her yeni tarifi önce test edin. Bu alışkanlık profesyoneli amatörden ayırır.
+
+=== b08-127 · ekran okuyucu etiketi
+Yanma testi: üç farklı fitille numune karşılaştırması
+
+=== b08-128 · şema yazısı · Şekil 8.5 · en çok ~29 karakter
+A · ince
+
+=== b08-129 · şema yazısı · Şekil 8.5 · en çok ~31 karakter
+havuz kenara ulaşmıyor
+
+=== b08-130 · şema yazısı · Şekil 8.5 · en çok ~44 karakter
+B · doğru
+
+=== b08-131 · şema yazısı · Şekil 8.5 · en çok ~38 karakter
+alev 1–2,5 cm · havuz 6–13 mm
+
+=== b08-132 · şema yazısı · Şekil 8.5 · en çok ~45 karakter
+C · güçlü
+
+=== b08-133 · şema yazısı · Şekil 8.5 · en çok ~34 karakter
+alev büyük · havuz derin
+
+=== b08-134 · şema yazısı · Şekil 8.5 · en çok ~27 karakter
+Aynı tarif,
+
+=== b08-135 · şema yazısı · Şekil 8.5 · en çok ~27 karakter
+üç fitil boyu.
+
+=== b08-136 · şema yazısı · Şekil 8.5 · en çok ~23 karakter
+4 saat yak, 5 saat
+
+=== b08-137 · şema yazısı · Şekil 8.5 · en çok ~21 karakter
+soğut; en az 4 döngü.
+
+=== b08-138 · şekil yazısı
+<b>Şekil 8.5</b> Yanma testi: aynı tarifle üç numune dökülür; doğru fitil, alevin ve havuzun ölçülere uyduğu numunedir.
+
+=== b08-139 · adım/madde başlığı
+Üç fitil, aynı tarif
+
+=== b08-140 · paragraf
+Aynı kap, wax, esans oranı ve boyayla üç numune dökün: tahmin ettiğiniz fitil, bir ince ve bir güçlü seçenek.
+
+=== b08-141 · adım/madde başlığı
+Dinlendirin ve kaydedin
+
+=== b08-142 · paragraf
+Numuneleri en az 24 saat dinlendirin (kokuyu da değerlendirecekseniz 1–2 hafta). Wax, esans ve oranı, boya, fitil ve kabın iç çapını yazın. Test boyunca fitili değiştirmeyin.
+
+=== b08-143 · adım/madde başlığı
+Doğru ortam
+
+=== b08-144 · paragraf
+Fitilleri 5–6 mm'ye kesin. Mumları cereyansız, ısıya dayanıklı bir yüzeye, aralarında en az 8 cm bırakarak yerleştirin.
+
+=== b08-145 · adım/madde başlığı
+4 saat yakın, saat saat bakın
+
+=== b08-146 · paragraf
+Her saat alev boyunu, havuzun çapını ve derinliğini, is ve mantarı not edin.
+
+=== b08-147 · adım/madde başlığı
+Soğutun ve tekrarlayın
+
+=== b08-148 · paragraf
+En az 5 saat soğutun, fitili kesin, yeniden yakın. Dipte yaklaşık 6 mm kalana kadar döngüyü sürdürün (yalnızca test numunesinde, gözetim altında ve ısıya dayanıklı altlıkta; kullanımda sınır 1,3 cm'dir). 4. döngüden önce karar vermeyin.
+
+=== b08-149 · adım/madde başlığı
+Karar verin
+
+=== b08-150 · paragraf
+Önce fitil boyunu belirleyin, sonra sıcak kokuyu değerlendirin. Wax, esans, oran, boya ya da kaptan biri değişirse testi tekrarlayın; düzenli üretimde yılda en az iki kez yeniden test edin.
+
+=== b08-151 · sütun başlığı
+Kontrol
+
+=== b08-152 · sütun başlığı
+Geçer ✔
+
+=== b08-153 · sütun başlığı
+Kalır ✘
+
+=== b08-154 · hücre · sütun: Kontrol
+Alev
+
+=== b08-155 · hücre · sütun: Geçer ✔
+Sakin, 1–2,5 cm
+
+=== b08-156 · hücre · sütun: Kalır ✘
+2,5 cm'den uzun, titrek ya da boğuk
+
+=== b08-157 · hücre · sütun: Kontrol
+Erime havuzu
+
+=== b08-158 · hücre · sütun: Geçer ✔
+3–4 saatte kenarda ya da ~6 mm yakınında
+
+=== b08-159 · hücre · sütun: Kalır ✘
+Kenardan uzak, tünel açıyor
+
+=== b08-160 · hücre · sütun: Kontrol
+Havuz derinliği
+
+=== b08-161 · hücre · sütun: Geçer ✔
+6–13 mm
+
+=== b08-162 · hücre · sütun: Kalır ✘
+13 mm'den derin
+
+=== b08-163 · hücre · sütun: Kontrol
+Fitil ucu
+
+=== b08-164 · hücre · sütun: Geçer ✔
+Temiz ya da hafif kıvrık
+
+=== b08-165 · hücre · sütun: Kalır ✘
+Belirgin mantar
+
+=== b08-166 · hücre · sütun: Kontrol
+Cam
+
+=== b08-167 · hücre · sütun: Geçer ✔
+Eşit ısınıyor
+
+=== b08-168 · hücre · sütun: Kalır ✘
+Aşırı ya da tek taraflı ısınıyor
+
+=== b08-169 · hücre · sütun: Kontrol
+Duman
+
+=== b08-170 · hücre · sütun: Geçer ✔
+Yok
+
+=== b08-171 · hücre · sütun: Kalır ✘
+İs, sürekli duman
+
+=== b08-172 · tablo yazısı
+<b>Tablo 8.3</b> Yanma testi değerlendirmesi. Kenarda kalan ince halka 3.–4. yakışta eriyorsa kabul edilebilir. Test günlüğü formu Ekler bölümündedir.
+
+=== b08-173 · kutu etiketi
+Dinlendirme testin yerini tutmaz
+
+=== b08-174 · paragraf
+İyi dinlendirilmiş bir mum da yanlış fitille kötü yanar. Mum erken akıyor, devriliyor ya da alev kontrolsüz büyüyorsa test hemen durdurulur.
+
+=== b08-175 · ALT BAŞLIK
+Müşteriye <em>bakım</em> kartı
+
+=== b08-176 · paragraf
+Sattığınız ya da hediye ettiğiniz her muma kısa bir kullanım kartı ekleyin. Aşağıdaki metni olduğu gibi kullanabilirsiniz:
+
+=== b08-177 · form başlığı
+Mumunuzun keyfini uzun süre çıkarmak için
+
+=== b08-178 · paragraf
+<strong>İlk yakış:</strong> Erime havuzu kenara ulaşana kadar yakın (her 2,5 cm çap için yaklaşık 1 saat, en fazla 4 saat).
+
+=== b08-179 · paragraf
+<strong>Her yakışta:</strong> Fitili 0,5 cm'ye kısaltın. En fazla 4 saat yakın; yeniden yakmadan önce 2 saat soğutun.
+
+=== b08-180 · paragraf
+<strong>Güvenlik:</strong> Yanan mumu gözünüzün önünden ayırmayın. Isıya dayanıklı, düz bir zeminde; çocuklardan, evcil hayvanlardan ve yanıcı eşyalardan uzakta yakın. Cereyandan koruyun. Suyla söndürmeyin.
+
+=== b08-181 · paragraf
+<strong>Son:</strong> Kap mumunda dipte 1,3 cm, kalıp mumunda tabanda 5 cm wax kalınca yakmayı bırakın. Kalıp mumlarını ısıya dayanıklı bir tabakta yakın. Süsler varsa yakmadan önce çıkarın.

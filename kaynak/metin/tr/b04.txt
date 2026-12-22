@@ -1,0 +1,749 @@
+=== b04-001 · üst çubukta kısa bölüm adı
+Ölçü & Hesap
+
+=== b04-002 · üst etiket
+Ölçü & Hesap Merkezi
+
+=== b04-003 · BÖLÜM BAŞLIĞI
+Rakamlar <em>yalan</em> söylemez
+
+=== b04-004 · bölüm girişi
+Güzel bir mum bir kez şans eseri yapılabilir. Aynı güzel mumu her seferinde tekrarlamak ise ancak ölçüyle mümkündür. Bu bölüm kitabın hesap makinesidir.
+
+=== b04-005 · madde
+Kapasite wax + esans toplamıdır: <strong>wax = toplam ÷ (1 + oran)</strong>.
+
+=== b04-006 · madde
+Esans her zaman wax ağırlığının yüzdesi olarak hesaplanır.
+
+=== b04-007 · madde
+1 kg wax + %8 esans ile yaklaşık 7 adet 150 g bardak dolar.
+
+=== b04-008 · madde
+Yanma süresi tahmin edilmez, tartılarak ölçülür.
+
+=== b04-009 · ALT BAŞLIK
+Altı temel <em>formül</em>
+
+=== b04-010 · paragraf
+Ölçüleri mümkün olan her yerde gramla veriyoruz; "göz kararı" çalışmıyoruz. Tekrarlanabilir kalite bu belirsizliği ortadan kaldırmakla başlar. Bir tarifi bir daha aynı yapamamanın en yaygın sebebi ölçüleri kaydetmemektir. Bütün hesaplar şu altı formüle dayanır:
+
+=== b04-011 · formül
+Kapasite (g) = Su (g) × <em>0,82</em>
+
+=== b04-012 · formül açıklaması
+Kalıbın ya da kabın aldığı mum miktarı. Ürün sayfasında yazan kapasite önceliklidir.
+
+=== b04-013 · formül
+Wax = Toplam ÷ (1 + <em>oran</em>)
+
+=== b04-014 · formül açıklaması
+Kapasite wax + esans toplamıdır. %8 esans için toplamı 1,08'e, %6 için 1,06'ya bölün.
+
+=== b04-015 · formül
+Esans = Wax × <em>oran</em>
+
+=== b04-016 · formül açıklaması
+Oran her zaman wax ağırlığına göredir: 500 g wax × 0,08 = 40 g esans.
+
+=== b04-017 · formül
+Eritilecek wax = Wax × <em>1,05–1,10</em>
+
+=== b04-018 · formül açıklaması
+Pot, kepçe ve karıştırıcıda kalan pay. İkinci döküm gerektiren kalıp mumlarında %10 ayırın.
+
+=== b04-019 · formül
+Boya = Wax (kg) × <em>0,7–1 g</em>
+
+=== b04-020 · formül açıklaması
+Granül boya. Açık tonlar için alt sınırdan, birkaç taneyle başlayın.
+
+=== b04-021 · formül
+Stearik asit = Parafin × <em>0,10</em>
+
+=== b04-022 · formül açıklaması
+Yalnızca parafin kalıp mumlarında. Soya wax'a eklenmez.
+
+=== b04-023 · kutu etiketi
+Aşağı yuvarlayın
+
+=== b04-024 · paragraf
+"Kaç mum çıkar?" hesabında sonucu her zaman aşağı yuvarlayın. 7,6 mum, 7 mumdur. Eksik dolan bir mum satılmaz.
+
+=== b04-025 · ALT BAŞLIK
+Esans miktarı <em>tablosu</em>
+
+=== b04-026 · paragraf
+Wax ağırlığını bildiğinizde ekleyeceğiniz esans sabittir. Ortadaki %8 sütunu çoğu mum için önerilen dengedir. Kalıp mumlarında %6–8, kavanoz mumlarında %6–10 aralığında kalın. Golden Soya Wax'ın esans doyum oranı ortalama %8'dir: %6–7 ile başlayıp testle %8'e çıkın.
+
+=== b04-027 · sütun başlığı · 2 yerde
+Wax
+
+=== b04-028 · sütun başlığı
+%6 hafif
+
+=== b04-029 · sütun başlığı
+%8 önerilen
+
+=== b04-030 · sütun başlığı
+%10 güçlü
+
+=== b04-031 · hücre · sütun: Wax / %10 güçlü · 2 yerde
+100 g
+
+=== b04-032 · hücre · sütun: %6 hafif
+6 g
+
+=== b04-033 · hücre · sütun: %8 önerilen
+8 g
+
+=== b04-034 · hücre · sütun: %10 güçlü
+10 g
+
+=== b04-035 · hücre · sütun: Wax / Toplam · 2 yerde
+150 g
+
+=== b04-036 · hücre · sütun: %6 hafif
+9 g
+
+=== b04-037 · hücre · sütun: %8 önerilen / %6 hafif · 2 yerde
+12 g
+
+=== b04-038 · hücre · sütun: %10 güçlü / %6 hafif · 2 yerde
+15 g
+
+=== b04-039 · hücre · sütun: Wax
+200 g
+
+=== b04-040 · hücre · sütun: %8 önerilen
+16 g
+
+=== b04-041 · hücre · sütun: %10 güçlü / %8 önerilen · 2 yerde
+20 g
+
+=== b04-042 · hücre · sütun: Wax
+250 g
+
+=== b04-043 · hücre · sütun: %10 güçlü
+25 g
+
+=== b04-044 · hücre · sütun: Wax / %10 güçlü · 2 yerde
+500 g
+
+=== b04-045 · hücre · sütun: %6 hafif
+30 g
+
+=== b04-046 · hücre · sütun: %8 önerilen
+40 g
+
+=== b04-047 · hücre · sütun: %10 güçlü
+50 g
+
+=== b04-048 · hücre · sütun: Wax
+1 kg
+
+=== b04-049 · hücre · sütun: %6 hafif
+60 g
+
+=== b04-050 · hücre · sütun: %8 önerilen
+80 g
+
+=== b04-051 · hücre · sütun: Wax
+5 kg
+
+=== b04-052 · hücre · sütun: %6 hafif
+300 g
+
+=== b04-053 · hücre · sütun: %8 önerilen
+400 g
+
+=== b04-054 · tablo yazısı
+<b>Tablo 4.1</b> Wax ağırlığına göre esans (gram). %10'un üstüne çıkmayın: fazla esans terleme, is ve mantarlaşma yapar.
+
+=== b04-055 · sütun başlığı
+Ürün türü
+
+=== b04-056 · sütun başlığı
+Esans oranı
+
+=== b04-057 · hücre · sütun: Ürün türü
+Kap içi soya mumu (Golden, Doğal, Amerikan)
+
+=== b04-058 · hücre · sütun: Esans oranı
+%6–10 · Golden'da ortalama %8
+
+=== b04-059 · hücre · sütun: Ürün türü
+Silikon kalıp mumu (Pillar Soy Wax)
+
+=== b04-060 · hücre · sütun: Esans oranı
+%6–8
+
+=== b04-061 · hücre · sütun: Ürün türü
+Parafin sütun mumu
+
+=== b04-062 · hücre · sütun: Esans oranı
+%4–6 (fazlası yüzeye terler)
+
+=== b04-063 · hücre · sütun: Ürün türü
+Wax melt
+
+=== b04-064 · hücre · sütun: Esans oranı
+%9–10
+
+=== b04-065 · hücre · sütun: Ürün türü
+Jel mum
+
+=== b04-066 · hücre · sütun: Esans oranı
+%3–5 · yalnızca jele uygun, parlama noktası en az 77 °C olan esans
+
+=== b04-067 · tablo yazısı
+<b>Tablo 4.2</b> Ürün türüne göre esans oranları. İki kokuyu karıştırırsanız toplamları da bu aralıkta kalır.
+
+=== b04-068 · ALT BAŞLIK
+Kaba ve kalıba göre <em>hazır</em> tablo
+
+=== b04-069 · paragraf
+Kabın ya da kalıbın kapasitesini biliyorsanız (ürün sayfasında yazar), wax ve esansı doğrudan bu tablodan okuyabilirsiniz. Değerler tek mum içindir; pot payını ayrıca ekleyin.
+
+=== b04-070 · sütun başlığı
+Kap / kalıp
+
+=== b04-071 · sütun başlığı
+Toplam
+
+=== b04-072 · sütun başlığı
+%6 · wax + esans
+
+=== b04-073 · sütun başlığı
+%8 · wax + esans
+
+=== b04-074 · sütun başlığı
+%10 · wax + esans
+
+=== b04-075 · hücre · sütun: Kap / kalıp
+Mini Bubble
+
+=== b04-076 · hücre · sütun: Toplam
+47 g
+
+=== b04-077 · hücre · sütun: %6 · wax + esans
+44,3 + 2,7
+
+=== b04-078 · hücre · sütun: %8 · wax + esans
+43,5 + 3,5
+
+=== b04-079 · hücre · sütun: %10 · wax + esans
+42,7 + 4,3
+
+=== b04-080 · hücre · sütun: Kap / kalıp
+100 cc amber kavanoz
+
+=== b04-081 · hücre · sütun: Toplam
+75 g
+
+=== b04-082 · hücre · sütun: %6 · wax + esans
+70,8 + 4,2
+
+=== b04-083 · hücre · sütun: %8 · wax + esans
+69,4 + 5,6
+
+=== b04-084 · hücre · sütun: %10 · wax + esans
+68,2 + 6,8
+
+=== b04-085 · hücre · sütun: Kap / kalıp
+Kalp
+
+=== b04-086 · hücre · sütun: Toplam
+96 g
+
+=== b04-087 · hücre · sütun: %6 · wax + esans
+90,6 + 5,4
+
+=== b04-088 · hücre · sütun: %8 · wax + esans
+88,9 + 7,1
+
+=== b04-089 · hücre · sütun: %10 · wax + esans
+87,3 + 8,7
+
+=== b04-090 · hücre · sütun: Kap / kalıp
+Büyük Bubble
+
+=== b04-091 · hücre · sütun: Toplam
+135 g
+
+=== b04-092 · hücre · sütun: %6 · wax + esans
+127,4 + 7,6
+
+=== b04-093 · hücre · sütun: %10 · wax + esans
+122,7 + 12,3
+
+=== b04-094 · hücre · sütun: Kap / kalıp
+Cam mum bardağı
+
+=== b04-095 · hücre · sütun: %6 · wax + esans
+141,5 + 8,5
+
+=== b04-096 · hücre · sütun: %8 · wax + esans
+138,9 + 11,1
+
+=== b04-097 · hücre · sütun: %10 · wax + esans
+136,4 + 13,6
+
+=== b04-098 · hücre · sütun: Kap / kalıp
+250 cc amber kavanoz
+
+=== b04-099 · hücre · sütun: Toplam
+190 g
+
+=== b04-100 · hücre · sütun: %6 · wax + esans
+179,2 + 10,8
+
+=== b04-101 · hücre · sütun: %8 · wax + esans
+175,9 + 14,1
+
+=== b04-102 · hücre · sütun: %10 · wax + esans
+172,7 + 17,3
+
+=== b04-103 · hücre · sütun: Kap / kalıp
+1 kg toplam mum
+
+=== b04-104 · hücre · sütun: Toplam
+1.000 g
+
+=== b04-105 · hücre · sütun: %6 · wax + esans
+943,4 + 56,6
+
+=== b04-106 · hücre · sütun: %8 · wax + esans
+925,9 + 74,1
+
+=== b04-107 · hücre · sütun: %10 · wax + esans
+909,1 + 90,9
+
+=== b04-108 · tablo yazısı
+<b>Tablo 4.3</b> Toplam kapasiteye göre wax ve esans (gram). Kalıp mumlarında %6–8 sütunlarını kullanın.
+
+=== b04-109 · ALT BAŞLIK
+Sıcaklık <em>cetveli</em>
+
+=== b04-110 · paragraf
+Sıcaklık, mum yapımının görünmez ama en belirleyici değişkenidir. Aşağıdaki değerler Cage Art Studio ürünleri içindir. Başka marka bir wax kullanıyorsanız üreticinin teknik bilgisini esas alın.
+
+=== b04-111 · sütun başlığı
+Isıtma · boya · esans
+
+=== b04-112 · sütun başlığı
+Döküm
+
+=== b04-113 · sütun başlığı
+Not
+
+=== b04-114 · hücre · sütun: Wax
+Pillar Soy Wax
+
+=== b04-115 · hücre · sütun: Isıtma · boya · esans · 3 yerde
+80–85 °C
+
+=== b04-116 · hücre · sütun: Not
+Silikon kalıp, sütun, wax melt
+
+=== b04-117 · hücre · sütun: Wax
+Golden Soya Wax
+
+=== b04-118 · hücre · sütun: Isıtma · boya · esans
+80–85 °C (yoğun esansta en fazla 88 °C)
+
+=== b04-119 · hücre · sütun: Döküm
+55–60 °C
+
+=== b04-120 · hücre · sütun: Not
+Kavanoz, bardak
+
+=== b04-121 · hücre · sütun: Wax
+Doğal Soya Wax
+
+=== b04-122 · hücre · sütun: Döküm
+Ürün talimatı + deneme dökümü
+
+=== b04-123 · hücre · sütun: Not
+Kap içi; erime 65–70 °C
+
+=== b04-124 · hücre · sütun: Wax
+Amerikan Soya Wax
+
+=== b04-125 · hücre · sütun: Döküm
+Kapta 55–60 °C'den başlayın
+
+=== b04-126 · hücre · sütun: Not
+Kap ve sütun
+
+=== b04-127 · hücre · sütun: Wax
+Boncuk Parafin (+%10 stearik)
+
+=== b04-128 · hücre · sütun: Isıtma · boya · esans
+85–88 °C · 93 °C'yi asla aşmayın
+
+=== b04-129 · hücre · sütun: Döküm
+~70 °C · sütun mumunda 77–82 °C
+
+=== b04-130 · hücre · sütun: Not
+Katman çizgisi görürseniz birkaç derece artırın
+
+=== b04-131 · hücre · sütun: Wax
+Jel Mum
+
+=== b04-132 · hücre · sütun: Isıtma · boya · esans
+90–95 °C (tam erime)
+
+=== b04-133 · hücre · sütun: Döküm
+85–95 °C
+
+=== b04-134 · hücre · sütun: Not
+Kalın cam; jelleşme 50–60 °C
+
+=== b04-135 · tablo yazısı
+<b>Tablo 4.4</b> Ürün bazında sıcaklıklar. Boya ısıtma sıcaklığında, esans ise pot ocaktan alınınca eklenir.
+
+=== b04-136 · sayı kartı: etiket
+Soğutma odası
+
+=== b04-137 · sayı kartı: değer
+20–24 <small>°C</small>
+
+=== b04-138 · sayı kartı: açıklama
+Cereyansız, düz zemin. Buzdolabı yok.
+
+=== b04-139 · sayı kartı: etiket
+Saklama
+
+=== b04-140 · sayı kartı: değer
+18–25 <small>°C</small>
+
+=== b04-141 · sayı kartı: açıklama
+Güneşsiz, kapaklı. Dalgalanma terleme yapar.
+
+=== b04-142 · sayı kartı: etiket
+Kabı ılıtma
+
+=== b04-143 · sayı kartı: değer
+~38 <small>°C</small>
+
+=== b04-144 · sayı kartı: açıklama
+Ilık camda ıslak leke ve frosting azalır.
+
+=== b04-145 · kutu etiketi
+Parlama noktası efsanesi
+
+=== b04-146 · paragraf
+Esansı 80–85 °C'deki wax'a eklemek onu tutuşturmaz ve kokuyu "yakmaz". Parlama noktası, esans buharının <em>açık alevle</em> tutuşabildiği sıcaklıktır. Kokuyu asıl zayıflatan, wax'ı uzun süre yüksek ısıda tutmak ve defalarca soğutup yeniden ısıtmaktır. Parlama noktası en çok jel mumda önemlidir: jelde en az 77 °C parlama noktalı esans kullanın.
+
+=== b04-147 · ALT BAŞLIK
+1 kg wax kaç mum <em>çıkar?</em>
+
+=== b04-148 · paragraf
+Malzeme alırken en çok sorulan soru budur. Cevap; kabın kapasitesine ve esans oranına bağlıdır. 1 kg wax'a %8 esans eklediğinizde elinizde 1.080 g mum karışımı olur.
+
+=== b04-149 · sayı kartı: etiket
+150 g bardak
+
+=== b04-150 · sayı kartı: değer
+7 <small>adet</small>
+
+=== b04-151 · sayı kartı: açıklama
+7 × 150 = 1.050 g · 30 g artar
+
+=== b04-152 · sayı kartı: etiket
+100 cc kavanoz (~75 g)
+
+=== b04-153 · sayı kartı: değer
+14 <small>adet</small>
+
+=== b04-154 · sayı kartı: açıklama
+14 × 75 = 1.050 g
+
+=== b04-155 · sayı kartı: etiket
+250 cc kavanoz (~190 g)
+
+=== b04-156 · sayı kartı: değer
+5 <small>adet</small>
+
+=== b04-157 · sayı kartı: açıklama
+5 × 190 = 950 g · 130 g artar
+
+=== b04-158 · sayı kartı: etiket
+Mini Bubble (47 g)
+
+=== b04-159 · sayı kartı: değer
+22 <small>adet</small>
+
+=== b04-160 · sayı kartı: açıklama
+22 × 47 = 1.034 g
+
+=== b04-161 · sayı kartı: etiket
+Büyük Bubble (135 g)
+
+=== b04-162 · sayı kartı: değer
+8 <small>adet</small>
+
+=== b04-163 · sayı kartı: açıklama
+8 × 135 = 1.080 g · ikinci döküm payı yok
+
+=== b04-164 · sayı kartı: etiket
+Kalp (96 g)
+
+=== b04-165 · sayı kartı: değer
+11 <small>adet</small>
+
+=== b04-166 · sayı kartı: açıklama
+11 × 96 = 1.056 g
+
+=== b04-167 · küçük not
+Hesap: Adet = (Wax × 1,08) ÷ Kapasite, aşağı yuvarlanır. Pot payı ve ikinci döküm için gerçekte 1–2 adet eksik planlamak güvenlidir. Sık kullanılan kalıpların kapasiteleri Tablo 3.2'de; listede olmayanlar için su yöntemini kullanın (Bölüm 3.5).
+
+=== b04-168 · ara başlık
+Elimdeki wax ile <em>kaç mum?</em>
+
+=== b04-169 · form etiketi
+Elimdeki wax (g)
+
+=== b04-170 · form etiketi · 2 yerde
+Bir mumun kapasitesi (g)
+
+=== b04-171 · form etiketi · 2 yerde
+Esans oranı (%)
+
+=== b04-172 · seçenek
+Kokusuz
+
+=== b04-173 · seçenek
+%6
+
+=== b04-174 · seçenek
+%8
+
+=== b04-175 · seçenek · 2 yerde
+%10
+
+=== b04-176 · öne çıkan bilgi
+Çıkan mum
+
+=== b04-177 · etiket
+Gereken esans
+
+=== b04-178 · etiket
+Kullanılan wax
+
+=== b04-179 · etiket
+Artan wax
+
+=== b04-180 · küçük not
+Pot payı ve ikinci döküm dâhil değildir; sayıyı %5–10, en az 1 adet eksik planlayın.
+
+=== b04-181 · yalnız baskıda görünen formül notu
+Formül: Adet = Wax × (1 + oran) ÷ Kapasite (aşağı yuvarlanır) · Kullanılan wax = Adet × Kapasite ÷ (1 + oran) · Gereken esans = Kullanılan wax × oran
+
+=== b04-182 · ALT BAŞLIK
+Çoklu sipariş ve <em>ölçekleme</em>
+
+=== b04-183 · paragraf
+Bir nikâh hediyesi, okul etkinliği ya da kurumsal sipariş için onlarca mum dökecekseniz hesabı adım adım yapın. Örnek: 25 adet Büyük Bubble, %8 esans.
+
+=== b04-184 · fotoğraf açıklaması
+Eriyik wax birden fazla cam kaba sırayla dökülüyor
+
+=== b04-185 · şekil yazısı
+<b>Şekil 4.1</b> Çoklu döküm: wax tek partide hazırlanır, kaplar sırayla ve eşit seviyeye doldurulur.
+
+=== b04-186 · adım/madde başlığı
+Toplam
+
+=== b04-187 · paragraf
+25 × 135 g = 3.375 g mum.
+
+=== b04-188 · adım/madde başlığı
+Wax ve esans
+
+=== b04-189 · paragraf
+3.375 ÷ 1,08 = 3.125 g wax · 3.375 − 3.125 = 250 g esans.
+
+=== b04-190 · adım/madde başlığı
+Pay
+
+=== b04-191 · paragraf
+Kalıp mumu olduğu için %10 ekleyin: 3.125 × 1,10 ≈ 3.440 g wax. Payı da aynı oranda kokulandırın: 3.440 × 0,08 ≈ 275 g esans. Böylece ikinci döküm de aynı kokar.
+
+=== b04-192 · adım/madde başlığı
+Boya
+
+=== b04-193 · paragraf
+3,44 kg × 0,7–1 g = yaklaşık 2,4–3,4 g granül boya.
+
+=== b04-194 · adım/madde başlığı
+Fitil
+
+=== b04-195 · paragraf
+Mum başına kalıp boyu + birkaç santim: Büyük Bubble için yaklaşık 12 cm, küçük kalıplarda yaklaşık 7 cm. 25 Büyük Bubble için yaklaşık 3 m mumlanmış ince fitil.
+
+=== b04-196 · adım/madde başlığı
+Zaman
+
+=== b04-197 · paragraf
+Tek kalıpla 25 döküm günler sürer; 5 aynı kalıpla 5 turda biter. Her tur için wax'ı aynı tarifle (aynı gram, oran ve boya) taze hazırlayıp parti kaydına yazın. Esanslı wax'ı turlar arasında soğutup yeniden ısıtmayın; koku yorulur.
+
+=== b04-198 · sütun başlığı
+Model (%8 esans)
+
+=== b04-199 · sütun başlığı
+12 adet
+
+=== b04-200 · sütun başlığı
+25 adet
+
+=== b04-201 · sütun başlığı
+50 adet
+
+=== b04-202 · hücre · sütun: Model (%8 esans)
+Mini Bubble · 47 g
+
+=== b04-203 · hücre · sütun: 25 adet
+1.088 + 87
+
+=== b04-204 · hücre · sütun: 50 adet
+2.176 + 174
+
+=== b04-205 · hücre · sütun: Model (%8 esans)
+Küçük Kalp · 49 g
+
+=== b04-206 · hücre · sütun: 25 adet
+1.134 + 91
+
+=== b04-207 · hücre · sütun: 50 adet
+2.269 + 181
+
+=== b04-208 · hücre · sütun: Model (%8 esans)
+100 cc kavanoz · 75 g
+
+=== b04-209 · hücre · sütun: 25 adet
+1.736 + 139
+
+=== b04-210 · hücre · sütun: 50 adet / 25 adet · 2 yerde
+3.472 + 278
+
+=== b04-211 · hücre · sütun: Model (%8 esans)
+Büyük Bubble · 135 g
+
+=== b04-212 · hücre · sütun: 12 adet
+1.500 + 120
+
+=== b04-213 · hücre · sütun: 25 adet
+3.125 + 250
+
+=== b04-214 · hücre · sütun: 50 adet
+6.250 + 500
+
+=== b04-215 · hücre · sütun: Model (%8 esans)
+Cam bardak · 150 g
+
+=== b04-216 · hücre · sütun: 12 adet
+1.667 + 133
+
+=== b04-217 · hücre · sütun: 50 adet
+6.944 + 556
+
+=== b04-218 · tablo yazısı
+<b>Tablo 4.5</b> Çoklu sipariş: wax + esans (gram), pay hariç. Eritirken %5–10 ekleyin ve birkaç yedek mum planlayın.
+
+=== b04-219 · ara başlık
+Ne kadar <em>malzeme</em> lazım?
+
+=== b04-220 · form etiketi
+Ne yapıyorsunuz?
+
+=== b04-221 · seçenek
+Silikon kalıp mumu · Pillar Soy Wax
+
+=== b04-222 · seçenek
+Kavanoz / bardak · Golden Soya Wax
+
+=== b04-223 · seçenek
+Parafin kalıp mumu
+
+=== b04-224 · seçenek
+Wax melt · Pillar Soy Wax
+
+=== b04-225 · seçenek
+Jel mum
+
+=== b04-226 · form etiketi
+Adet
+
+=== b04-227 · form etiketi
+Pay
+
+=== b04-228 · seçenek
+%0
+
+=== b04-229 · seçenek
+%5
+
+=== b04-230 · seçenek
+%15
+
+=== b04-231 · öne çıkan bilgi
+Eritilecek wax
+
+=== b04-232 · etiket
+Esans
+
+=== b04-233 · etiket
+Granül boya
+
+=== b04-234 · etiket
+Döküm
+
+=== b04-235 · küçük not
+Pillar Soy Wax genellikle 55–65 °C'de dökülür; oda soğuksa 70 °C'ye kadar çıkabilirsiniz. Kalıptan çıkarma genellikle 3–5 saat (kalıbın boyutuna göre).
+
+=== b04-236 · yalnız baskıda görünen formül notu
+Formül: Wax = Kapasite × Adet ÷ (1 + oran) × (1 + pay) · Esans = Wax × oran · Boya = Wax (kg) × 0,7–1 g · Parafinde stearik = Wax ÷ 11 (parafinin %10'u)
+
+=== b04-237 · ALT BAŞLIK
+Mum kaç saat <em>yanar?</em>
+
+=== b04-238 · paragraf
+Müşterinin en çok sorduğu sorulardan biri budur. Kesin süre fitile, esansa, odaya ve yakma alışkanlığına bağlıdır. Tahmin etmek yerine <strong>tartarak ölçün</strong>:
+
+=== b04-239 · adım/madde başlığı
+Soğukken tartın
+
+=== b04-240 · paragraf
+Mumu kabıyla birlikte tartın ve not edin (ör. 320 g). Boş kabın darasını da bilin (ör. 200 g); net dolum 120 g.
+
+=== b04-241 · adım/madde başlığı
+Yakın ve süre tutun
+
+=== b04-242 · paragraf
+Mumu belirli bir süre yakın (ör. 2 saat), söndürün.
+
+=== b04-243 · adım/madde başlığı
+Soğuyunca tekrar tartın
+
+=== b04-244 · paragraf
+Sıcak mum tartılmaz; buharlaşma ve havuz sonucu bozar. Örnek: 308 g → 12 g tüketim.
+
+=== b04-245 · adım/madde başlığı
+Hesaplayın
+
+=== b04-246 · paragraf
+12 g ÷ 2 saat = 6 g/saat. Teorik süre = net dolum ÷ g/saat = 120 ÷ 6 = 20 saat. Dipte bırakılacak wax yanmayacağı için gerçek süre bundan kısadır.
+
+=== b04-247 · formül
+Teorik süre ≈ Net dolum ÷ (<em>g/saat</em>)
+
+=== b04-248 · formül açıklaması
+Kap mumu dipte yaklaşık 1,3 cm wax kalınca bırakılır (Bölüm 8.5); bu kısım yanmaz. Etikete teorik sonucu yazmayın: gerçek yakışların toplamını esas alın ve alt sınırı yazın.
+
+=== b04-249 · kutu etiketi
+Süreyi uzatan üç alışkanlık
+
+=== b04-250 · paragraf
+Her yakıştan önce fitili 0,5 cm'ye kesin, mumu cereyandan uzak tutun ve tek seferde 4 saatten uzun yakmayın. Fitili düzenli kesmek yanma ömrünü belirgin şekilde uzatır. Daha ince fitil seçmek ise genel bir çözüm değildir; mum söner ya da tünel açar.

@@ -1,0 +1,32 @@
+=== kapanis-001 · ekran okuyucu etiketi
+الخاتمة
+
+=== kapanis-002 · BAŞLIK
+دام <em>نورك</em>
+
+=== kapanis-003 · paragraf
+أنهيت هذا الكتاب، لكن الرحلة الحقيقية تبدأ الآن. كل ما تعلمته سيكتسب معناه حين تصبّ شمعتك الأولى، وتمزج رائحتك الأولى، وتنجز أول عملية بيع. لا تنتظر الكمال؛ واصل العمل. فالإتقان ينمو شيئًا فشيئًا مع كل صبة.
+
+=== kapanis-004 · paragraf
+ونحن هنا دائمًا للإجابة عن أسئلتك.
+
+=== kapanis-005 · düğme
+cagearts.com
+
+=== kapanis-006 · düğme
+hello@cagearts.com
+
+=== kapanis-007 · düğme
+واتساب · +90 850 309 45 24
+
+=== kapanis-008 · küçük not
+صناعة الشموع — من الصفر إلى الفن · الإصدار 2.0.0 · © 2026 Cage Art Studio
+
+=== kapanis-009 · ekran okuyucu etiketi
+العودة إلى البداية
+
+=== kapanis-010 · bildirim
+تابع من حيث توقفت
+
+=== kapanis-011 · düğme
+متابعة

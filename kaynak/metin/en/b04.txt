@@ -1,0 +1,749 @@
+=== b04-001 · üst çubukta kısa bölüm adı
+Measuring
+
+=== b04-002 · üst etiket
+Measuring & Calculating
+
+=== b04-003 · BÖLÜM BAŞLIĞI
+Numbers don't <em>lie</em>
+
+=== b04-004 · bölüm girişi
+You can make a beautiful candle once by luck. Making the same beautiful candle every time takes measuring. This chapter is the book's calculator.
+
+=== b04-005 · madde
+Capacity is wax plus fragrance oil: <strong>wax = total ÷ (1 + load)</strong>.
+
+=== b04-006 · madde
+Fragrance oil is always calculated as a percentage of the wax weight.
+
+=== b04-007 · madde
+1 kg of wax + 8% fragrance oil fills about 7 glasses of 150 g each.
+
+=== b04-008 · madde
+To find out how long a candle burns, weigh it; don't guess.
+
+=== b04-009 · ALT BAŞLIK
+Six basic <em>formulas</em>
+
+=== b04-010 · paragraf
+We give measurements in grams wherever we can and never work by eye, because you can't repeat a guess. The most common reason people can't make the same recipe twice is that they never wrote down the amounts. Every calculation rests on these six formulas:
+
+=== b04-011 · formül
+Capacity (g) = Water (g) × <em>0.82</em>
+
+=== b04-012 · formül açıklaması
+How much candle the mold or container holds. If the product page gives a capacity, use that first.
+
+=== b04-013 · formül
+Wax = Total ÷ (1 + <em>load</em>)
+
+=== b04-014 · formül açıklaması
+Capacity is wax plus fragrance oil. For 8% fragrance oil, divide the total by 1.08; for 6%, by 1.06.
+
+=== b04-015 · formül
+Fragrance oil = Wax × <em>load</em>
+
+=== b04-016 · formül açıklaması
+The load is always based on the wax weight: 500 g wax × 0.08 = 40 g fragrance oil.
+
+=== b04-017 · formül
+Wax to melt = Wax × <em>1.05–1.10</em>
+
+=== b04-018 · formül açıklaması
+Covers what's left behind in the pot, on the ladle, and on the stirrer. For molded candles that need a second pour, allow 10%.
+
+=== b04-019 · formül
+Dye = Wax (kg) × <em>0.7–1 g</em>
+
+=== b04-020 · formül açıklaması
+For dye granules. For light shades, start at the low end with just a few granules.
+
+=== b04-021 · formül
+Stearic acid = Paraffin × <em>0.10</em>
+
+=== b04-022 · formül açıklaması
+For molded paraffin candles only. Never add it to soy wax.
+
+=== b04-023 · kutu etiketi
+Round down
+
+=== b04-024 · paragraf
+When you work out how many candles you'll get, always round down. An answer of 7.6 means 7 candles. An underfilled candle doesn't sell.
+
+=== b04-025 · ALT BAŞLIK
+<em>Fragrance oil</em> chart
+
+=== b04-026 · paragraf
+Once you know the wax weight, the amount of fragrance oil is fixed. The 8% column in the middle is the recommended balance for most candles. Stay within 6–8% for molded candles and 6–10% for jar candles. Golden Soya Wax tops out at about 8%: start at 6–7% and test your way up to 8%.
+
+=== b04-027 · sütun başlığı · 2 yerde
+Wax
+
+=== b04-028 · sütun başlığı
+6% light
+
+=== b04-029 · sütun başlığı
+8% recommended
+
+=== b04-030 · sütun başlığı
+10% strong
+
+=== b04-031 · hücre · sütun: Wax / %10 güçlü · 2 yerde
+100 g
+
+=== b04-032 · hücre · sütun: %6 hafif
+6 g
+
+=== b04-033 · hücre · sütun: %8 önerilen
+8 g
+
+=== b04-034 · hücre · sütun: %10 güçlü
+10 g
+
+=== b04-035 · hücre · sütun: Wax / Toplam · 2 yerde
+150 g
+
+=== b04-036 · hücre · sütun: %6 hafif
+9 g
+
+=== b04-037 · hücre · sütun: %8 önerilen / %6 hafif · 2 yerde
+12 g
+
+=== b04-038 · hücre · sütun: %10 güçlü / %6 hafif · 2 yerde
+15 g
+
+=== b04-039 · hücre · sütun: Wax
+200 g
+
+=== b04-040 · hücre · sütun: %8 önerilen
+16 g
+
+=== b04-041 · hücre · sütun: %10 güçlü / %8 önerilen · 2 yerde
+20 g
+
+=== b04-042 · hücre · sütun: Wax
+250 g
+
+=== b04-043 · hücre · sütun: %10 güçlü
+25 g
+
+=== b04-044 · hücre · sütun: Wax / %10 güçlü · 2 yerde
+500 g
+
+=== b04-045 · hücre · sütun: %6 hafif
+30 g
+
+=== b04-046 · hücre · sütun: %8 önerilen
+40 g
+
+=== b04-047 · hücre · sütun: %10 güçlü
+50 g
+
+=== b04-048 · hücre · sütun: Wax
+1 kg
+
+=== b04-049 · hücre · sütun: %6 hafif
+60 g
+
+=== b04-050 · hücre · sütun: %8 önerilen
+80 g
+
+=== b04-051 · hücre · sütun: Wax
+5 kg
+
+=== b04-052 · hücre · sütun: %6 hafif
+300 g
+
+=== b04-053 · hücre · sütun: %8 önerilen
+400 g
+
+=== b04-054 · tablo yazısı
+<b>Table 4.1</b> Fragrance oil by wax weight (grams). Don't go over 10%: too much fragrance oil causes sweating, soot, and mushrooming.
+
+=== b04-055 · sütun başlığı
+Type of product
+
+=== b04-056 · sütun başlığı
+Fragrance load
+
+=== b04-057 · hücre · sütun: Ürün türü
+Soy container candle (Golden, Natural, American)
+
+=== b04-058 · hücre · sütun: Esans oranı
+6–10% · about 8% for Golden
+
+=== b04-059 · hücre · sütun: Ürün türü
+Molded candle (Pillar Soy Wax)
+
+=== b04-060 · hücre · sütun: Esans oranı
+6–8%
+
+=== b04-061 · hücre · sütun: Ürün türü
+Paraffin pillar candle
+
+=== b04-062 · hücre · sütun: Esans oranı
+4–6% (any more sweats out at the surface)
+
+=== b04-063 · hücre · sütun: Ürün türü
+Wax melt
+
+=== b04-064 · hücre · sütun: Esans oranı
+9–10%
+
+=== b04-065 · hücre · sütun: Ürün türü
+Gel candle
+
+=== b04-066 · hücre · sütun: Esans oranı
+3–5% · gel-compatible fragrance oil only, flash point at least 77 °C
+
+=== b04-067 · tablo yazısı
+<b>Table 4.2</b> Fragrance loads by type of product. If you blend two fragrance oils, keep their total in the same range.
+
+=== b04-068 · ALT BAŞLIK
+<em>No-math</em> amounts for jars and molds
+
+=== b04-069 · paragraf
+If you know the capacity of your container or mold (it's on the product page), you can read the wax and fragrance oil straight from this table. Amounts are for one candle; add the extra for the pot separately.
+
+=== b04-070 · sütun başlığı
+Container / mold
+
+=== b04-071 · sütun başlığı
+Total
+
+=== b04-072 · sütun başlığı
+6% · wax + fragrance oil
+
+=== b04-073 · sütun başlığı
+8% · wax + fragrance oil
+
+=== b04-074 · sütun başlığı
+10% · wax + fragrance oil
+
+=== b04-075 · hücre · sütun: Kap / kalıp
+Mini Bubble
+
+=== b04-076 · hücre · sütun: Toplam
+47 g
+
+=== b04-077 · hücre · sütun: %6 · wax + esans
+44.3 + 2.7
+
+=== b04-078 · hücre · sütun: %8 · wax + esans
+43.5 + 3.5
+
+=== b04-079 · hücre · sütun: %10 · wax + esans
+42.7 + 4.3
+
+=== b04-080 · hücre · sütun: Kap / kalıp
+100 cc amber jar
+
+=== b04-081 · hücre · sütun: Toplam
+75 g
+
+=== b04-082 · hücre · sütun: %6 · wax + esans
+70.8 + 4.2
+
+=== b04-083 · hücre · sütun: %8 · wax + esans
+69.4 + 5.6
+
+=== b04-084 · hücre · sütun: %10 · wax + esans
+68.2 + 6.8
+
+=== b04-085 · hücre · sütun: Kap / kalıp
+Heart
+
+=== b04-086 · hücre · sütun: Toplam
+96 g
+
+=== b04-087 · hücre · sütun: %6 · wax + esans
+90.6 + 5.4
+
+=== b04-088 · hücre · sütun: %8 · wax + esans
+88.9 + 7.1
+
+=== b04-089 · hücre · sütun: %10 · wax + esans
+87.3 + 8.7
+
+=== b04-090 · hücre · sütun: Kap / kalıp
+Large Bubble
+
+=== b04-091 · hücre · sütun: Toplam
+135 g
+
+=== b04-092 · hücre · sütun: %6 · wax + esans
+127.4 + 7.6
+
+=== b04-093 · hücre · sütun: %10 · wax + esans
+122.7 + 12.3
+
+=== b04-094 · hücre · sütun: Kap / kalıp
+Candle glass
+
+=== b04-095 · hücre · sütun: %6 · wax + esans
+141.5 + 8.5
+
+=== b04-096 · hücre · sütun: %8 · wax + esans
+138.9 + 11.1
+
+=== b04-097 · hücre · sütun: %10 · wax + esans
+136.4 + 13.6
+
+=== b04-098 · hücre · sütun: Kap / kalıp
+250 cc amber jar
+
+=== b04-099 · hücre · sütun: Toplam
+190 g
+
+=== b04-100 · hücre · sütun: %6 · wax + esans
+179.2 + 10.8
+
+=== b04-101 · hücre · sütun: %8 · wax + esans
+175.9 + 14.1
+
+=== b04-102 · hücre · sütun: %10 · wax + esans
+172.7 + 17.3
+
+=== b04-103 · hücre · sütun: Kap / kalıp
+1 kg of candle in total
+
+=== b04-104 · hücre · sütun: Toplam
+1,000 g
+
+=== b04-105 · hücre · sütun: %6 · wax + esans
+943.4 + 56.6
+
+=== b04-106 · hücre · sütun: %8 · wax + esans
+925.9 + 74.1
+
+=== b04-107 · hücre · sütun: %10 · wax + esans
+909.1 + 90.9
+
+=== b04-108 · tablo yazısı
+<b>Table 4.3</b> Wax and fragrance oil by total capacity (grams). For molded candles, use the 6–8% columns.
+
+=== b04-109 · ALT BAŞLIK
+<em>Temperature</em> chart
+
+=== b04-110 · paragraf
+You can't see temperature, but no variable in candle making matters more. The values below are for Cage Art Studio products. If you're using another brand of wax, go by the manufacturer's specifications.
+
+=== b04-111 · sütun başlığı
+Heating · dye · fragrance oil
+
+=== b04-112 · sütun başlığı
+Pouring
+
+=== b04-113 · sütun başlığı
+Notes
+
+=== b04-114 · hücre · sütun: Wax
+Pillar Soy Wax
+
+=== b04-115 · hücre · sütun: Isıtma · boya · esans · 3 yerde
+80–85 °C
+
+=== b04-116 · hücre · sütun: Not
+Silicone molds, pillars, wax melts
+
+=== b04-117 · hücre · sütun: Wax
+Golden Soya Wax
+
+=== b04-118 · hücre · sütun: Isıtma · boya · esans
+80–85 °C (88 °C at most for heavy fragrance oils)
+
+=== b04-119 · hücre · sütun: Döküm
+55–60 °C
+
+=== b04-120 · hücre · sütun: Not
+Jars, glasses
+
+=== b04-121 · hücre · sütun: Wax
+Natural Soy Wax
+
+=== b04-122 · hücre · sütun: Döküm
+Product instructions + test pour
+
+=== b04-123 · hücre · sütun: Not
+Containers; melts at 65–70 °C
+
+=== b04-124 · hücre · sütun: Wax
+American Soy Wax
+
+=== b04-125 · hücre · sütun: Döküm
+In containers, start at 55–60 °C
+
+=== b04-126 · hücre · sütun: Not
+Containers and pillars
+
+=== b04-127 · hücre · sütun: Wax
+Paraffin Wax Pellets (+10% stearic acid)
+
+=== b04-128 · hücre · sütun: Isıtma · boya · esans
+85–88 °C · never above 93 °C
+
+=== b04-129 · hücre · sütun: Döküm
+~70 °C · 77–82 °C for pillar candles
+
+=== b04-130 · hücre · sütun: Not
+If you see layer lines, go up a few degrees
+
+=== b04-131 · hücre · sütun: Wax
+Gel Candle Wax
+
+=== b04-132 · hücre · sütun: Isıtma · boya · esans
+90–95 °C (fully melted)
+
+=== b04-133 · hücre · sütun: Döküm
+85–95 °C
+
+=== b04-134 · hücre · sütun: Not
+Thick glass; gels at 50–60 °C
+
+=== b04-135 · tablo yazısı
+<b>Table 4.4</b> Temperatures by product. Dye goes in at the heating temperature; fragrance oil goes in once the pot is off the heat.
+
+=== b04-136 · sayı kartı: etiket
+Room temperature while cooling
+
+=== b04-137 · sayı kartı: değer
+20–24 <small>°C</small>
+
+=== b04-138 · sayı kartı: açıklama
+No drafts, level surface. No refrigerator.
+
+=== b04-139 · sayı kartı: etiket
+Storage
+
+=== b04-140 · sayı kartı: değer
+18–25 <small>°C</small>
+
+=== b04-141 · sayı kartı: açıklama
+Out of the sun, lid on. Temperature swings cause sweating.
+
+=== b04-142 · sayı kartı: etiket
+Warming the container
+
+=== b04-143 · sayı kartı: değer
+~38 <small>°C</small>
+
+=== b04-144 · sayı kartı: açıklama
+Cuts down on the wet spots and frosting that cold glass causes.
+
+=== b04-145 · kutu etiketi
+The flash point myth
+
+=== b04-146 · paragraf
+Adding fragrance oil to wax at 80–85 °C won't make it catch fire, and it won't "burn off" the scent. The flash point is the temperature at which fragrance oil vapor can catch fire from an <em>open flame</em>. What really weakens scent is keeping wax hot for a long time, or cooling and reheating it over and over. The flash point matters most in gel candles: for gel, use fragrance oils with a flash point of at least 77 °C.
+
+=== b04-147 · ALT BAŞLIK
+How many candles does 1 kg of wax <em>make?</em>
+
+=== b04-148 · paragraf
+This is the question we hear most from people buying supplies. The answer depends on the container's capacity and the fragrance load. Add 8% fragrance oil to 1 kg of wax, and you have 1,080 g of candle mix.
+
+=== b04-149 · sayı kartı: etiket
+150 g glass
+
+=== b04-150 · sayı kartı: değer
+7 <small>candles</small>
+
+=== b04-151 · sayı kartı: açıklama
+7 × 150 = 1,050 g · 30 g left over
+
+=== b04-152 · sayı kartı: etiket
+100 cc jar (~75 g)
+
+=== b04-153 · sayı kartı: değer
+14 <small>candles</small>
+
+=== b04-154 · sayı kartı: açıklama
+14 × 75 = 1,050 g
+
+=== b04-155 · sayı kartı: etiket
+250 cc jar (~190 g)
+
+=== b04-156 · sayı kartı: değer
+5 <small>candles</small>
+
+=== b04-157 · sayı kartı: açıklama
+5 × 190 = 950 g · 130 g left over
+
+=== b04-158 · sayı kartı: etiket
+Mini Bubble (47 g)
+
+=== b04-159 · sayı kartı: değer
+22 <small>candles</small>
+
+=== b04-160 · sayı kartı: açıklama
+22 × 47 = 1,034 g
+
+=== b04-161 · sayı kartı: etiket
+Large Bubble (135 g)
+
+=== b04-162 · sayı kartı: değer
+8 <small>candles</small>
+
+=== b04-163 · sayı kartı: açıklama
+8 × 135 = 1,080 g · nothing left for a second pour
+
+=== b04-164 · sayı kartı: etiket
+Heart (96 g)
+
+=== b04-165 · sayı kartı: değer
+11 <small>candles</small>
+
+=== b04-166 · sayı kartı: açıklama
+11 × 96 = 1,056 g
+
+=== b04-167 · küçük not
+The math: Candles = (Wax × 1.08) ÷ Capacity, rounded down. To allow for the pot and the second pour, it's safer to plan on 1–2 fewer candles. Capacities of popular molds are in Table 3.2; for molds not listed there, use the water method (Section 3.5).
+
+=== b04-168 · ara başlık
+How many candles from <em>the wax I have?</em>
+
+=== b04-169 · form etiketi
+Wax I have (g)
+
+=== b04-170 · form etiketi · 2 yerde
+Capacity of one candle (g)
+
+=== b04-171 · form etiketi · 2 yerde
+Fragrance load (%)
+
+=== b04-172 · seçenek
+Unscented
+
+=== b04-173 · seçenek
+6%
+
+=== b04-174 · seçenek
+8%
+
+=== b04-175 · seçenek · 2 yerde
+10%
+
+=== b04-176 · öne çıkan bilgi
+Candles you'll get
+
+=== b04-177 · etiket
+Fragrance oil needed
+
+=== b04-178 · etiket
+Wax used
+
+=== b04-179 · etiket
+Wax left over
+
+=== b04-180 · küçük not
+Wax left in the pot and the second pour aren't included; plan on 5–10% fewer candles, and at least 1 fewer.
+
+=== b04-181 · yalnız baskıda görünen formül notu
+Formula: Candles = Wax × (1 + load) ÷ Capacity (rounded down) · Wax used = Candles × Capacity ÷ (1 + load) · Fragrance oil needed = Wax used × load
+
+=== b04-182 · ALT BAŞLIK
+Larger orders and <em>scaling up</em>
+
+=== b04-183 · paragraf
+If you're pouring dozens of candles for wedding favors, a school event, or a corporate order, work through the numbers one step at a time. Example: 25 Large Bubble candles, 8% fragrance oil.
+
+=== b04-184 · fotoğraf açıklaması
+Melted wax being poured into several glass containers in turn
+
+=== b04-185 · şekil yazısı
+<b>Figure 4.1</b> Pouring in quantity: the wax is prepared as one batch, and the containers are filled one after another to the same level.
+
+=== b04-186 · adım/madde başlığı
+Total
+
+=== b04-187 · paragraf
+25 × 135 g = 3,375 g of candle.
+
+=== b04-188 · adım/madde başlığı
+Wax and fragrance oil
+
+=== b04-189 · paragraf
+3,375 ÷ 1.08 = 3,125 g wax · 3,375 − 3,125 = 250 g fragrance oil.
+
+=== b04-190 · adım/madde başlığı
+Extra
+
+=== b04-191 · paragraf
+These are molded candles, so add 10%: 3,125 × 1.10 ≈ 3,440 g wax. Scent the extra at the same load too: 3,440 × 0.08 ≈ 275 g fragrance oil. That way the second pour smells the same.
+
+=== b04-192 · adım/madde başlığı
+Dye
+
+=== b04-193 · paragraf
+3.44 kg × 0.7–1 g = about 2.4–3.4 g of dye granules.
+
+=== b04-194 · adım/madde başlığı
+Wick
+
+=== b04-195 · paragraf
+For each candle, the height of the mold plus a few centimeters: about 12 cm for a Large Bubble, about 7 cm for small molds. For 25 Large Bubbles, about 3 m of pre-waxed thin wick.
+
+=== b04-196 · adım/madde başlığı
+Time
+
+=== b04-197 · paragraf
+With a single mold, 25 pours take days; with 5 identical molds, you're done in 5 rounds. For each round, prepare fresh wax to the same recipe (same grams, same load, same dye) and write it in the batch record. Don't cool and reheat scented wax between rounds; every reheating weakens the scent.
+
+=== b04-198 · sütun başlığı
+Candle (8% fragrance oil)
+
+=== b04-199 · sütun başlığı
+12 candles
+
+=== b04-200 · sütun başlığı
+25 candles
+
+=== b04-201 · sütun başlığı
+50 candles
+
+=== b04-202 · hücre · sütun: Model (%8 esans)
+Mini Bubble · 47 g
+
+=== b04-203 · hücre · sütun: 25 adet
+1,088 + 87
+
+=== b04-204 · hücre · sütun: 50 adet
+2,176 + 174
+
+=== b04-205 · hücre · sütun: Model (%8 esans)
+Small Heart · 49 g
+
+=== b04-206 · hücre · sütun: 25 adet
+1,134 + 91
+
+=== b04-207 · hücre · sütun: 50 adet
+2,269 + 181
+
+=== b04-208 · hücre · sütun: Model (%8 esans)
+100 cc jar · 75 g
+
+=== b04-209 · hücre · sütun: 25 adet
+1,736 + 139
+
+=== b04-210 · hücre · sütun: 50 adet / 25 adet · 2 yerde
+3,472 + 278
+
+=== b04-211 · hücre · sütun: Model (%8 esans)
+Large Bubble · 135 g
+
+=== b04-212 · hücre · sütun: 12 adet
+1,500 + 120
+
+=== b04-213 · hücre · sütun: 25 adet
+3,125 + 250
+
+=== b04-214 · hücre · sütun: 50 adet
+6,250 + 500
+
+=== b04-215 · hücre · sütun: Model (%8 esans)
+Candle glass · 150 g
+
+=== b04-216 · hücre · sütun: 12 adet
+1,667 + 133
+
+=== b04-217 · hücre · sütun: 50 adet
+6,944 + 556
+
+=== b04-218 · tablo yazısı
+<b>Table 4.5</b> Larger orders: wax + fragrance oil (grams), not counting the extra. Add 5–10% when you melt, and plan a few spare candles.
+
+=== b04-219 · ara başlık
+How much <em>of everything</em> do I need?
+
+=== b04-220 · form etiketi
+What are you making?
+
+=== b04-221 · seçenek
+Molded candle · Pillar Soy Wax
+
+=== b04-222 · seçenek
+Jar / glass · Golden Soya Wax
+
+=== b04-223 · seçenek
+Molded paraffin candle
+
+=== b04-224 · seçenek
+Wax melt · Pillar Soy Wax
+
+=== b04-225 · seçenek
+Gel candle
+
+=== b04-226 · form etiketi
+Quantity
+
+=== b04-227 · form etiketi
+Extra
+
+=== b04-228 · seçenek
+0%
+
+=== b04-229 · seçenek
+5%
+
+=== b04-230 · seçenek
+15%
+
+=== b04-231 · öne çıkan bilgi
+Wax to melt
+
+=== b04-232 · etiket
+Fragrance oil
+
+=== b04-233 · etiket
+Dye granules
+
+=== b04-234 · etiket
+Pouring
+
+=== b04-235 · küçük not
+Pillar Soy Wax is usually poured at 55–65 °C; if the room is cold, you can go up to 70 °C. Candles are usually ready to demold in 3–5 hours (depending on the mold's size).
+
+=== b04-236 · yalnız baskıda görünen formül notu
+Formula: Wax = Capacity × Quantity ÷ (1 + load) × (1 + extra) · Fragrance oil = Wax × load · Dye = Wax (kg) × 0.7–1 g · Stearic acid (paraffin only) = Wax ÷ 11 (10% of the paraffin)
+
+=== b04-237 · ALT BAŞLIK
+How long does a candle <em>burn?</em>
+
+=== b04-238 · paragraf
+It's one of the questions customers ask most. The exact time depends on the wick, the fragrance oil, the room, and burning habits. Instead of guessing, <strong>measure it by weight</strong>:
+
+=== b04-239 · adım/madde başlığı
+Weigh it cold
+
+=== b04-240 · paragraf
+Weigh the candle with its container and write it down (e.g., 320 g). You also need the weight of the empty container (e.g., 200 g); the net fill is 120 g.
+
+=== b04-241 · adım/madde başlığı
+Burn it and time it
+
+=== b04-242 · paragraf
+Burn the candle for a set time (e.g., 2 hours), then put it out.
+
+=== b04-243 · adım/madde başlığı
+Weigh it again once it's cool
+
+=== b04-244 · paragraf
+Don't weigh a hot candle; evaporation and the liquid pool throw off the result. Example: 308 g → 12 g used.
+
+=== b04-245 · adım/madde başlığı
+Do the math
+
+=== b04-246 · paragraf
+12 g ÷ 2 hours = 6 g/hour. Theoretical time = net fill ÷ g/hour = 120 ÷ 6 = 20 hours. The real time is shorter, because the wax you leave at the bottom won't burn.
+
+=== b04-247 · formül
+Theoretical time ≈ Net fill ÷ (<em>g/hour</em>)
+
+=== b04-248 · formül açıklaması
+Stop burning a container candle when about 1.3 cm of wax is left at the bottom (Section 8.5); that part never burns. Don't put the theoretical figure on your label: time real burns, add up the hours, and print the lower end of the range.
+
+=== b04-249 · kutu etiketi
+Three habits that stretch burn time
+
+=== b04-250 · paragraf
+Trim the wick to 0.5 cm before every burn, keep the candle away from drafts, and don't burn it for more than 4 hours at a time. Trimming the wick regularly makes a candle last noticeably longer. A thinner wick isn't a shortcut, though: the candle will go out or tunnel.

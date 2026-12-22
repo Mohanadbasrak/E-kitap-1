@@ -1,0 +1,677 @@
+=== b05-001 · üst çubukta kısa bölüm adı
+Koku & Renk
+
+=== b05-002 · üst etiket
+Koku & Renk Atölyesi
+
+=== b05-003 · BÖLÜM BAŞLIĞI
+Kokuyu ve rengi <em>yönetmek</em>
+
+=== b05-004 · bölüm girişi
+Müşteri bir mumu önce rengine bakarak seçer, sonra kokusunu hatırlar. Bu bölüm esansı doğru eklemeyi, kendi imza kokunuzu kurmayı, "mumum kokmuyor" sorununu çözmeyi ve rengi istediğiniz tona getirmeyi anlatıyor.
+
+=== b05-005 · madde
+Önce boya, sonra ocaktan alınca esans: tam 2 dakika karıştırın.
+
+=== b05-006 · madde
+Soğuk koku dinlendirmeyle, sıcak koku erime havuzunun genişliğiyle güçlenir.
+
+=== b05-007 · madde
+Harmanlarda da sınır aynıdır: esansların toplamı çoğu mumda %6–10, jel mumda ve parafin sütunda daha azdır (Tablo 4.2).
+
+=== b05-008 · madde
+Rengi beyaz tabak testine göre ayarlayın; vanilin sararması geri dönmez.
+
+=== b05-009 · ALT BAŞLIK
+Esansı <em>doğru</em> eklemek
+
+=== b05-010 · paragraf
+Aynı esans, aynı oranda kullanıldığı hâlde iki mum çok farklı kokabilir. Fark çoğu zaman esansın nasıl eklendiğindedir.
+
+=== b05-011 · adım/madde başlığı
+Önce boya
+
+=== b05-012 · paragraf
+Wax 80–85 °C'deyken granül boyayı ekleyin ve tek tane kalmayana kadar eritin. Esans her zaman boyadan sonra gelir.
+
+=== b05-013 · adım/madde başlığı
+Potu ocaktan alın
+
+=== b05-014 · paragraf
+Esansı ocaktan alınmış, 80–85 °C'deki wax'a ekleyin. Soğumuş wax'a eklenen esans bağlanamaz; dipte yağ olarak kalır ya da yüzeye terler.
+
+=== b05-015 · adım/madde başlığı
+Ayrı kapta tartın
+
+=== b05-016 · paragraf
+Esansı darası alınmış ayrı bir kapta gramla tartın, sonra wax'a dökün. Şişeden doğrudan pota damlatmak ölçüyü kaçırır.
+
+=== b05-017 · adım/madde başlığı
+Tam 2 dakika karıştırın
+
+=== b05-018 · paragraf
+Yavaşça, köpürtmeden, potun dibini ve kenarlarını sıyırarak karıştırın. Esansın wax'a homojen dağılması zaman ister.
+
+=== b05-019 · adım/madde başlığı
+Bir kez eritin
+
+=== b05-020 · paragraf
+Esanslı wax'ı defalarca soğutup yeniden ısıtmayın; her döngü kokuyu yorar. İhtiyacınız kadar hazırlayın.
+
+=== b05-021 · ALT BAŞLIK
+Soğuk koku, <em>sıcak</em> koku
+
+=== b05-022 · kart üst etiketi
+Soğuk koku
+
+=== b05-023 · kart başlığı
+Yanmayan mumun kokusu
+
+=== b05-024 · paragraf
+Kapağı açtığınızda ya da mumu kokladığınızda hissedilen koku. Esans oranı ve dinlendirme süresi belirler. <strong>İlk satışı soğuk koku yapar.</strong>
+
+=== b05-025 · kart üst etiketi
+Sıcak koku
+
+=== b05-026 · kart başlığı
+Yanan mumun odaya yaydığı koku
+
+=== b05-027 · paragraf
+Erime havuzundan yükselen koku. Havuzun genişliği, yani fitil belirler. <strong>Müşteriyi geri getiren sıcak kokudur.</strong>
+
+=== b05-028 · fotoğraf açıklaması
+Amber bardakta ahşap fitilli mum ve yanında esans şişesi
+
+=== b05-029 · şekil yazısı
+<b>Şekil 5.1</b> Sıcak koku, erime havuzundan yükselir; havuz ne kadar genişse koku o kadar iyi yayılır.
+
+=== b05-030 · paragraf
+Soğuk kokuyu artırmak için mumu tam dinlendirin: soya mumlarında en güçlü koku 1–2 haftada oturur. Sıcak kokuyu artırmak için erime havuzunun kenara ulaştığından emin olun; ulaşmıyorsa daha güçlü bir fitile ya da geniş kaplarda iki fitile geçin. Sıcak kokuyu test ederken mumu 2–4 saat yakın, farklı odalarda ve birkaç kişiyle değerlendirin.
+
+=== b05-031 · ALT BAŞLIK
+Koku haritası ve <em>harmanlama</em>
+
+=== b05-032 · paragraf
+Hazır esansları tek başına kullanabilirsiniz. Ama iki üç kokuyu harmanladığınızda kimsede olmayan kendi imza kokunuzu yaratırsınız. Bunun için kokuların hangi "notaya" ait olduğunu bilmek gerekir.
+
+=== b05-033 · ekran okuyucu etiketi
+Koku piramidi: üst, orta ve alt notalar
+
+=== b05-034 · şema yazısı · Şekil 5.2 · en çok ~76 karakter
+ÜST NOTA
+
+=== b05-035 · şema yazısı · Şekil 5.2 · en çok ~139 karakter
+ilk hissedilen
+
+=== b05-036 · şema yazısı · Şekil 5.2 · en çok ~123 karakter
+Bergamot · Mandalina · Limon Otu
+
+=== b05-037 · şema yazısı · Şekil 5.2 · en çok ~92 karakter
+ORTA NOTA · kokunun kalbi
+
+=== b05-038 · şema yazısı · Şekil 5.2 · en çok ~125 karakter
+Lavanta · Gül · Yasemin · Leylak · Kiraz Çiçeği
+
+=== b05-039 · şema yazısı · Şekil 5.2 · en çok ~128 karakter
+Zencefil · Elmalı Tarçın · Bal Kabağı Tarçın
+
+=== b05-040 · şema yazısı · Şekil 5.2 · en çok ~102 karakter
+ALT NOTA · en kalıcı
+
+=== b05-041 · şema yazısı · Şekil 5.2 · en çok ~119 karakter
+Vanilya · Kahve · Amber · Sandal Wood · Paçuli
+
+=== b05-042 · şema yazısı · Şekil 5.2 · en çok ~130 karakter
++ Citronella · Yeşil Çay · Okyanus
+
+=== b05-043 · şema yazısı · Şekil 5.2 · en çok ~128 karakter
+Yeşil Elma · Çilek · Mango
+
+=== b05-044 · şekil yazısı
+<b>Şekil 5.2</b> Cage Art Studio esanslarının nota piramidi. İyi bir harman, bir alt notanın kalıcılığını bir üst ya da orta notanın canlılığıyla birleştirir.
+
+=== b05-045 · paragraf
+İyi bir harman genellikle bir alt notanın kalıcılığını, bir üst ya da orta notanın canlılığıyla birleştirir. Harmanlamanın üç kuralı vardır:
+
+=== b05-046 · madde
+<strong>Toplam oran değişmez.</strong> Harman da olsa esansların toplamı wax'ın %6–10'u aralığında kalır (jel mumda ve parafin sütunda daha az, Tablo 4.2). Örnek: 500 g wax'a %8 = 40 g → 24 g Lavanta + 16 g Bergamot (60/40).
+
+=== b05-047 · madde
+<strong>Küçük partide deneyin.</strong> Büyük seri dökmeden önce birkaç mumluk bir deneme yapın ve dinlendirdikten sonra değerlendirin.
+
+=== b05-048 · madde
+<strong>Gramla kaydedin.</strong> Beğendiğiniz harmanı ancak gramlarını yazdıysanız tekrar yapabilirsiniz.
+
+=== b05-049 · sütun başlığı
+Harman
+
+=== b05-050 · sütun başlığı
+Oran
+
+=== b05-051 · sütun başlığı
+Karakter
+
+=== b05-052 · sütun başlığı
+Sezon
+
+=== b05-053 · hücre · sütun: Harman
+Vanilya · Kahve
+
+=== b05-054 · hücre · sütun: Karakter
+Tatlı, gurme
+
+=== b05-055 · hücre · sütun: Sezon · 2 yerde
+Tüm yıl
+
+=== b05-056 · hücre · sütun: Harman
+Lavanta · Bergamot
+
+=== b05-057 · hücre · sütun: Karakter
+Ferah, dingin
+
+=== b05-058 · hücre · sütun: Sezon
+Bahar, yaz
+
+=== b05-059 · hücre · sütun: Harman
+Gül · Yasemin
+
+=== b05-060 · hücre · sütun: Karakter
+Zarif, çiçeksi
+
+=== b05-061 · hücre · sütun: Sezon
+Söz, nikâh, Anneler Günü
+
+=== b05-062 · hücre · sütun: Harman
+Leylak · Lavanta
+
+=== b05-063 · hücre · sütun: Karakter
+Yumuşak bahar
+
+=== b05-064 · hücre · sütun: Sezon
+Anneler Günü
+
+=== b05-065 · hücre · sütun: Harman
+Çilek · Vanilya
+
+=== b05-066 · hücre · sütun: Karakter
+Tatlı meyve
+
+=== b05-067 · hücre · sütun: Sezon
+Sevgililer Günü
+
+=== b05-068 · hücre · sütun: Harman
+Mango · Yeşil Elma
+
+=== b05-069 · hücre · sütun: Karakter
+Tropik, canlı
+
+=== b05-070 · hücre · sütun: Sezon
+Yaz
+
+=== b05-071 · hücre · sütun: Harman
+Yeşil Çay · Limon Otu
+
+=== b05-072 · hücre · sütun: Karakter
+Temiz, spa
+
+=== b05-073 · hücre · sütun: Harman
+Okyanus · Limon Otu
+
+=== b05-074 · hücre · sütun: Karakter
+Deniz esintisi
+
+=== b05-075 · hücre · sütun: Sezon
+Yaz düğünü
+
+=== b05-076 · hücre · sütun: Harman
+Sandal Wood · Bergamot
+
+=== b05-077 · hücre · sütun: Karakter
+Odunsu, ferah
+
+=== b05-078 · hücre · sütun: Sezon · 2 yerde
+Sonbahar
+
+=== b05-079 · hücre · sütun: Harman
+Paçuli · Sandal Wood
+
+=== b05-080 · hücre · sütun: Karakter
+Derin, odunsu
+
+=== b05-081 · hücre · sütun: Sezon
+Kış
+
+=== b05-082 · hücre · sütun: Harman
+Amber · Mandalina
+
+=== b05-083 · hücre · sütun: Karakter
+Sıcak, ışıltılı
+
+=== b05-084 · hücre · sütun: Sezon
+Sonbahar, kış
+
+=== b05-085 · hücre · sütun: Harman
+Elmalı Tarçın · Zencefil
+
+=== b05-086 · hücre · sütun: Karakter
+Baharatlı, sıcak
+
+=== b05-087 · hücre · sütun: Sezon · 2 yerde
+Yılbaşı
+
+=== b05-088 · hücre · sütun: Harman
+Mandalina · Zencefil
+
+=== b05-089 · hücre · sütun: Karakter
+Narenciye, baharat
+
+=== b05-090 · hücre · sütun: Harman
+Bal Kabağı Tarçın · Mandalina
+
+=== b05-091 · hücre · sütun: Karakter
+Sonbahar tatlısı
+
+=== b05-092 · tablo yazısı
+<b>Tablo 5.1</b> Cage Art Studio esanslarıyla başlangıç harmanları. Oranlar toplam esansın yüzdesidir: %8'lik 145 g wax'ta 12 g esans = 7 g Mandalina + 5 g Zencefil.
+
+=== b05-093 · ALT BAŞLIK
+Mumum neden <em>kokmuyor?</em>
+
+=== b05-094 · paragraf
+"Mumum kokmuyor" şikâyetinin çözümü, daha fazla esans eklemek değildir. Önce sebebi bulun:
+
+=== b05-095 · sütun başlığı
+Belirti
+
+=== b05-096 · sütun başlığı
+Muhtemel sebep
+
+=== b05-097 · sütun başlığı
+Çözüm
+
+=== b05-098 · hücre · sütun: Belirti
+Hiç koku yok
+
+=== b05-099 · hücre · sütun: Muhtemel sebep
+Esans az ya da kaşıkla, mililitreyle ölçülmüş
+
+=== b05-100 · hücre · sütun: Çözüm
+Gramla tartın; testle %8'e çıkın.
+
+=== b05-101 · hücre · sütun: Belirti
+Yeni dökülmüş mum zayıf kokuyor
+
+=== b05-102 · hücre · sütun: Muhtemel sebep
+Dinlendirme yetersiz
+
+=== b05-103 · hücre · sütun: Çözüm
+Soya mumunu 1–2 hafta kapaklı, serin yerde bekletin.
+
+=== b05-104 · hücre · sütun: Belirti
+Dipte ya da yüzeyde yağ
+
+=== b05-105 · hücre · sütun: Muhtemel sebep
+Esans soğuk wax'a eklenmiş ya da az karıştırılmış
+
+=== b05-106 · hücre · sütun: Çözüm
+80–85 °C'de, ocaktan alınca ekleyin; 2 dakika karıştırın.
+
+=== b05-107 · hücre · sütun: Belirti
+Soğukken kokuyor, yanarken kokmuyor
+
+=== b05-108 · hücre · sütun: Muhtemel sebep
+Erime havuzu kenara ulaşmıyor
+
+=== b05-109 · hücre · sütun: Çözüm
+Daha güçlü fitil; geniş kapta iki fitil.
+
+=== b05-110 · hücre · sütun: Belirti
+Küçük odada kokuyor, salonda kokmuyor
+
+=== b05-111 · hücre · sütun: Muhtemel sebep
+Kap dar, havuz küçük
+
+=== b05-112 · hücre · sütun: Çözüm
+Geniş ağızlı kap ve çift fitil seçin.
+
+=== b05-113 · hücre · sütun: Belirti
+Yüzeyde yağ damlacıkları
+
+=== b05-114 · hücre · sütun: Muhtemel sebep
+Fazla esans ya da hızlı soğuma
+
+=== b05-115 · hücre · sütun: Çözüm
+Oranı %10'un altında tutun; yavaş soğutun.
+
+=== b05-116 · hücre · sütun: Belirti
+Wax birkaç kez eritilmiş
+
+=== b05-117 · hücre · sütun: Muhtemel sebep
+Tekrar ısıtma kokuyu yormuş
+
+=== b05-118 · hücre · sütun: Çözüm
+Wax'ı bir kez eritin, ihtiyaç kadar hazırlayın.
+
+=== b05-119 · hücre · sütun: Belirti
+Zamanla zayıfladı
+
+=== b05-120 · hücre · sütun: Muhtemel sebep
+Kapaksız, ışıkta, sıcakta saklanmış
+
+=== b05-121 · hücre · sütun: Çözüm
+Kapaklı, serin ve karanlık yerde saklayın.
+
+=== b05-122 · hücre · sütun: Belirti
+Kahve çekirdeği, kuru lavanta eklenmiş
+
+=== b05-123 · hücre · sütun: Muhtemel sebep
+Süsler koku vermez
+
+=== b05-124 · hücre · sütun: Çözüm
+Kokuyu esansla verin. Yanıcı süsleri muma koymayın; paketin dışında kullanın (Bölüm 6.4).
+
+=== b05-125 · tablo yazısı
+<b>Tablo 5.2</b> Koku sorunlarının teşhisi. Her denemede yalnızca bir değişkeni değiştirin ve bir numune mumu referans olarak saklayın.
+
+=== b05-126 · ALT BAŞLIK
+Renk <em>vermek</em>
+
+=== b05-127 · paragraf
+Granül boyayla renk vermek kolaydır ama istenen tonu tekrar tekrar yakalamak disiplin ister. "Aynı renk ancak aynı ölçüyle tekrar çıkar."
+
+=== b05-128 · adım/madde başlığı
+Tartın
+
+=== b05-129 · paragraf
+Wax'ı ve boyayı tartın: 1 kg wax için 0,7–1 g. Küçük miktarlar için 0,1 g hassasiyetli terazi kullanın ya da "birkaç tane" ile başlayın.
+
+=== b05-130 · adım/madde başlığı
+80–85 °C'de eritin
+
+=== b05-131 · paragraf
+Granülü potun dibinde tane kalmayana kadar karıştırın. Erimemiş granül mumda nokta bırakır ve fitili tıkar.
+
+=== b05-132 · adım/madde başlığı
+Beyaz tabak testi
+
+=== b05-133 · paragraf
+Bir damla wax'ı beyaz bir tabağa ya da kâğıt havluya damlatın ve donmasını bekleyin. Eriyik wax koyu görünür; kararı donmuş damlaya göre verin.
+
+=== b05-134 · adım/madde başlığı
+Ayarlayın
+
+=== b05-135 · paragraf
+Koyulaştırmak için çok az boya ekleyin; açmak için boyasız wax ekleyin. Her eklemeyi gramla not edin.
+
+=== b05-136 · adım/madde başlığı
+Esans ve döküm
+
+=== b05-137 · paragraf
+Esansı ekleyip 2 dakika karıştırın ve döküm sıcaklığında dökün. Koyu renklerde mutlaka deneme yakışı yapın.
+
+=== b05-138 · kart başlığı
+Soya wax
+
+=== b05-139 · paragraf
+Kremsi beyaz zemini nedeniyle pastel, yumuşak tonlar verir.
+
+=== b05-140 · kart başlığı
+Parafin
+
+=== b05-141 · paragraf
+Daha net ve canlı renk verir; parlak yüzeyde renkler doygun görünür.
+
+=== b05-142 · kart başlığı
+Jel
+
+=== b05-143 · paragraf
+Çok az boya yeter. Önce bir kaşık jelde tek granül deneyin; bulanıklaşırsa rengi kaba ya da süse taşıyın.
+
+=== b05-144 · paragraf
+Koyu ve yoğun renkler fitili zorlar. Boyayı 1 kg'a 1 g'ın üzerine çıkarmayın; derin bir ton istiyorsanız bir boy güçlü fitili test edin.
+
+=== b05-145 · ALT BAŞLIK
+Renk karışım <em>tablosu</em>
+
+=== b05-146 · paragraf
+On bir renkten yüzlerce ton elde edebilirsiniz. Karışımlarda her zaman açık renkten başlayıp koyuyu azar azar ekleyin.
+
+=== b05-147 · ekran okuyucu etiketi
+Renk karışım şeması
+
+=== b05-148 · şema yazısı · Şekil 5.3 · en çok ~31 karakter
+Turuncu, mercan
+
+=== b05-149 · şema yazısı · Şekil 5.3 · en çok ~34 karakter
+Mor · az mavi = bordo
+
+=== b05-150 · şema yazısı · Şekil 5.3 · en çok ~39 karakter
+Yeşil
+
+=== b05-151 · şema yazısı · Şekil 5.3 · en çok ~32 karakter
+Pembe, pastel
+
+=== b05-152 · şema yazısı · Şekil 5.3 · en çok ~15 karakter
+Bordo
+
+=== b05-153 · şema yazısı · Şekil 5.3 · en çok ~18 karakter
+Koyu orman yeşili
+
+=== b05-154 · şema yazısı · Şekil 5.3 · en çok ~20 karakter
+Hardal, altın tonu
+
+=== b05-155 · şema yazısı · Şekil 5.3 · en çok ~17 karakter
+Toprak, karamel
+
+=== b05-156 · şekil yazısı
+<b>Şekil 5.3</b> Granül boya karışımları. Açık renkten başlayın, koyuyu azar azar ekleyin; kararı beyaz tabak testine göre verin.
+
+=== b05-157 · sütun başlığı
+Karışım
+
+=== b05-158 · sütun başlığı
+Sonuç
+
+=== b05-159 · sütun başlığı
+İpucu
+
+=== b05-160 · hücre · sütun: Karışım
+Kırmızı + Sarı
+
+=== b05-161 · hücre · sütun: Sonuç
+Turuncu, mercan
+
+=== b05-162 · hücre · sütun: İpucu
+Sarı ağırlıklı başlayın.
+
+=== b05-163 · hücre · sütun: Karışım
+Kırmızı + az Mavi
+
+=== b05-164 · hücre · sütun: Sonuç
+Mor, bordo
+
+=== b05-165 · hücre · sütun: İpucu
+Mavi ne kadar azsa ton o kadar bordoya döner.
+
+=== b05-166 · hücre · sütun: Karışım
+Sarı + Mavi
+
+=== b05-167 · hücre · sütun: Sonuç
+Yeşil
+
+=== b05-168 · hücre · sütun: İpucu
+Turkuaz + Sarı daha canlı bir yeşil verir.
+
+=== b05-169 · hücre · sütun: Karışım
+Herhangi bir renk + Beyaz
+
+=== b05-170 · hücre · sütun: Sonuç
+Pastel, opak
+
+=== b05-171 · hücre · sütun: İpucu
+Süt gibi, mat bir yüzey verir.
+
+=== b05-172 · hücre · sütun: Karışım
+Kırmızı + biraz Beyaz
+
+=== b05-173 · hücre · sütun: Sonuç
+Pembe
+
+=== b05-174 · hücre · sütun: İpucu
+Pudra pembe için çok az kırmızı.
+
+=== b05-175 · hücre · sütun: Karışım
+Renk + çok az Siyah
+
+=== b05-176 · hücre · sütun: Sonuç
+Koyu ton
+
+=== b05-177 · hücre · sütun: İpucu
+Siyahı tane tane ekleyin.
+
+=== b05-178 · hücre · sütun: Karışım
+Kahverengi + Turuncu
+
+=== b05-179 · hücre · sütun: Sonuç
+Toprak, karamel
+
+=== b05-180 · hücre · sütun: İpucu
+Sonbahar koleksiyonları için.
+
+=== b05-181 · hücre · sütun: Karışım
+Kırmızı + çok az Kahverengi
+
+=== b05-182 · hücre · sütun: Sonuç
+Bordo
+
+=== b05-183 · hücre · sütun: İpucu
+Yılbaşı mumlarının klasiği.
+
+=== b05-184 · hücre · sütun: Karışım
+Yeşil + az Kahverengi ya da Siyah
+
+=== b05-185 · hücre · sütun: Sonuç
+Koyu orman yeşili
+
+=== b05-186 · hücre · sütun: İpucu
+Kozalak ve çam formlarında.
+
+=== b05-187 · hücre · sütun: Karışım
+Sarı + az Kahverengi
+
+=== b05-188 · hücre · sütun: Sonuç
+Hardal, altın tonu
+
+=== b05-189 · hücre · sütun: İpucu
+Metalik parlaklık boyayla verilemez.
+
+=== b05-190 · hücre · sütun: Karışım
+Boyasız soya
+
+=== b05-191 · hücre · sütun: Sonuç
+Kırık beyaz, "kar"
+
+=== b05-192 · hücre · sütun: İpucu
+Kış ve minimal tasarımlar için.
+
+=== b05-193 · tablo yazısı
+<b>Tablo 5.3</b> Renk karışımları. Granül renkler: Beyaz, Sarı, Turuncu, Kırmızı, Pembe, Mor, Mavi, Turkuaz, Yeşil, Kahverengi, Siyah.
+
+=== b05-194 · ALT BAŞLIK
+Sararma ve <em>solma</em>
+
+=== b05-195 · paragraf
+Beyaz ya da açık renkli bir mumun zamanla sararması çoğu zaman bir üretim hatası değil, kimyadır. Sararma görsel bir değişimdir ve mumun yanışını etkilemez.
+
+=== b05-196 · madde
+<strong>Vanilin:</strong> Vanilya ve bazı tatlı kokulardaki vanilin, hava ve ışıkla koyulaşır. Soya wax'ta daha belirgindir ve geri dönmez.
+
+=== b05-197 · madde
+<strong>Bazı narenciye notaları</strong> da zamanla oksitlenip rengi değiştirebilir.
+
+=== b05-198 · madde
+<strong>Aşırı ısı:</strong> Wax'ı 85 °C'nin üzerinde uzun süre tutmak rengi sarartır.
+
+=== b05-199 · madde
+<strong>Güneş ve ışık:</strong> Açık tonlar en hızlı solar. Amber cam ışığı azaltır ama garanti vermez.
+
+=== b05-200 · fotoğraf açıklaması
+Kahverengi zeminde, amber kavanozda beyaz mum ve kuru gül
+
+=== b05-201 · şekil yazısı
+<b>Şekil 5.4</b> Açık renkli mumlarda vanilinli kokular zamanla sararmaya yol açabilir; sıcak tonlar bu değişimi doğal gösterir.
+
+=== b05-202 · kutu etiketi
+Ne yapmalı?
+
+=== b05-203 · paragraf
+Vanilyalı mumlarda krem, karamel ya da kahve tonları seçin; çok az beyaz granül boya sararmayı bir süre örter. Mumları güneşten uzak saklayın. Beyaz figür mumlarında yeni bir esansı önce tek mumda deneyip birkaç gün bekleyin. Bir esansın sararma yapıp yapmadığını anlamak için aynı partiden esanslı ve esanssız iki numuneyi yan yana, aynı ışıkta karşılaştırın.
+
+=== b05-204 · ALT BAŞLIK
+Parlaklık, sedef ve <em>son kat</em>
+
+=== b05-205 · ara başlık
+Mum <em>cilası</em>
+
+=== b05-206 · paragraf
+<strong>Mum Cilası</strong>, kalıptan çıkmış mumun dış yüzeyine parlak ve pürüzsüz bir kat verir; renkleri canlandırır, mumu toza, çiziğe ve parmak izine karşı korur. En belirgin farkı figürlü ve desenli kalıp mumlarında yaratır. En iyi sonucu parafinde verir; soya wax'ta önce bir mumda test edin. Kavanoz ve jel mumlarda gerekmez.
+
+=== b05-207 · adım/madde başlığı
+Mum tamamen sert olsun
+
+=== b05-208 · paragraf
+Parmak izi kalmıyorsa hazırdır. Döküm çizgisi ya da çapak varsa önce düzeltin, tozu kuru bezle alın.
+
+=== b05-209 · adım/madde başlığı
+Ortamı hazırlayın
+
+=== b05-210 · paragraf
+Ateşten uzak, havalanan bir ortamda, eldiven ve maskeyle çalışın. Cila yanıcıdır.
+
+=== b05-211 · adım/madde başlığı
+İnce ve eşit sürün
+
+=== b05-212 · paragraf
+Tek, ince bir kat uygulayın. Fitile cila sürmeyin.
+
+=== b05-213 · adım/madde başlığı
+Kurumaya bırakın
+
+=== b05-214 · paragraf
+Düz bir yüzeyde, dokunmadan 5–6 saat bekleyin.
+
+=== b05-215 · adım/madde başlığı
+İsteğe bağlı ikinci kat
+
+=== b05-216 · paragraf
+Daha yoğun parlaklık için ikinci katı sürün ve yine 5–6 saat bekleyin.
+
+=== b05-217 · adım/madde başlığı
+Tam kuruma
+
+=== b05-218 · paragraf
+Paketleme, satış ve yakma için <strong>24 saat</strong> bekleyin.
+
+=== b05-219 · küçük not
+Vernik, oje, saç spreyi ya da mobilya cilası mum için uygun değildir.
+
+=== b05-220 · ara başlık
+İnci tozu, sedef ve <em>mika</em>
+
+=== b05-221 · kart başlığı
+İnci Tozu Mum
+
+=== b05-222 · paragraf
+Adına rağmen bir pigment değil, vanilya kokulu <strong>granül bir mumdur</strong>. Bir kaba dökülür, paketten çıkan 20 mini fitilden biri yerleştirilir (fitil yüzeyden yaklaşık 0,5 cm dışarıda kalır) ve yakılır. Eritmeye ya da katkıya gerek yoktur; başka bir wax'a karıştırılmaz.
+
+=== b05-223 · kart başlığı
+Mika ve sedef tozu
+
+=== b05-224 · paragraf
+Wax'ta çözünmez. Fitilli bir mumun <strong>içine asla karıştırılmaz</strong>: havuzda fitili tıkar, tünel açtırır ya da mumu söndürür. Yalnızca dekoratif mumların dış yüzeyine yumuşak fırçayla, ince ve küçük alanda uygulanır.
+
+=== b05-225 · kutu etiketi
+Dikkat · Boyalı ve süslü figürler
+
+=== b05-226 · paragraf
+Dış yüzeyi pigmentle, simle ya da sedefle boyanmış mumlar <strong>dekoratif</strong> kabul edilir. Pigment erime havuzuna karışırsa fitili tıkar. Bu mumlar yakılmak için değildir; satarken müşterinize "dekoratif ürün, yakılmaz" diye açıkça bildirin.
